@@ -238,6 +238,9 @@ html, body {
   background: linear-gradient(90deg, #2D0054 0%, #552D91 100%);
 }
 
+.bg-purple-opposite-gradient {
+  background: linear-gradient(90deg,#552D91 0%, #2D0054 100%);
+}
 .text-sm, .text-xs {
   font-family: 'Poppins' ,sans-serif !important;
 }

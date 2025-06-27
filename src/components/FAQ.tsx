@@ -32,7 +32,7 @@ const FAQ = () => {
   ];
 
   return (
-    <section className="py-20 relative rounded-3xl ">
+    <section className="py-10 relative rounded-3xl ">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16">

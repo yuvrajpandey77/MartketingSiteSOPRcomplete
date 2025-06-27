@@ -8,7 +8,7 @@ const Header = () => {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 purple-600/20  backdrop-blur">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[#1e0b31]  ">
       <div className="container mx-auto   px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
@@ -22,7 +22,7 @@ const Header = () => {
           <div className='flex mr-20 mt-5 '>
           <button onClick={async() =>{
               navigate('/contactus')
-            }} className="btn-orange-gradient font-poppins px-6 text-lg py-2 rounded-full font-bold transition-all duration-300 hover:scale-105">
+            }} className="btn-orange-gradient font-trajan-pro px-6 text-lg py-2 rounded-full font-bold transition-all duration-300 hover:scale-105">
               Let's talk
             </button>
           </div>

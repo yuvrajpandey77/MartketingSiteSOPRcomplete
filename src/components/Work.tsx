@@ -53,7 +53,7 @@ const Work = () => {
               We've worked with some amazing names, creating engaging content for their social media accounts. But don't just take our word for it; take a look through our portfolio instead and see for yourself why we're the number one social media marketing agency in Dubai.
             </p>
 
-            <button className="btn-orange-gradient font-poppins px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105">
+            <button className="btn-orange-gradient font-trajan-pro px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105">
               SEE OUR CASE STUDIES
             </button>
           </div>

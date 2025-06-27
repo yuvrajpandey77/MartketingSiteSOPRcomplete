@@ -10,7 +10,7 @@ const Togglebar = () => {
           {/* Left content */}
           <div className="animate-slideInLeft">
             <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight text-white">
-              ABOUT US
+              
             </h2>
             <p className="text-xl text-white/90 mb-6 leading-relaxed font-poppins">
               We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
@@ -37,7 +37,7 @@ const Togglebar = () => {
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight">
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8">
-              <button className="btn-orange-gradient px-8 py-3 rounded-full font-bold mb-8 transition-all font-poppins duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
+              <button className="btn-orange-gradient px-8 py-3 rounded-full font-bold mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL
               </button>
               

@@ -29,7 +29,7 @@ const AboutVideo = () => {
             <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
               <span className="text-white">WHAT WE DO</span><br/>
               <span className="text-white">AT OUR </span>
-              <span className="text-orange-gradient ">SOCIAL</span><br/>
+              <span className="text-orange-gradient">SOCIAL</span><br/>
               <span className="text-orange-gradient ">MEDIA AGENCY</span><br/>
               <span className="text-orange-gradient">IN DUBAI</span>
             </h2>
@@ -38,7 +38,7 @@ const AboutVideo = () => {
               We're a team of creatives excelling in the social media sphere. We're the full package - the guys and girls to take your Dubai social media game to the next level. And with 4.8 billion social media users worldwide, you can't afford to let your game go stale. So, get in touch today - you know you want to.
             </p>
 
-            <button className="btn-orange-gradient font-poppins px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
+            <button className="btn-orange-gradient font-trajan-pro px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
               LET'S GET SOCIAL
             </button>
           </div>

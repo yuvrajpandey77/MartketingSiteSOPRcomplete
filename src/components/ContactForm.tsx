@@ -103,7 +103,7 @@ const ContactForm = () => {
 
                   <button
                     type="submit"
-                    className="btn-orange-gradient font-bold py-4 px-8 rounded-full transition-all duration-300 hover:scale-105"
+                    className="btn-orange-gradient font-bold text-lg font-trajan-pro py-4 px-8 rounded-full transition-all duration-300 hover:scale-105"
                   >
                     SUBMIT
                   </button>

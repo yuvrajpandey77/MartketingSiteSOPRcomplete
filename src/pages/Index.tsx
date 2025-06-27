@@ -5,7 +5,6 @@ import Stats from '../components/Stats';
 import AboutVideo from '../components/AboutVideo';
 import FAQ from '../components/FAQ';
 import Services from '../components/Services';
-import About from '../components/About';
 import Work from '../components/Work';
 import Blogs from '../components/Blogs';
 import ContactForm from '../components/ContactForm';
@@ -14,29 +13,38 @@ import { Sheet, SheetTrigger, SheetContent } from "../components/ui/sheet";
 import AutoMarquee from '@/components/AutoMarquee';
 import Togglebar from '@/components/togglebar';
 import EmployeeAnimation from '@/components/EmployeeAnimation';
+import { Facebook, Instagram, Linkedin } from 'lucide-react';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
 
   return (
     <div className="overflow-x-hidden">
-
-      <div className="min-h-screen pl-12 pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900 ">
-        {/* Toggle Bar Button and Overlay */}
-        <div>
+      <div>
           {/* Toggle Button */}
-          <div className="fixed top-9 left-10 z-[999] ">
+          <div className="fixed top-2 left-0 z-[999] h-full w-[7%] bg-[#1e0b31] flex flex-col justify-between items-center py-6">
+            {/* Top: Button */}
             <button
-              className="p-1   rounded-xl shadow-xl hover:bg-[#FF3C00] transition-colors"
+              className="rounded-xl  hover:bg-grey transition-colors flex items-center justify-center"
               onClick={() => setShowTogglebar(true)}
               aria-label="Open menu"
             >
-
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" className="size-10">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="white" className="size-10">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
               </svg>
-
             </button>
+            {/* Bottom: Social Icons */}
+            <div className="flex flex-col items-center gap-2 mb-2">
+              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-2">
+                <Facebook size={20} className="text-orange-600" />
+              </a>
+              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-2">
+                <Linkedin size={20} className="text-orange-600" />
+              </a>
+              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
+                <Instagram size={20} className="text-orange-600" />
+              </a>
+            </div>
           </div>
           {/* Overlay */}
           {showTogglebar && (
@@ -62,6 +70,8 @@ const Index = () => {
             </div>
           )}
         </div>
+      <div className="min-h-screen pl-12 pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900 ">
+        {/* Toggle Bar Button and Overlay */}
         <div className='pb-16'>
           <Header />
         </div>
@@ -93,20 +103,20 @@ const Index = () => {
           <div className="animate-fadeInUp p-16 animate-delay-700">
             <Blogs />
           </div>
-
-          <div className="animate-fadeInUp animate-delay-800">
+          <div className="auto-marquee-root w-screen max-w-none -mx-20 pb-5">
+            <AutoMarquee />
+          </div>
+          <div className="animate-fadeInUp pb-10 animate-delay-800">
             <FAQ />
           </div>
           {/* <div className="animate-fadeInUp animate-delay-900">
             <ContactForm />
           </div> */}
-          <div className="auto-marquee-root w-screen max-w-none -mx-20 pb-10">
-            <AutoMarquee />
-          </div>
+          
 
         </main>
       </div>
-      <div>
+      <div className='pl-20 '>
         <Footer />
       </div>
     </div>

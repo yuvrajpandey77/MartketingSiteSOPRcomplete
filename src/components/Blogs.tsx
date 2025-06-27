@@ -1,0 +1,53 @@
+
+import React from 'react';
+
+const Blogs = () => {
+  const blogs = [
+    {
+      category: "This is just a 2 min read!",
+      title: "Building Cross-Generational Marketing Strategies to Appeal to Both Boomers and Gen Z",
+      image: "💻",
+      readTime: "2 min read"
+    },
+    {
+      category: "This is just a 3 min read!",
+      title: "How to Use Hashtags: Join the Conversation",
+      image: "📱",
+      readTime: "3 min read"
+    },
+    {
+      category: "This is just a 3 min read!",
+      title: "How Health & Fitness Influencers are Redefining Online Success",
+      image: "❤️",
+      readTime: "3 min read"
+    }
+  ];
+
+  return (
+    <section id="blogs" className=" rounded-3xl py-10 relative ">
+      <div className="container mx-auto px-12">
+        <div className="text-center mb-16 animate-fadeInUp">
+          <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
+            <span className="text-white">THIS IS</span><br/>
+            <span className="text-orange-gradient">WORTH A READ</span>
+          </h2>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {blogs.map((blog, index) => (
+            <div 
+              key={index}
+              className={`bg-gradient-to-br from-purple-600 to-purple-800 rounded-3xl p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+            >
+              <div className="text-6xl mb-6 text-center">{blog.image}</div>
+              <div className="text-sm font-poppins text-white/80 mb-4">{blog.category}</div>
+              <h3 className="text-xl font-poppins font-bold text-white mb-4 leading-tight">{blog.title}</h3>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Blogs;

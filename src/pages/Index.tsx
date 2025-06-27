@@ -1,0 +1,110 @@
+import React, { useState } from 'react';
+import Header from '../components/Header';
+import Hero from '../components/Hero';
+import Stats from '../components/Stats';
+import AboutVideo from '../components/AboutVideo';
+import FAQ from '../components/FAQ';
+import Services from '../components/Services';
+import About from '../components/About';
+import Work from '../components/Work';
+import Blogs from '../components/Blogs';
+import ContactForm from '../components/ContactForm';
+import Footer from '../components/Footer';
+import { Sheet, SheetTrigger, SheetContent } from "../components/ui/sheet";
+import AutoMarquee from '@/components/AutoMarquee';
+import Togglebar from '@/components/togglebar';
+
+const Index = () => {
+  const [showTogglebar, setShowTogglebar] = useState(false);
+
+  return (
+    <div className="overflow-x-hidden">
+
+      <div className="min-h-screen pl-12 pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900 ">
+        {/* Toggle Bar Button and Overlay */}
+        <div>
+          {/* Toggle Button */}
+          <div className="fixed top-9 left-4 z-[999] ">
+            <button
+              className="p-2  bg-[#FF7A00] rounded-lg shadow-lg hover:bg-white transition-colors"
+              onClick={() => setShowTogglebar(true)}
+              aria-label="Open menu"
+            >
+
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" className="size-10">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              </svg>
+
+            </button>
+          </div>
+          {/* Overlay */}
+          {showTogglebar && (
+            <div className="fixed inset-0 z-[999]">
+              <div className="absolute top-0 left-0 w-[80%] max-w-[90%] h-screen bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
+                {/* Close button */}
+                <button
+                  className="absolute top-4 right-4 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
+                  onClick={() => setShowTogglebar(false)}
+                  aria-label="Close menu"
+                >
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-black">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                  </svg>
+                </button>
+                <Togglebar />
+              </div>
+              {/* Optional: click outside to close */}
+              <div className="absolute inset-0" onClick={() => setShowTogglebar(false)} />
+            </div>
+          )}
+        </div>
+        <div className='pb-16'>
+          <Header />
+        </div>
+        <main className="px-4  md:px-6 lg:px-8 relative ">
+          <div className="animate-fadeInUp  ">
+            <Hero />
+          </div>
+          <div className="animate-fadeInUp  animate-delay-200">
+            <Stats />
+          </div>
+          <div className="animate-fadeInUp animate-delay-300">
+            <AboutVideo />
+          </div>
+          <div className="auto-marquee-root w-screen max-w-none -mx-20">
+            <AutoMarquee />
+          </div>
+          <div className="animate-fadeInUp p-16  animate-delay-400">
+            <Services />
+          </div>
+          {/* <div className="animate-fadeInUp animate-delay-500">
+            <About />
+          </div> */}
+          <div className="animate-fadeInUp p-16  animate-delay-600">
+            <Work />
+          </div>
+          <div className="animate-fadeInUp p-16 animate-delay-700">
+            <Blogs />
+          </div>
+
+          <div className="animate-fadeInUp animate-delay-800">
+            <FAQ />
+          </div>
+          {/* <div className="animate-fadeInUp animate-delay-900">
+            <ContactForm />
+          </div> */}
+          <div className="auto-marquee-root w-screen max-w-none -mx-20 pb-10">
+            <AutoMarquee />
+          </div>
+
+        </main>
+      </div>
+      <div>
+        <Footer />
+      </div>
+    </div>
+  );
+};
+
+export default Index;

@@ -24,9 +24,9 @@ const Index = () => {
         {/* Toggle Bar Button and Overlay */}
         <div>
           {/* Toggle Button */}
-          <div className="fixed top-9 left-4 z-[999] ">
+          <div className="fixed top-9 left-10 z-[999] ">
             <button
-              className="p-2  bg-[#FF7A00] rounded-lg shadow-lg hover:bg-white transition-colors"
+              className="p-1   rounded-xl shadow-xl hover:bg-[#FF3C00] transition-colors"
               onClick={() => setShowTogglebar(true)}
               aria-label="Open menu"
             >
@@ -39,11 +39,11 @@ const Index = () => {
           </div>
           {/* Overlay */}
           {showTogglebar && (
-            <div className="fixed inset-0 z-[999]">
-              <div className="absolute top-0 left-0 w-[80%] max-w-[90%] h-screen bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
+            <div className="fixed inset-0  z-[999]">
+              <div className="absolute  top-0 left-0 w-[80%]  h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
                 {/* Close button */}
                 <button
-                  className="absolute top-4 right-4 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
+                  className="absolute top-9 left-9 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
                   onClick={() => setShowTogglebar(false)}
                   aria-label="Close menu"
                 >
@@ -52,7 +52,9 @@ const Index = () => {
                     <line x1="6" y1="6" x2="18" y2="18" />
                   </svg>
                 </button>
-                <Togglebar />
+                <div className='flex h-[100%] ' >
+                  <Togglebar />
+                </div>
               </div>
               {/* Optional: click outside to close */}
               <div className="absolute inset-0" onClick={() => setShowTogglebar(false)} />

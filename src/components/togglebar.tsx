@@ -4,18 +4,18 @@ import { useNavigate } from 'react-router-dom';
 const Togglebar = () => {
   const navigate = useNavigate();
   return (
-    <section id="about" className="py-20 relative bg-gradient-to-r from-purple-600 to-purple-800">
-      <div className="container mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+    <section id="about" className="p-20 relative bg-gradient-to-r from-purple-600 to-purple-800">
+      <div className="container mx-auto px-10">
+        <div className="grid lg:grid-cols-2 gap-16 items-center ">
           {/* Left content */}
           <div className="animate-slideInLeft">
             <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight text-white">
               ABOUT US
             </h2>
-            <p className="text-xl text-white/90 mb-6 leading-relaxed">
-              We're your all-in-one social media marketing team — creatives, copywriters, videographers, and marketing experts. Together, our unique skills come together to create something beautiful.
+            <p className="text-xl text-white/90 mb-6 leading-relaxed font-poppins">
+              We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
             </p>
-            <p className="text-lg text-white/80 mb-8">
+            <p className="text-lg font-poppins text-white/80 mb-8">
               Connect with us today to explore how we can elevate your brand! SAY HELLO TODAY!
             </p>
             
@@ -38,7 +38,7 @@ const Togglebar = () => {
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight">
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8">
-              <button className="btn-orange-gradient px-8 py-3 rounded-full font-bold mb-8 transition-all duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
+              <button className="btn-orange-gradient px-8 py-3 rounded-full font-bold mb-8 transition-all font-poppins duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL
               </button>
               

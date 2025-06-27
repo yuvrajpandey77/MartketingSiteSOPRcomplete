@@ -262,11 +262,32 @@ html, body {
   color: white;
 }
 
-
 .text-orange-gradient {
   background: linear-gradient(180deg, #FF7A00 0%, #FF3C00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   color: transparent;
+}
+
+.text-outline {
+  text-shadow: 1px 1px 1px white;
+}
+
+.text-shadow-orange {
+  text-shadow: 1px 1px 4px #FF7A00;
+}
+
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.infinite-scroll-up {
+  animation: scroll-up 10s linear infinite;
 }

@@ -19,7 +19,7 @@ const Header = () => {
               className="h-12 w-auto"
             />
           </div>
-          <div className='flex mr-20 mt-7'>
+          <div className='flex mr-20 mt-5 '>
           <button onClick={async() =>{
               navigate('/contactus')
             }} className="btn-orange-gradient font-poppins px-6 text-lg py-2 rounded-full font-bold transition-all duration-300 hover:scale-105">

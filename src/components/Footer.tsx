@@ -18,11 +18,14 @@ const Footer = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left content */}
           <div>
-            <h2 className="text-6xl lg:text-8xl font-black text-white mb-6 leading-tight">
+            <h2 className="text-6xl lg:text-8xl font-black text-shadow-orange text-white mb-6 leading-tight">
               LET'S GET<br/>
+              <span className=''>
               SOCIAL
+              </span>
+              
             </h2>
-            <p className="text-xl text-white/90 mb-8">
+            <p className="text-xl font-poppins text-white/90 mb-8">
               Expert social media marketing agency in Dubai<br/>
               for a constantly connected world.
             </p>

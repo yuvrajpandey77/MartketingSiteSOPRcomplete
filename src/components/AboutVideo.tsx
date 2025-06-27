@@ -29,7 +29,7 @@ const AboutVideo = () => {
             <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
               <span className="text-white">WHAT WE DO</span><br/>
               <span className="text-white">AT OUR </span>
-              <span className="text-orange-gradient">SOCIAL</span><br/>
+              <span className="text-orange-gradient ">SOCIAL</span><br/>
               <span className="text-orange-gradient ">MEDIA AGENCY</span><br/>
               <span className="text-orange-gradient">IN DUBAI</span>
             </h2>

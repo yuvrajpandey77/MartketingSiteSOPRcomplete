@@ -13,6 +13,7 @@ import Footer from '../components/Footer';
 import { Sheet, SheetTrigger, SheetContent } from "../components/ui/sheet";
 import AutoMarquee from '@/components/AutoMarquee';
 import Togglebar from '@/components/togglebar';
+import EmployeeAnimation from '@/components/EmployeeAnimation';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
@@ -76,6 +77,9 @@ const Index = () => {
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-20">
             <AutoMarquee />
+          </div>
+          <div className='animate-fedeInDown p-16 rounded-3xl  animate-delay-400'>
+            <EmployeeAnimation/>
           </div>
           <div className="animate-fadeInUp p-16  animate-delay-400">
             <Services />

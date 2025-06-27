@@ -18,7 +18,6 @@ const Togglebar = () => {
             <p className="text-lg font-poppins text-white/80 mb-8">
               Connect with us today to explore how we can elevate your brand! SAY HELLO TODAY!
             </p>
-            
             <div className="space-y-4 text-white/90">
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-white rounded-full"></div>

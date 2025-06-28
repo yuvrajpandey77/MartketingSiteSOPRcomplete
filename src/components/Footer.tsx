@@ -62,6 +62,7 @@ const Footer = () => {
                 </div>
               </div>
               
+              
               <div className="flex items-center justify-start lg:justify-end space-x-3">
                 <span className="text-base sm:text-lg">+971 4 442 6518</span>
                 <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">

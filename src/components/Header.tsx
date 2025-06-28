@@ -9,17 +9,20 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center pl-12 sm:pl-12 md:pl-12 lg:pl-20 ml-0 sm:ml-2 md:ml-5 mt-2 sm:mt-3 lg:mt-5">
+          <div className="flex  items-center pl-12 sm:pl-12 md:pl-12 lg:pl-20 ml-0 sm:ml-2 md:ml-5 mt-2 sm:mt-3 lg:mt-5">
             <img 
+            onClick={async() => {
+              navigate('/')
+            }}
               src="/Photos-uploads/social pranaam.png" 
               alt="Social Pranaam" 
-              className="h-8 sm:h-10 lg:h-12 w-auto"
+              className="h-8 sm:h-10 lg:h-12 w-auto cursor-pointer"
             />
           </div>
           <div className='flex mr-4 sm:mr-8 md:mr-12 lg:mr-20 mt-2 sm:mt-3 lg:mt-4'>
           <button onClick={async() =>{
               navigate('/contactus')
-            }} className="btn-orange-gradient font-trajan-pro px-3 sm:px-4 md:px-5 sm:text-base lg:text-lg py-2 rounded-full font-bold transition-all duration-300 hover:scale-105">
+            }} className="btn-orange-gradient font-trajan-pro px-3 sm:px-4 md:px-5 sm:text-base lg:text-lg py-2 rounded-full font-bold transition-all duration-300 hover:scale-105 cursor-pointer">
               Let's talk
             </button>
           </div>

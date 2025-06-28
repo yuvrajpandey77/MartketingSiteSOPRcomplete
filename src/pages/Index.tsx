@@ -21,47 +21,47 @@ const Index = () => {
   return (
     <div className="overflow-x-hidden">
       <div>
-          {/* Toggle Button */}
-          <div className="fixed top-2 left-0 z-[999] h-full w-[7%] bg-[#1e0b31] flex flex-col justify-between items-center py-6">
+          {/* Toggle Button - Visible on all screens */}
+          <div className="fixed top-3 sm:top-4 md:top-2 lg:top-4 left-0 z-[999] h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
             {/* Top: Button */}
             <button
-              className="rounded-xl  hover:bg-grey transition-colors flex items-center justify-center"
+              className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
               onClick={() => setShowTogglebar(true)}
               aria-label="Open menu"
             >
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="white" className="size-10">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="white" className="size-8 sm:size-8 md:size-8 lg:size-10">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
               </svg>
             </button>
             {/* Bottom: Social Icons */}
-            <div className="flex flex-col items-center gap-2 mb-2">
-              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-2">
-                <Facebook size={20} className="text-orange-600" />
+            <div className="flex flex-col items-center gap-1 sm:gap-2 mb-2">
+              <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
+                <Facebook size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
               </a>
-              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-2">
-                <Linkedin size={20} className="text-orange-600" />
+              <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
+                <Linkedin size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
               </a>
-              <a href="#" className="w-12 h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
-                <Instagram size={20} className="text-orange-600" />
+              <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
+                <Instagram size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
               </a>
             </div>
           </div>
           {/* Overlay */}
           {showTogglebar && (
-            <div className="fixed inset-0  z-[999]">
-              <div className="absolute  top-0 left-0 w-[80%]  h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
+            <div className="fixed inset-0 z-[999]">
+              <div className="absolute top-0 left-0 w-[85%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
                 {/* Close button */}
                 <button
-                  className="absolute top-9 left-9 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
+                  className="absolute top-3 sm:top-4 md:top-6 lg:top-9 left-3 sm:left-4 md:left-6 lg:left-9 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
                   onClick={() => setShowTogglebar(false)}
                   aria-label="Close menu"
                 >
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-black">
+                  <svg width="18" height="18" className="sm:w-5 sm:h-5 md:w-6 md:h-6 text-black" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="18" y1="6" x2="6" y2="18" />
                     <line x1="6" y1="6" x2="18" y2="18" />
                   </svg>
                 </button>
-                <div className='flex h-[100%] ' >
+                <div className='flex h-[100%]'>
                   <Togglebar />
                 </div>
               </div>
@@ -70,43 +70,43 @@ const Index = () => {
             </div>
           )}
         </div>
-      <div className="min-h-screen pl-12 pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900 ">
+      <div className="min-h-screen pl-8 sm:pl-10 md:pl-12 lg:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
         {/* Toggle Bar Button and Overlay */}
-        <div className='pb-16'>
+        <div className='pb-8 sm:pb-10 md:pb-12 lg:pb-16'>
           <Header />
         </div>
-        <main className="px-4  md:px-6 lg:px-8 relative ">
-          <div className="animate-fadeInUp  ">
+        <main className="px-0 pt-10 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
+          <div className="animate-fadeInUp">
             <Hero />
           </div>
-          <div className="animate-fadeInUp  animate-delay-200">
+          <div className="animate-fadeInUp animate-delay-200">
             <Stats />
           </div>
-          <div className="animate-fadeInUp animate-delay-300">
+          <div className="animate-fadeInUp  animate-delay-300">
             <AboutVideo />
           </div>
-          <div className="auto-marquee-root w-screen max-w-none -mx-20">
+          <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20">
             <AutoMarquee />
           </div>
-          <div className='animate-fedeInDown p-16 rounded-3xl  animate-delay-400'>
+          <div className='animate-fedeInDown p-4 sm:p-6 md:p-8 lg:p-16 rounded-3xl animate-delay-400'>
             <EmployeeAnimation/>
           </div>
-          <div className="animate-fadeInUp p-16  animate-delay-400">
+          <div className="animate-fadeInUp p-4 sm:p-6 md:p-8 lg:p-14 animate-delay-400">
             <Services />
           </div>
           {/* <div className="animate-fadeInUp animate-delay-500">
             <About />
           </div> */}
-          <div className="animate-fadeInUp p-16  animate-delay-600">
+          <div className="animate-fadeInUp p-4 sm:p-6 md:p-8 lg:p-14 animate-delay-600">
             <Work />
           </div>
-          <div className="animate-fadeInUp p-16 animate-delay-700">
+          <div className="animate-fadeInUp p-4 sm:p-6 md:p-8 lg:p-14 animate-delay-700">
             <Blogs />
           </div>
-          <div className="auto-marquee-root w-screen max-w-none -mx-20 pb-5">
+          <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5">
             <AutoMarquee />
           </div>
-          <div className="animate-fadeInUp pb-10 animate-delay-800">
+          <div className="animate-fadeInUp pb-4 sm:pb-6 md:pb-8 lg:pb-10 animate-delay-800">
             <FAQ />
           </div>
           {/* <div className="animate-fadeInUp animate-delay-900">
@@ -116,7 +116,7 @@ const Index = () => {
 
         </main>
       </div>
-      <div className='pl-20 '>
+      <div className='pl-8 sm:pl-10 md:pl-12 lg:pl-20'>
         <Footer />
       </div>
     </div>

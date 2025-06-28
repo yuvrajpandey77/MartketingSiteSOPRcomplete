@@ -25,7 +25,7 @@ const Blogs = () => {
 
   return (
     <section id="blogs" className=" rounded-3xl py-10 relative ">
-      <div className="container mx-auto px-12">
+      <div className="container mx-auto lg:px-12 ">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
             <span className="text-white">THIS IS</span><br/>

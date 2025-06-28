@@ -75,23 +75,23 @@ const Index = () => {
         <div className='pb-8 sm:pb-10 md:pb-12 lg:pb-16'>
           <Header />
         </div>
-        <main className="px-0 pt-10 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
+        <main className=" pt-14 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
           <div className="animate-fadeInUp">
             <Hero />
           </div>
-          <div className="animate-fadeInUp animate-delay-200">
+          <div className="animate-fadeInUp lg:mt-0 mt-4 lg:mb-0 mb-4 animate-delay-200">
             <Stats />
           </div>
-          <div className="animate-fadeInUp  animate-delay-300">
+          <div className="animate-fadeInUpp  animate-delay-300">
             <AboutVideo />
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20">
             <AutoMarquee />
           </div>
-          <div className='animate-fedeInDown p-4 sm:p-6 md:p-8 lg:p-16 rounded-3xl animate-delay-400'>
+          <div className='animate-fedeInDown p-8 sm:p-6 md:p-8 lg:p-16 rounded-3xl animate-delay-400'>
             <EmployeeAnimation/>
           </div>
-          <div className="animate-fadeInUp p-4 sm:p-6 md:p-8 lg:p-14 animate-delay-400">
+          <div className="animate-fadeInUp p-8 sm:p-6 md:p-8 lg:p-14 animate-delay-400">
             <Services />
           </div>
           {/* <div className="animate-fadeInUp animate-delay-500">

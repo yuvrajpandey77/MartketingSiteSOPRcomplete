@@ -38,7 +38,7 @@ const Services = () => {
 
   return (
     <section id="services" className=" rounded-3xl py-10 relative bg-gradient-to-b from-purple-800/70 to-purple-900/20">
-      <div className="container mx-auto px-12">
+      <div className="container mx-auto lg:px-12 px-5">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
             <span className="text-white">OUR</span>
@@ -49,11 +49,11 @@ const Services = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:p-0  lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div 
               key={index}
-              className={`bg-gradient-to-br from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-8 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
               <div className="w-16 h-16 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
                 <service.icon size={32} className="text-white" />

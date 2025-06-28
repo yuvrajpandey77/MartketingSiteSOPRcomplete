@@ -6,7 +6,7 @@ const AboutVideo = () => {
   const navigate = useNavigate();
   return (
     <section className="py-6 sm:py-8 lg:py-10 relative max-w-7xl mx-auto">
-      <div className="p-4 sm:p-8 md:p-12 lg:p-16">
+      <div className="p-8 sm:p-8 md:p-12 lg:p-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video/Image Section */}
           <div className="relative animate-slideInLeft">

@@ -22,7 +22,7 @@ const Stats = () => {
   ];
 
   return (
-    <section className=" relative rounded-3xl font-poppins max-w-6xl mx-auto">
+    <section className=" p-8 lg:p-0 relative rounded-3xl font-poppins max-w-6xl mx-auto">
       <div className="">
         <div className="bg-gradient-to-r from-purple-600 to-purple-800 rounded-3xl p-10 btn-orange-gradient animate-scaleIn">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center ">

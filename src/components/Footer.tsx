@@ -49,25 +49,27 @@ const Footer = () => {
             
             <div className="space-y-4 sm:space-y-6 font-poppins text-white">
               <div className="flex items-center justify-start lg:justify-end space-x-3">
+              <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
+                  <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
+                </div>
                 <span className="text-base sm:text-lg">1207/1208 Mazaya BB2</span>
-                <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
-                  <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
-                </div>
               </div>
               
               <div className="flex items-center justify-start lg:justify-end space-x-3">
+              <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
+                  <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
+                </div>
                 <span className="text-base sm:text-lg">hello@socialpranaam.ae</span>
-                <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
-                  <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
-                </div>
+                
               </div>
               
               
               <div className="flex items-center justify-start lg:justify-end space-x-3">
-                <span className="text-base sm:text-lg">+971 4 442 6518</span>
-                <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
+              <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
                   <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
                 </div>
+                <span className="text-base sm:text-lg">+971 4 442 6518</span>
+                
               </div>
             </div>
           </div>

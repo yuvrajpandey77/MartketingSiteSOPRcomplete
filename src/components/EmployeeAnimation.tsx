@@ -6,7 +6,7 @@ const EmployeeAnimation = () => {
     const navigate = useNavigate();
     return (
         <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20 rounded-3xl relative mx-auto overflow-hidden">  
-            <div className="">
+            <div className="py-4 p-2">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
                     {/* Content Section */}
                     <div className="animate-slideInRight px-4 sm:px-6 lg:pl-10">

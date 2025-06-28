@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Plus } from 'lucide-react';
@@ -43,21 +42,21 @@ const FAQ = () => {
         </div>
 
         {/* FAQ Grid */}
-        <div className="grid lg:grid-cols-2 gap-6  max-w-6xl rounded-3xl mx-auto">
+        <div className="grid  lg:grid-cols-2 gap-6  max-w-6xl rounded-3xl mx-auto">
           {faqs.map((faq, index) => (
             <div key={index} className="card-gradient rounded-2xl overflow-hidden">
               <Accordion type="single" collapsible className="w-full">
                 <AccordionItem value={`item-${index}`} className="border-none">
                   <AccordionTrigger className="flex items-center justify-between p-6 hover:no-underline group">
                     <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 custom-orange-gradient rounded-full flex items-center justify-center text-white font-bold text-lg">
+                      <div className="w-12 h-12 custom-orange-gradient rounded-full flex items-center justify-center text-white font-bold text-lg whitespace-nowrap flex-shrink-0 min-w-[3rem]">
                         {index + 1}
                       </div>
                       <span className="text-white font-semibold text-left text-lg">
                         {faq.question}
                       </span>
                     </div>
-                    <Plus className="text-pink-500 transition-transform group-data-[state=open]:rotate-45" size={24} />
+                    <Plus className="text-orange-500 transition-transform group-data-[state=open]:rotate-45 w-6 h-6 flex-shrink-0" />
                   </AccordionTrigger>
                   <AccordionContent className="px-6 pb-6">
                     <div className="ml-16 text-gray-300 leading-relaxed">

@@ -9,7 +9,7 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center pl-4 sm:pl-12 md:pl-12 lg:pl-20 ml-0 sm:ml-2 md:ml-5 mt-2 sm:mt-3 lg:mt-5">
+          <div className="flex items-center pl-6 sm:pl-12 md:pl-12 lg:pl-20 ml-0 sm:ml-2 md:ml-5 mt-2 sm:mt-3 lg:mt-5">
             <img 
             onClick={async() => {
               navigate('/')

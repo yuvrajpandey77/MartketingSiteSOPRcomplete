@@ -9,9 +9,10 @@ const ContactForm = () => {
 
   return (
     <section id="contact" className="min-h-screen flex flex-col bg-purple-gradient">
+      <Header/>
       <div>
-        {/* Toggle Button - Visible on all screens */}
-        <div className="fixed top-3 sm:top-4 md:top-2 lg:top-4 left-0 z-[999] h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
+        {/* Toggle Button - Visible on all screens except mobile */}
+        <div className="hidden sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 left-0 z-[999] h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
           {/* Top: Button */}
           <button
             className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
@@ -59,14 +60,12 @@ const ContactForm = () => {
           </div>
         )}
       </div>
-      
-      <div className="flex p-4 sm:p-8 md:p-12 lg:p-20">
-        <Header/>
-        <div className="container mx-auto px-4 sm:px-8 md:px-12 lg:px-20 mt-0  lg:mt-5">
+      <div className="flex p-0 sm:p-8 md:p-12 lg:p-20 ">
+        <div className="container mx-auto px-10 sm:px-8 md:px-12 lg:px-20 mt-0  lg:mt-5">
           <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-8 lg:p-8 gap-8 lg:gap-16 items-center">
             {/* Left content */}
-            <div className="animate-slideInLeft pt-20 pl-10 lg:pt-0 lg:pl-0">
-              <h2 className="text-3xl  sm:text-4xl md:text-5xl  lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
+            <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
                 <span className="text-white">GET</span><br />
                 <span className="text-orange-gradient">IN TOUCH</span>
               </h2>
@@ -95,7 +94,7 @@ const ContactForm = () => {
             </div>
 
             {/* Right content - Contact Form */}
-            <div className="animate-slideInRight pt-20 pl-10 lg:pt-0 lg:pl-0">
+            <div className="animate-slideInRight lg:p-10 lg:pt-1 lg:pl-0">
               <div className="bg-gradient-to-br from-purple-600 to-purple-800 rounded-3xl p-6 sm:p-8 lg:p-10">
                 <form className="space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
@@ -168,7 +167,7 @@ const ContactForm = () => {
         </div>
       </div>
       {/* Footer at the bottom, always sticks to page bottom */}
-      <div className='pl-8 sm:pl-10 md:pl-12 lg:pl-20'>
+      <div className='pl-0 sm:pl-10 md:pl-12 lg:pl-20'>
         <Footer />
       </div>
     </section>

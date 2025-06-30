@@ -11,9 +11,9 @@ const Hero = () => {
           {/* Left content */}
           <div className="text-left animate-slideInLeft">
             <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-              <span className="block text-transparent whitespace-nowrap bg-clip-text text-white">BUILD REAL</span>
-              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">BONDS IN THE</span>
-              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">DIGITAL ERA!</span>
+              <span className="block text-transparent whitespace-nowrap bg-clip-text text-white">Build real</span>
+              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">Bonds in the </span>
+              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">Digital era!</span>
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl ml-0 sm:ml-1 font-poppins text-gray-300 mb-6 lg:mb-8 max-w-lg animate-fadeInUp animate-delay-200">

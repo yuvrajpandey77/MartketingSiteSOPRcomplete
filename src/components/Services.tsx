@@ -40,7 +40,7 @@ const Services = () => {
       <div className="container mx-auto lg:px-12 lg:p-5 px-5">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
-            <span className="text-white">Our</span>
+            <span className="silver-gradient-text">Our</span>
             <span className="text-orange-gradient">Services</span>
           </h2>
           <p className="text-2xl font-poppins text-gray-300 max-w-3xl mx-auto">

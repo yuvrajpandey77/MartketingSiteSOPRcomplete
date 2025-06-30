@@ -14,6 +14,7 @@ import AutoMarquee from '@/components/AutoMarquee';
 import Togglebar from '@/components/togglebar';
 import EmployeeAnimation from '@/components/EmployeeAnimation';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
+import PortFolioAnimation from '@/components/PortFolioAnimation';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
@@ -94,12 +95,15 @@ const Index = () => {
           <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-400">
             <Services />
           </div>
+          <div  className='animate-fedeInDown lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 rounded-3xl animate-delay-400'>
+            <PortFolioAnimation />
+          </div>
           {/* <div className="animate-fadeInUp animate-delay-500">
             <About />
           </div> */}
-          <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
+          {/* <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
             <Work />
-          </div>
+          </div> */}
           <div className="animate-fadeInUp lg:-mt-20 p-0 sm:p-6 md:p-8 lg:p-14 animate-delay-700">
             <Blogs />
           </div>

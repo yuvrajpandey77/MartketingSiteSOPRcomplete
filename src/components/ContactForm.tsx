@@ -66,7 +66,7 @@ const ContactForm = () => {
             {/* Left content */}
             <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
               <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-                <span className="text-white">GET</span><br />
+                <span className="silver-gradient-text">GET</span><br />
                 <span className="text-orange-gradient">IN TOUCH</span>
               </h2>
 
@@ -94,7 +94,7 @@ const ContactForm = () => {
             </div>
 
             {/* Right content - Contact Form */}
-            <div className="animate-slideInRight lg:p-10 lg:pt-1 lg:pl-0">
+            <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:pl-0">
               <div className="bg-gradient-to-br from-purple-600 to-purple-800 rounded-3xl p-6 sm:p-8 lg:p-10">
                 <form className="space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
@@ -167,7 +167,7 @@ const ContactForm = () => {
         </div>
       </div>
       {/* Footer at the bottom, always sticks to page bottom */}
-      <div className='pl-0 sm:pl-10 md:pl-12 lg:pl-20'>
+      <div className='pl-0 lg:-mt-20 sm:pl-10 md:pl-12 lg:pl-20'>
         <Footer />
       </div>
     </section>

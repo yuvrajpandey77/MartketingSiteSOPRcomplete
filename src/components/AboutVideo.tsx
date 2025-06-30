@@ -27,7 +27,7 @@ const AboutVideo = () => {
           {/* Content Section */}
           <div className="animate-slideInRight">
             <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-              <span className="text-white">What We Do</span><br/>
+              <span className="silver-gradient-text">What We Do</span><br/>
               <span className="text-orange-gradient"> At Social Pranaam</span><br/>
             </h2>
 

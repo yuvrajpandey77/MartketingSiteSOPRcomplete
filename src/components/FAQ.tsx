@@ -36,7 +36,7 @@ const FAQ = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-black mb-6">
-            <span className="text-white inline-block p-2">FAQS</span><br/>
+            <span className="silver-gradient-text inline-block p-2">FAQS</span><br/>
             <span className=" rounded-2xl text-orange-gradient">QUESTIONS</span>
           </h2>
         </div>

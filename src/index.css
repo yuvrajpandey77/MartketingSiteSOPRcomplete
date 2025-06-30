@@ -238,6 +238,8 @@ html, body {
   background: linear-gradient(90deg, #2D0054 0%, #552D91 100%);
 }
 
+
+
 .bg-purple-opposite-gradient {
   background: linear-gradient(90deg,#552D91 0%, #2D0054 100%);
 }
@@ -245,7 +247,7 @@ html, body {
   font-family: 'Poppins' ,sans-serif !important;
 }
 .silver-gradient-text {
-  background: linear-gradient(90deg, #E3E3E3 0%, #A6A6A6 100%);
+  background: linear-gradient(180deg, #E3E3E3 40%, #a6a6a6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -293,4 +295,16 @@ html, body {
 
 .infinite-scroll-up {
   animation: scroll-up 10s linear infinite;
+}
+
+.infinite-scroll-vertical {
+  animation: scroll-up 30s linear infinite
+}
+
+.tilt-clip {
+  clip-path: polygon(0 0%, 100% 0, 100% 100%, 0 100%);
+}
+
+.tilt-left {
+  transform: rotate(-18deg);
 }

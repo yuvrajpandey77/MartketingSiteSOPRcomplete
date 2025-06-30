@@ -6,10 +6,10 @@ const EmployeeAnimation = () => {
     const navigate = useNavigate();
     return (
         <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20 rounded-3xl relative mx-auto overflow-hidden">  
-            <div className="py-4 p-2">
+            <div className="">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
                     {/* Content Section */}
-                    <div className="animate-slideInRight px-4 sm:px-6 lg:pl-10">
+                    <div className="animate-slideInRight px-4 py-4 lg:py-0 p-2 lg:p-0 sm:px-6 lg:pl-10">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 mt-5 lg:mt-0 lg:mb-8 leading-tight">
                             <span className="text-white text-nowrap">MEET THE TEAM</span><br />
                             <span className="text-orange-gradient">IN DUBAI</span>

@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="custom-orange-gradient py-8 sm:py-12 lg:py-16 px-4 sm:px-8 md:px-12 lg:p-20 relative overflow-hidden">
       {/* Scrolling text at top */}
       <div className="absolute top-0 left-0 right-0 bg-white py-4 sm:py-6 overflow-hidden">
-        <div className="whitespace-nowrap animate-[scroll_20s_linear_infinite]">
+        <div className="whitespace-nowrap animate-[scroll_5s_linear_infinite]">
           <span className="text-orange-gradient font-bold text-lg sm:text-2xl md:text-3xl lg:text-4xl">
             TORONTO-SAUDI WE ARE IN DUBAI-TORONTO-SAUDI WE ARE IN DUBAI-TORONTO-SAUDI WE ARE IN DUBAI-TORONTO-SAUDI WE ARE IN DUBAI-TORONTO-SAUDI WE ARE IN DUBAI-
           </span>

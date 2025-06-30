@@ -11,16 +11,15 @@ const Hero = () => {
           {/* Left content */}
           <div className="text-left animate-slideInLeft">
             <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-              <span className="block text-transparent whitespace-nowrap bg-clip-text text-white">Build real</span>
-              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">Bonds in the </span>
-              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">Digital era!</span>
+              <span className="block text-transparent whitespace-nowrap bg-clip-text text-white">Building Bonds</span>
+              <span className="block mt-2 lg:mt-5 text-white whitespace-nowrap">Digitally!</span>
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl ml-0 sm:ml-1 font-poppins text-gray-300 mb-6 lg:mb-8 max-w-lg animate-fadeInUp animate-delay-200">
-            Social Pranaam bridges tradition and technology, helping you share respectful greetings, build genuine relationships, and stay emotionally connected — no matter where you are.</p>
+            At Social Pranaam, we help brands grow by connecting with the right audience — authentically, creatively, and consistently.</p>
 
             <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
-              LET'S GET SOCIAL
+            Let’s Build Together
             </button>
           </div>
 

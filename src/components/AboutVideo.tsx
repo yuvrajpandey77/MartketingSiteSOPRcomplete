@@ -27,19 +27,16 @@ const AboutVideo = () => {
           {/* Content Section */}
           <div className="animate-slideInRight">
             <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-              <span className="text-white">WHAT WE DO</span><br/>
-              <span className="text-white">AT OUR </span>
-              <span className="text-orange-gradient">SOCIAL</span><br/>
-              <span className="text-orange-gradient ">MEDIA AGENCY</span><br/>
-              <span className="text-orange-gradient">IN DUBAI</span>
+              <span className="text-white">What We Do</span><br/>
+              <span className="text-orange-gradient"> At Social Pranaam</span><br/>
             </h2>
 
             <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">
-              We're a team of creatives excelling in the social media sphere. We're the full package - the guys and girls to take your Dubai social media game to the next level. And with 4.8 billion social media users worldwide, you can't afford to let your game go stale. So, get in touch today - you know you want to.
+            Rooted in Lucknow’s rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow. We believe every brand has a story worth telling — and we’re here to bring it to life digitally, creatively, and authentically.
             </p>
 
             <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
-              LET'S GET SOCIAL
+            Know More
             </button>
           </div>
         </div>

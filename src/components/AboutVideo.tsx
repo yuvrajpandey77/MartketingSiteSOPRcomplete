@@ -9,12 +9,12 @@ const AboutVideo = () => {
       <div className="p-8 sm:p-8 md:p-12 lg:p-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video/Image Section */}
-          <div className="relative animate-slideInLeft">
-            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500">
+          <div className="relative animate-slideInLeft flex w-[325px] h-[330px] sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
+            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-full h-full">
               <img 
-                src="/Photos-uploads/7448863e-3910-4370-8c04-4a6e29eb28e9.png" 
+                src="/Photos-uploads/videoSectionImage.jpg" 
                 alt="Social Media Agency in Dubai" 
-                className="w-full h-auto"
+                className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 flex items-center justify-center">
                 <button className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
@@ -32,7 +32,7 @@ const AboutVideo = () => {
             </h2>
 
             <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">
-            Rooted in Lucknow’s rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow. We believe every brand has a story worth telling — and we’re here to bring it to life digitally, creatively, and authentically.
+            Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow. We believe every brand has a story worth telling — and we're here to bring it to life digitally, creatively, and authentically.
             </p>
 
             <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>

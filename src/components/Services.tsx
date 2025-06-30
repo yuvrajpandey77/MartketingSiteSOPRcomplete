@@ -1,6 +1,5 @@
-
 import React from 'react';
-import { Camera, Users, TrendingUp, MessageSquare, Video, Heart } from 'lucide-react';
+import { Camera, Users, TrendingUp, MessageSquare, Video, Heart, AppWindow, AppWindowMac, Code, GitCommitVerticalIcon, BoxIcon } from 'lucide-react';
 
 const Services = () => {
   const services = [
@@ -16,37 +15,36 @@ const Services = () => {
     },
     {
       icon: TrendingUp,
-      title: "Digital Marketing",
-      description: "Data-driven marketing campaigns that increase your reach and drive meaningful business results."
+      title: "Digital Ad Strategy",
+      description: "Data-driven digital advertising campaigns that maximize your reach and deliver measurable results."
     },
     {
-      icon: MessageSquare,
-      title: "Community Building",
-      description: "Build and nurture engaged communities that become loyal brand advocates and drive organic growth."
+      icon: AppWindow,
+      title: "Website & Software Development",
+      description: "Custom website and software solutions tailored to your business needs for a seamless digital experience."
     },
     {
-      icon: Video,
-      title: "Video Production",
-      description: "High-quality video content from concept to completion, optimized for social media platforms."
+      icon: Code,
+      title: "App Development",
+      description: "End-to-end mobile app development to bring your ideas to life and engage your audience on the go."
     },
     {
-      icon: Heart,
-      title: "Brand Strategy",
-      description: "Comprehensive brand strategy development that aligns with your business goals and resonates with your audience."
-    }
+      icon: BoxIcon,
+      title: "E-Commerce Solution",
+      description: "Robust e-commerce platforms designed to grow your online business and enhance customer experience."
+    },
   ];
 
   return (
     <section id="services" className=" rounded-3xl py-10 relative bg-gradient-to-b from-purple-800/70 to-purple-900/20">
-      <div className="container mx-auto lg:px-12 px-5">
+      <div className="container mx-auto lg:px-12 lg:p-5 px-5">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
-            <span className="text-white">OUR</span>
-            <span className="text-orange-gradient"> SERVICES</span>
+            <span className="text-white">Our</span>
+            <span className="text-orange-gradient">Services</span>
           </h2>
           <p className="text-2xl font-poppins text-gray-300 max-w-3xl mx-auto">
-            We offer comprehensive social media solutions that transform your digital presence and drive real business growth.
-          </p>
+          We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:p-0  lg:grid-cols-3 gap-8">

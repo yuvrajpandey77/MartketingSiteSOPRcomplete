@@ -72,14 +72,14 @@ const Index = () => {
         </div>
       <div className="min-h-screen pl-2 sm:pl-10 md:pl-12 lg:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
         {/* Toggle Bar Button and Overlay */}
-        <div className='pb-8 sm:pb-10 md:pb-12 lg:pb-16'>
+        <div className='pb-8 sm:pb-10 -mt-20 lg:-mt-0 md:pb-12 lg:pb-16'>
           <Header />
         </div>
         <main className="pt-14 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
           <div className="animate-fadeInUp">
             <Hero />
           </div>
-          <div className="animate-fadeInUp lg:mt-0 mt-4 lg:mb-0 mb-4 animate-delay-200">
+          <div className="animate-fadeInUp -mt-20 lg:mt-0 mt-4 lg:mb-0 mb-4 animate-delay-200">
             <Stats />
           </div>
           <div className="animate-fadeInUpp  animate-delay-300">

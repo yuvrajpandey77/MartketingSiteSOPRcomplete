@@ -19,17 +19,17 @@ const Hero = () => {
             At Social Pranaam, we help brands grow by connecting with the right audience — authentically, creatively, and consistently.</p>
 
             <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
-            Let’s Build Together
+            Let's Build Together
             </button>
           </div>
 
           {/* Right content - Image */}
           <div className="flex animate-slideInRight">
-            <div className="relative m-auto lg:left-16 flex">
+            <div className="relative m-auto lg:right-8 flex w-[325px] h-[330px] sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
               <img
-                src="/Photos-uploads/MARKETING.jpg"
+                src="/Photos-uploads/MARKETING.png"
                 alt="Social Media Production"
-                className="w-full sm:w-[90%] lg:w-[80%] h-auto max-w-lg rounded-3xl shadow-2xl hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover rounded-3xl shadow-2xl hover:scale-105 transition-transform duration-500"
               />
             </div>
           </div>

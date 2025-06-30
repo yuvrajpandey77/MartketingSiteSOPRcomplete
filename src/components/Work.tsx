@@ -3,7 +3,7 @@ import React from 'react';
 const Work = () => {
   return (
     <section id="work" className="rounded-3xl py-6 sm:py-8 lg:py-10 relative bg-gradient-to-b from-purple-800/70 to-purple-900/20">
-      <div className="container mx-auto px-4 sm:px-8 md:px-12 ">
+      <div className="container mx-auto px-4 lg:p-5 sm:px-8 md:px-12 ">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left content - Portfolio showcase */}
           <div className="animate-slideInLeft">

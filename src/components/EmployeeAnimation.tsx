@@ -11,14 +11,13 @@ const EmployeeAnimation = () => {
                     {/* Content Section */}
                     <div className="animate-slideInRight px-4 py-4 lg:py-0 p-2 lg:p-0 sm:px-6 lg:pl-10">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 mt-5 lg:mt-0 lg:mb-8 leading-tight">
-                            <span className="text-white text-nowrap">Meet the Team</span><br />
-                            <span className="text-orange-gradient"> of Social Pranaam</span>
+                            <span className="text-white text-nowrap">Meet the  </span><br />
+                            <span className="text-orange-gradient">Social Pranaam</span><span>Team</span> 
                         </h2>
 
                         <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">
-                        We’re more than just a team — we’re a creative family bound by passion, purpose, and a shared belief in the power of digital storytelling.
+                        We’re a creative family driven by passion and purpose. From strategy to storytelling, each of us brings something unique — all united by one goal: connecting brands with people in meaningful ways. 
 
-Each member of our crew brings something unique to the table — whether it's strategy, design, content, or campaign execution — but what unites us is our commitment to building real connections between brands and their audiences.
                         </p>
 
                         <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>

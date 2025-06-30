@@ -123,21 +123,19 @@ const PortFolioAnimation = () => {
                         </div>
                     </div>
                     {/* Content Section */}
-                    <div className="animate-slideInRight pr-10 p-10 lg:p-0">
+                    <div className="animate-slideInRight pr-10 p-10  lg:pr-10 lg:p-0 lg:px-0">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-                            <span className="silver-gradient-text">SOCIAL MEDIA</span><br />
-                            <span className="silver-gradient-text">MARKETING IN</span><br />
-                            <span className="silver-gradient-text">UAE - </span>
-                            <span className="text-orange-gradient">OUR</span><br />
-                            <span className="text-orange-gradient">PORTFOLIO</span>
+                            <span className="silver-gradient-text">What We've</span><br />
+                            <span className="silver-gradient-text">Done at </span><br />
+                            <span className="text-orange-gradient">Social Pranaam </span>
+
                         </h2>
 
                         <p className="text-base sm:text-lg lg:text-xl text-gray-300 mb-6 lg:mb-8 leading-relaxed font-poppins">
-                            We've worked with some amazing names, creating engaging content for their social media accounts. But don't just take our word for it; take a look through our portfolio instead and see for yourself why we're the number one social media marketing agency in Dubai.
-                        </p>
+                        From bold branding and eye-catching designs to impactful campaigns and compelling digital content, each project reflects our passion for innovation and results-driven strategy.                        </p>
 
                         <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105">
-                            SEE OUR CASE STUDIES
+                        Explore More
                         </button>
                     </div>
                 </div>

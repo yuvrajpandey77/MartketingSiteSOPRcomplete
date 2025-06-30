@@ -12,7 +12,7 @@
 }
 
 .auto-marquee-root .marquee {
-	--marquee--colour: #ff7b08ab;
+	--marquee--colour: #FF3C00;
 	--marquee--repeat-count: 6;
 	--marquee--base-duration: 1s;
 	--marquee--repeat-size: calc(100% / var(--marquee--repeat-count));
@@ -30,7 +30,7 @@
 .auto-marquee-root .marquee:nth-child(even) {
 	--marquee--direction: -2;
 	transform: rotate(4deg);
-	background: #ff7b00;
+	background:#FF7A00;
 	color:white;
 }
 
@@ -102,3 +102,8 @@
 .auto-marquee-root [aria-pressed="true"] + * .auto-marquee-root .marquee--inner {
 	animation-play-state: paused !important;
 } 
+
+.custom-orange-gradient {
+	background: linear-gradient(180deg, #FF7A00 0%, #FF3C00 100%);
+	color: white;
+  }

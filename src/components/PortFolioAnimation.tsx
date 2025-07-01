@@ -16,51 +16,51 @@ const PortFolioAnimation = () => {
                             <div className="flex gap-2 sm:gap-3 lg:gap-6 overflow-x-auto">
                                 <div className="flex flex-col gap-4 sm:gap-6 lg:gap-18">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
@@ -69,51 +69,51 @@ const PortFolioAnimation = () => {
                             <div className="flex gap-2 sm:gap-3 mt-4 sm:mt-6">
                                 <div className="flex flex-col gap-4 sm:gap-6">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />
                                     <img
-                                        src="/Photos-uploads/testingimage.jpeg"
+                                        src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
                                         className="w-full h-[220px] sm:w-[388.42px] sm:h-[468.24px] rounded-3xl object-cover"
                                     />

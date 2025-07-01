@@ -12,7 +12,7 @@ const AboutVideo = () => {
           <div className="relative animate-slideInLeft flex w-[325px] h-[330px] sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
             <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-full h-full">
               <img 
-                src="/Photos-uploads/videoSectionImage.jpg" 
+                src="/Photos-uploads/videoSectionImage.webp" 
                 alt="Social Media Agency in Dubai" 
                 className="w-full h-full object-cover"
               />

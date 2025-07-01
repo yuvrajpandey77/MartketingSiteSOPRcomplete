@@ -14,7 +14,7 @@ const Header = () => {
             onClick={async() => {
               navigate('/')
             }}
-              src="/Photos-uploads/social pranaam.png" 
+              src="/Photos-uploads/social pranaam.webp" 
               alt="Social Pranaam" 
               className="h-8 sm:h-10 lg:h-12 w-auto cursor-pointer"
             />

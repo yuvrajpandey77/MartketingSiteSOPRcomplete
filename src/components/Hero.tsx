@@ -27,7 +27,7 @@ const Hero = () => {
           <div className="flex animate-slideInRight">
             <div className="relative m-auto lg:right-8 flex w-[325px] h-[330px] sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
               <img
-                src="/Photos-uploads/MARKETING.png"
+                src="/Photos-uploads/MARKETING.webp"
                 alt="Social Media Production"
                 className="w-full h-full object-cover rounded-3xl shadow-2xl hover:scale-105 transition-transform duration-500"
               />

@@ -73,7 +73,7 @@ const Index = () => {
         </div>
       <div className="min-h-screen pl-2 sm:pl-10 md:pl-12 lg:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
         {/* Toggle Bar Button and Overlay */}
-        <div className='pb-8 sm:pb-10 -mt-20 lg:-mt-0 md:pb-12 lg:pb-16'>
+        <div className='pb-8 sm:pb-10 -mt-0 lg:-mt-0 md:pb-12 lg:pb-16'>
           <Header />
         </div>
         <main className="pt-14 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">

@@ -43,7 +43,7 @@ const Services = () => {
             <span className="silver-gradient-text">Our </span>
             <span className="text-orange-gradient">Services</span>
           </h2>
-          <p className="text-2xl font-poppins text-gray-300 max-w-3xl mx-auto">
+          <p className="lg:text-2xl text-lg font-poppins text-gray-300 max-w-3xl mx-auto">
           We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 

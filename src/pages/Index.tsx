@@ -78,13 +78,13 @@ const Index = () => {
           <Header />
         </div>
         <main className="pt-14 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
-          <div className="animate-fadeInUp lg:-mt-0 -mt-10">
+          <div className="animate-fadeInUp -mt-0">
             <Hero />
           </div>
-          <div className="animate-fadeInUp  -mt-24 lg:-mt-20 lg:mt-0 mt-4 lg:mb-0 mb-4 animate-delay-200">
+          <div className="animate-fadeInUp  -mt-20 lg:-mt-20 lg:mt-0 mt-4 lg:mb-0 mb-4 animate-delay-200">
             <Stats />
           </div>
-          <div className="animate-fadeInUpp lg:-mt-0 -mt-4 animate-delay-300">
+          <div className="animate-fadeInUpp lg:-mt-0 -mt-3 animate-delay-300">
             <AboutVideo />
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20">

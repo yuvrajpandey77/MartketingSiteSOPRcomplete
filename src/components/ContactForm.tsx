@@ -66,8 +66,8 @@ const ContactForm = () => {
             {/* Left content */}
             <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
               <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
-                <span className="silver-gradient-text">GET</span><br />
-                <span className="text-orange-gradient">IN TOUCH</span>
+                <span className="silver-gradient-text">Get</span><br />
+                <span className="text-orange-gradient">In Touch</span>
               </h2>
 
               <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed">
@@ -108,7 +108,7 @@ const ContactForm = () => {
                     </div>
                     <div>
                       <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
-                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
+                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-orange-500 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
                         <option value="">Content Creation</option>
                         <option value="">Social Media Management</option>
                         <option value="">Digital Marketing</option>

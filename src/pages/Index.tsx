@@ -23,7 +23,7 @@ const Index = () => {
     <div className="overflow-x-hidden">
       <div>
         {/* Toggle Button - Visible on all screens except mobile */}
-        <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0  right-9 lg:right-0 z-[999] lg:h-full sm:h-full  w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
+        <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0  right-9 lg:right-0 z-[999] lg:h-full   w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
           {/* Top: Button */}
           <button
             className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
@@ -36,7 +36,7 @@ const Index = () => {
 
           </button>
           {/* Bottom: Social Icons */}
-          <div className="hidden sm:flex flex-col items-center gap-1 sm:gap-0 mb-2">
+          <div className="hidden sm:hidden lg:flex flex-col items-center gap-1 sm:gap-0 mb-2">
             <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
               <Facebook size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
             </a>

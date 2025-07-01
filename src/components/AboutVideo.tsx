@@ -14,6 +14,8 @@ const AboutVideo = () => {
               <img 
                 src="/Photos-uploads/videoSectionImage.webp" 
                 alt="Social Media Agency in Dubai" 
+                width={400}
+                height={400}
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 flex items-center justify-center">

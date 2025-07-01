@@ -12,19 +12,19 @@ const ContactForm = () => {
       <Header/>
       <div>
         {/* Toggle Button - Visible on all screens except mobile */}
-        <div className="hidden sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 left-0 z-[999] h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
+        <div className="sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0 right-9 lg:right-0 z-[999] lg:h-full sm:h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
           {/* Top: Button */}
           <button
             className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
             onClick={() => setShowTogglebar(true)}
             aria-label="Open menu"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="white" className="size-8 sm:size-8 md:size-8 lg:size-10">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" className="size-10">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h16.5" />
             </svg>
           </button>
           {/* Bottom: Social Icons */}
-          <div className="flex flex-col items-center gap-1 sm:gap-2 mb-2">
+          <div className="hidden sm:flex flex-col items-center gap-1 sm:gap-0 mb-2">
             <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
               <Facebook size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
             </a>
@@ -39,10 +39,12 @@ const ContactForm = () => {
         {/* Overlay */}
         {showTogglebar && (
           <div className="fixed inset-0 z-[999]">
-            <div className="absolute top-0 left-0 w-[85%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden">
+            {/* Optional: click outside to close */}
+            <div className="absolute inset-0  z-40" onClick={() => setShowTogglebar(false)} />
+            <div className="absolute top-0 left-0 w-[100%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden z-[999]">
               {/* Close button */}
               <button
-                className="absolute top-3 sm:top-4 md:top-6 lg:top-9 left-3 sm:left-4 md:left-6 lg:left-9 z-50 p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
+                className="absolute top-7 lg:w-10 sm:w-10  sm:top-4 md:top-6 lg:top-10 right-10 sm:left-4 md:left-6 lg:left-9 z-[999] p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
                 onClick={() => setShowTogglebar(false)}
                 aria-label="Close menu"
               >
@@ -55,8 +57,6 @@ const ContactForm = () => {
                 <Togglebar />
               </div>
             </div>
-            {/* Optional: click outside to close */}
-            <div className="absolute inset-0" onClick={() => setShowTogglebar(false)} />
           </div>
         )}
       </div>
@@ -95,7 +95,7 @@ const ContactForm = () => {
 
             {/* Right content - Contact Form */}
             <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:-mx-12 lg:pl-0">
-              <div className="custom-orange-gradient rounded-3xl p-6 sm:p-8 lg:p-10">
+              <div className=" bg-purple-900/60  backdrop-blur rounded-3xl p-6 sm:p-8 lg:p-10">
                 <form className="space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                     <div>
@@ -108,7 +108,7 @@ const ContactForm = () => {
                     </div>
                     <div>
                       <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
-                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-orange-500 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
+                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
                         <option value="">Content Creation</option>
                         <option value="">Social Media Management</option>
                         <option value="">Digital Marketing</option>

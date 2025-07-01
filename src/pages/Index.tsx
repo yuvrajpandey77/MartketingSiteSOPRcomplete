@@ -23,7 +23,7 @@ const Index = () => {
     <div className="overflow-x-hidden">
       <div>
         {/* Toggle Button - Visible on all screens except mobile */}
-        <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0 right-0 z-[999] lg:h-full sm:h-full  w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
+        <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0  right-9 lg:right-0 z-[999] lg:h-full sm:h-full  w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
           {/* Top: Button */}
           <button
             className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
@@ -56,7 +56,7 @@ const Index = () => {
             <div className="absolute top-0 left-0 w-[100%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden z-[999]">
               {/* Close button */}
               <button
-                className="absolute top-7 lg:w-10 sm:w-10  sm:top-4 md:top-6 lg:top-10 right-2 sm:left-4 md:left-6 lg:left-9 z-[999] p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
+                className="absolute top-7 lg:w-10 sm:w-10  sm:top-4 md:top-6 lg:top-10 right-10 sm:left-4 md:left-6 lg:left-9 z-[999] p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
                 onClick={() => setShowTogglebar(false)}
                 aria-label="Close menu"
               >

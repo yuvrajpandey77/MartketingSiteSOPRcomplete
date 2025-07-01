@@ -1,6 +1,6 @@
 import React from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { Plus } from 'lucide-react';
+import { Minus, Plus } from 'lucide-react';
 
 const FAQ = () => {
   const faqs = [
@@ -36,7 +36,7 @@ const FAQ = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-black mb-6">
-            <span className="silver-gradient-text inline-block p-2">Insights </span><br/>
+            <span className="silver-gradient-text inline-block p-2">Insights </span><br />
             <span className=" rounded-2xl text-orange-gradient">That Matter</span>
           </h2>
         </div>
@@ -56,8 +56,7 @@ const FAQ = () => {
                         {faq.question}
                       </span>
                     </div>
-                    <Plus className="text-orange-500 transition-transform group-data-[state=open]:rotate-45 w-6 h-6 flex-shrink-0" />
-                  </AccordionTrigger>
+                      <Plus  className="text-orange-500 transition-transform group-data-[state=open]:h-0 w-6 h-6 flex-shrink-0"  />                  </AccordionTrigger>
                   <AccordionContent className="px-6 pb-6">
                     <div className="ml-16 text-gray-300 leading-relaxed">
                       {faq.answer}

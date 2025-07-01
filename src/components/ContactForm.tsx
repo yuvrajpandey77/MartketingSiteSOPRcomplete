@@ -94,21 +94,21 @@ const ContactForm = () => {
             </div>
 
             {/* Right content - Contact Form */}
-            <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:pl-0">
+            <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:-mx-12 lg:pl-0">
               <div className="custom-orange-gradient rounded-3xl p-6 sm:p-8 lg:p-10">
                 <form className="space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                     <div>
-                      <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">NAME</label>
+                      <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">NAME</label>
                       <input
                         type="text"
                         placeholder="Your Name"
-                        className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                        className="w-full px-3 font-poppins sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                       />
                     </div>
                     <div>
-                      <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">INQUIRING ABOUT</label>
-                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none transition-colors">
+                      <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
+                      <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
                         <option value="">Content Creation</option>
                         <option value="">Social Media Management</option>
                         <option value="">Digital Marketing</option>
@@ -119,38 +119,38 @@ const ContactForm = () => {
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                     <div>
-                      <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">EMAIL</label>
+                      <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">EMAIL</label>
                       <input
                         type="email"
                         placeholder="Your Email"
-                        className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                        className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                       />
                     </div>
                     <div>
-                      <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">PHONE NUMBER</label>
+                      <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">PHONE NUMBER</label>
                       <input
                         type="tel"
                         placeholder="+971 XXXXXXXXX"
-                        className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                        className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">BUSINESS NAME</label>
+                    <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">BUSINESS NAME</label>
                     <input
                       type="text"
                       placeholder="Your Business"
-                      className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                      className="w-full px-3 sm:px-4 py-2 font-poppins   sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-white font-bold mb-2 text-sm uppercase tracking-wide">ADDITIONAL NOTES</label>
+                    <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">ADDITIONAL NOTES</label>
                     <textarea
                       rows={4}
                       placeholder="Anything you would like to add?"
-                      className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors resize-none"
+                      className="w-full px-3 sm:px-4 py-2 sm:py-3 font-poppins bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors resize-none"
                     ></textarea>
                   </div>
 

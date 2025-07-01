@@ -95,7 +95,7 @@ const ContactForm = () => {
 
             {/* Right content - Contact Form */}
             <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:pl-0">
-              <div className="bg-gradient-to-br from-purple-600 to-purple-800 rounded-3xl p-6 sm:p-8 lg:p-10">
+              <div className="custom-orange-gradient rounded-3xl p-6 sm:p-8 lg:p-10">
                 <form className="space-y-4 sm:space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                     <div>

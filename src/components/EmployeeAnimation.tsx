@@ -12,7 +12,7 @@ const EmployeeAnimation = () => {
                     <div className="animate-slideInRight px-4 py-4 lg:py-0 p-2 lg:p-0 sm:px-6 lg:pl-10">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 mt-5 lg:mt-0 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text text-nowrap">Meet the  </span><br />
-                            <span className="text-orange-gradient">Social Pranaam </span><span className='silver-gradient-text'>Team</span> 
+                            <span className="text-orange-gradient">Social Pranaam Team</span>
                         </h2>
 
                         <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">

@@ -8,14 +8,14 @@ const Togglebar = () => {
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left content */}
-          <div className="animate-slideInLeft">
+          <div className="animate-slideInLeft  sm:p-0 lg:p-0 p-0">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight text-white">
               
             </h2>
-            <p className="text-base sm:text-lg lg:text-xl text-white/90 mb-4 sm:mb-6 leading-relaxed font-poppins">
+            <p className="text-sm sm:text-lg lg:text-xl text-white/90 mb-0 sm:mb-6 leading-relaxed font-poppins">
               We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
             </p>
-            <p className="text-sm sm:text-base lg:text-lg font-poppins text-white/80 mb-6 lg:mb-8">
+            <p className="text-sm sm:text-base lg:text-lg font-poppins text-white/80 mb-3 lg:mb-8">
               Connect with us today to explore how we can elevate your brand! SAY HELLO TODAY!
             </p>
             <div className="space-y-3 sm:space-y-4 text-white/90">
@@ -35,32 +35,32 @@ const Togglebar = () => {
           </div>
 
           {/* Right content - Navigation Menu */}
-          <div className="animate-slideInRight">
-            <div className="bg-gradient-to-br from-purple-900/20 to-purple-800/10 backdrop-blur-sm rounded-3xl p-6 sm:p-8">
-              <button className="btn-orange-gradient px-6 sm:px-8 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
+          <div className="animate-slideInRight -mt-8 ">
+            <div className="bg-gradient-to-br from-purple-900/20 to-purple-800/10 backdrop-blur-sm rounded-3xl p-6  sm:p-8">
+              <button className="btn-orange-gradient px-3 sm:px-8 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL
               </button>
               
-              <nav className="space-y-4 sm:space-y-6">
-                <a href="#home" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+              <nav className="space-y-2 sm:space-y-6">
+                <a href="#home" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   HOME
                 </a>
-                <a href="#about" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#about" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   ABOUT US
                 </a>
-                <a href="#services" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#services" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   WHAT WE DO
                 </a>
-                <a href="#work" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#work" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   OUR CLIENTS
                 </a>
-                <a href="#work" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#work" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   OUR WORK
                 </a>
-                <a href="#blogs" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#blogs" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   BLOGS
                 </a>
-                <a href="#contact" className="block text-2xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#contact" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   GET IN TOUCH
                 </a>
               </nav>

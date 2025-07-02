@@ -52,8 +52,8 @@ const Index = () => {
         {showTogglebar && (
           <div className="fixed inset-0 z-[999]">
             {/* Optional: click outside to close */}
-            <div className="absolute inset-0  z-40" onClick={() => setShowTogglebar(false)} />
-            <div className="absolute top-0 left-0 w-[100%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden z-[999]">
+            <div className="absolute inset-0   z-40" onClick={() => setShowTogglebar(false)} />
+            <div className="absolute top-0 left-0 w-[100%] sm:w-[80%] md:w-[80%] lg:w-[80%] xl:w-[80%] h-full  bg-gradient-to-b from-purple-600/20 to-purple-900 shadow-2xl overflow-hidden z-[999]">
               {/* Close button */}
               <button
                 className="absolute top-7 lg:w-10 sm:w-10  sm:top-4 md:top-6 lg:top-10 right-10 sm:left-4 md:left-6 lg:left-9 z-[999] p-2 bg-white/80 rounded-full hover:bg-white transition-colors"
@@ -65,7 +65,7 @@ const Index = () => {
                   <line x1="6" y1="6" x2="18" y2="18" />
                 </svg>
               </button>
-              <div className='flex h-[100%]'>
+              <div className='flex  h-[100%]'>
                 <Togglebar />
               </div>
             </div>
@@ -81,10 +81,10 @@ const Index = () => {
           <div className="animate-fadeInUp -mt-0">
             <Hero />
           </div>
-          <div className="animate-fadeInUp   lg:-mt-20  lg:mt-0 -mt-20 lg:mb-0 mb-4 animate-delay-200">
+          <div className="animate-fadeInUp  mt-4 lg:-mt-20  lg:mt-0  lg:mb-0 lg:mb-4  animate-delay-200">
             <Stats />
           </div>
-          <div className="animate-fadeInUpp lg:-mt-0 -mt-2 animate-delay-300">
+          <div className="animate-fadeInUpp lg:-mt-0 -mt-4 animate-delay-300">
             <AboutVideo />
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20">

@@ -37,7 +37,7 @@ const FAQ = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-black mb-6">
             <span className="silver-gradient-text inline-block p-2">Insights </span><br />
-            <span className=" rounded-2xl text-orange-gradient">That Matter</span>
+            <span className="  text-orange-gradient">That Matter</span>
           </h2>
         </div>
 

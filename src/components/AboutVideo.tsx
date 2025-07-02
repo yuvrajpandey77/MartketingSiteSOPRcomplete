@@ -9,13 +9,13 @@ const AboutVideo = () => {
       <div className="p-8 sm:p-8 md:p-12 lg:p-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video/Image Section */}
-          <div className="relative animate-slideInLeft flex w-[325px] h-[330px] sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
-            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-full h-full">
+          <div className="relative animate-slideInLeft flex ">
+            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500w-[250px] h-[300px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
               <img 
                 src="/Photos-uploads/videoSectionImage.webp" 
                 alt="Social Media Agency in Dubai" 
-                width={400}
-                height={400}
+                // width={400}
+                // height={400}
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 flex items-center justify-center">

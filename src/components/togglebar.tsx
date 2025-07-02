@@ -8,7 +8,7 @@ const Togglebar = () => {
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center ">
           {/* Left content */}
-          <div className="animate-slideInLeft pt-[100%] sm:p-0 lg:p-0 p-0">
+          <div className="animate-slideInLeft pt-4 sm:pt-8 lg:pt-[110%] p-0">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight text-white">
               
             </h2>
@@ -35,7 +35,7 @@ const Togglebar = () => {
           </div>
 
           {/* Right content - Navigation Menu */}
-          <div className="animate-slideInRight -mt-[210%] lg:-mt-0 ">
+          <div className="animate-slideInRight mt-0 lg:-mt-0">
             <div className="bg-purple-900/60  backdrop-blur rounded-3xl p-6  sm:p-8">
               <button className="btn-orange-gradient px-3 sm:px-8 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL

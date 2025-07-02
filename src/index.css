@@ -321,3 +321,23 @@ html, body {
 .tilt-left {
   transform: rotate(-18deg);
 }
+
+/* For Chrome, Edge, Safari */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px;
+  background: #3b0764; /* purple-900 */
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #a78bfa; /* purple-400 */
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed; /* purple-600 */
+}
+
+/* For Firefox */
+.custom-scrollbar {
+  scrollbar-color: #a78bfa #3b0764;
+  scrollbar-width: thin;
+}

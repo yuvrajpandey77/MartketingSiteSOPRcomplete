@@ -24,7 +24,7 @@ const Blogs = () => {
   ];
 
   return (
-    <section id="blogs" className="  -ml-10 -mr-10 py-10 relative ">
+    <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 lg:-ml-0 py-10 relative ">
       <div className="container mx-auto lg:px-12 ">
         <div className="text-center p-10 mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
@@ -40,7 +40,7 @@ const Blogs = () => {
           {blogs.map((blog, index) => (
             <div 
               key={index}
-              className={`bg-gradient-to-br  w-80 h-85 from-purple-600 to-purple-800 rounded-3xl p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br  lg:w-80 h-85 from-purple-600 to-purple-800 rounded-3xl p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
               <div className="text-6xl mb-6 text-center">{blog.image}</div>
               <div className="text-sm font-poppins text-white/80 mb-4">{blog.category}</div>

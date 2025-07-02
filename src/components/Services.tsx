@@ -36,7 +36,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="  py-10 -ml-2 -mr-2 relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
+    <section id="services" className="  py-10 -ml-2 -mr-2 lg:-ml-0 lg:-mr-0 lg:rounded-3xl relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
       <div className="container mx-auto lg:px-12 lg:p-5  px-0">
         <div className="text-center mb-16 p-10 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
@@ -47,7 +47,7 @@ const Services = () => {
           We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 
-        <div className="grid -mt-10 custom-scrollbar mr-1 gap-[80%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
+        <div className="grid -mt-10 custom-scrollbar  mr-1 gap-[80%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
           {services.map((service, index) => (
             <div 
               key={index}

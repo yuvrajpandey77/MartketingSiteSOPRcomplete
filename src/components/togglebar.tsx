@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 const Togglebar = () => {
   const navigate = useNavigate();
   return (
-    <section id="about" className="p-4 sm:p-8 md:p-12 lg:p-20 relativebg-gradient-to-b from-purple-800/20 to-purple-900/10 backdrop-blur-2xl ">
+    <section id="about" className="p-4 sm:p-8 md:p-12 lg:p-20 bg-gradient-to-b from-purple-600/20 to-purple-900 backdrop-blur-lg ">
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center ">
           {/* Left content */}
@@ -36,7 +36,7 @@ const Togglebar = () => {
 
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight mt-0 lg:-mt-0">
-            <div className="bg-purple-900/60  backdrop-blur rounded-3xl p-6  sm:p-8">
+            <div className="bg-purple-900/90  backdrop-blur rounded-3xl p-6  sm:p-8">
               <button className="btn-orange-gradient px-3 sm:px-8 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL
               </button>

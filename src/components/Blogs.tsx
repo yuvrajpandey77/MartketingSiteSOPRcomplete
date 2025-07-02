@@ -26,7 +26,7 @@ const Blogs = () => {
   return (
     <section id="blogs" className="  -ml-10 -mr-10 py-10 relative ">
       <div className="container mx-auto lg:px-12 ">
-        <div className="text-center mb-16 animate-fadeInUp">
+        <div className="text-center p-10 mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
             <span className="silver-gradient-text">Words That </span><br/>
             <span className="text-orange-gradient">Inspire Us</span>
@@ -36,7 +36,7 @@ const Blogs = () => {
           Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
         </div>
 
-        <div className="grid custom-scrollbar grid-cols-3 gap-80 overflow-auto md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        <div className="grid custom-scrollbar grid-cols-3 gap-[76%] overflow-auto md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {blogs.map((blog, index) => (
             <div 
               key={index}

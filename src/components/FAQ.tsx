@@ -40,7 +40,6 @@ const FAQ = () => {
             <span className="  text-orange-gradient">That Matter</span>
           </h2>
         </div>
-
         {/* FAQ Grid */}
         <div className="grid  lg:grid-cols-2 gap-6  max-w-6xl rounded-3xl mx-auto">
           {faqs.map((faq, index) => (
@@ -71,5 +70,4 @@ const FAQ = () => {
     </section>
   );
 };
-
 export default FAQ;

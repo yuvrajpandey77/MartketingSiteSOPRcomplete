@@ -10,7 +10,7 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center relative">
           {/* Left content */}
           <div className="text-left animate-slideInLeft">
-            <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
+            <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
               <span className="block text-transparent  bg-clip-text silver-gradient-text">Building Bonds</span>
               <span className="block mt-1 lg:mt-2  text-orange-gradient whitespace-nowrap">Digitally!</span>
             </h1>

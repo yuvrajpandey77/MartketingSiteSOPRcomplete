@@ -47,7 +47,7 @@ const Services = () => {
           We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 
-        <div className="grid -mt-10 custom-scrollbar  mr-1 gap-[80%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
+        <div className="grid -mt-10 custom-scrollbar  mr-1 gap-[100%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
           {services.map((service, index) => (
             <div 
               key={index}

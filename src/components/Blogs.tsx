@@ -24,7 +24,7 @@ const Blogs = () => {
   ];
 
   return (
-    <section id="blogs" className=" rounded-3xl py-10 relative ">
+    <section id="blogs" className="  -ml-10 -mr-10 py-10 relative ">
       <div className="container mx-auto lg:px-12 ">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
@@ -32,7 +32,7 @@ const Blogs = () => {
             <span className="text-orange-gradient">Inspire Us</span>
 
           </h2>
-          <p className="text-xl font-poppins text-gray-300 max-w-3xl mx-auto">
+          <p className="text-lg font-poppins text-gray-300 max-w-3xl mx-auto">
           Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
         </div>
 

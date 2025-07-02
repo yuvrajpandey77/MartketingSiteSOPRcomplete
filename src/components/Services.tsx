@@ -36,14 +36,14 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className=" rounded-3xl py-10 relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
-      <div className="container mx-auto lg:px-12 lg:p-5 px-0">
+    <section id="services" className="  py-10 -ml-2 -mr-2 relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
+      <div className="container mx-auto lg:px-12 lg:p-5  px-0">
         <div className="text-center mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
             <span className="silver-gradient-text">Our </span>
             <span className="text-orange-gradient">Services</span>
           </h2>
-          <p className="lg:text-xl text-lg font-poppins text-gray-300 max-w-3xl mx-auto">
+          <p className="lg:text-xl text-lg  font-poppins text-gray-300 max-w-3xl mx-auto">
           We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 

@@ -93,7 +93,7 @@ const Index = () => {
           <div className='animate-fedeInDown p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 rounded-3xl animate-delay-400'>
             <EmployeeAnimation />
           </div>
-          <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-400">
+          <div className="animate-fadeInUp lg:-mt-20 p-0 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-400">
             <Services />
           </div>
           <div className='animate-fedeInDown lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 rounded-3xl animate-delay-400'>
@@ -105,7 +105,7 @@ const Index = () => {
           {/* <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
             <Work />
           </div> */}
-          <div className="animate-fadeInUp lg:-mt-20 p-0 sm:p-6 md:p-8 lg:p-14 animate-delay-700">
+          <div className="animate-fadeInUp lg:-mt-20 p-0  sm:p-6 md:p-8 lg:p-14 animate-delay-700">
             <Blogs />
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5">

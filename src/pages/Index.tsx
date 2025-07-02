@@ -20,7 +20,7 @@ const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
 
   return (
-    <div className="overflow-x-hidden">
+    <div className="overflow-x-hidden ">
       <div>
         {/* Toggle Button - Visible on all screens except mobile */}
         <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0  right-9 lg:right-0 z-[999] lg:h-full   w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
@@ -72,7 +72,7 @@ const Index = () => {
           </div>
         )}
       </div>
-      <div className="min-h-screen pl-2 sm:pl-10 md:pl-12 lg:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
+      <div className="min-h-screen  pl-2 sm:pl-10 md:pl-12 lg:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
         {/* Toggle Bar Button and Overlay */}
         <div className='pb-8 sm:pb-10 sm:mt-10 lg:-mt-0 md:pb-12 lg:pb-16'>
           <Header />

@@ -6,13 +6,13 @@ const Togglebar = () => {
   return (
     <section id="about" className="p-4 sm:p-8 md:p-12 lg:p-20 relativebg-gradient-to-b from-purple-800/20 to-purple-900/10 backdrop-blur-2xl ">
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center ">
           {/* Left content */}
-          <div className="animate-slideInLeft  sm:p-0 lg:p-0 p-0">
+          <div className="animate-slideInLeft pt-[100%] sm:p-0 lg:p-0 p-0">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight text-white">
               
             </h2>
-            <p className="text-sm sm:text-lg lg:text-xl text-white/90 mb-0 sm:mb-6 leading-relaxed font-poppins">
+            <p className="hidden lg:block sm:text-lg lg:text-xl text-white/90 mb-0 sm:mb-6 leading-relaxed font-poppins">
               We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
             </p>
             <p className="text-sm sm:text-base lg:text-lg font-poppins text-white/80 mb-3 lg:mb-8">
@@ -35,8 +35,8 @@ const Togglebar = () => {
           </div>
 
           {/* Right content - Navigation Menu */}
-          <div className="animate-slideInRight -mt-8 ">
-            <div className="bg-gradient-to-br from-purple-900/20 to-purple-800/10 backdrop-blur-sm rounded-3xl p-6  sm:p-8">
+          <div className="animate-slideInRight -mt-[210%] lg:-mt-0 ">
+            <div className="bg-purple-900/60  backdrop-blur rounded-3xl p-6  sm:p-8">
               <button className="btn-orange-gradient px-3 sm:px-8 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 #LETS GET SOCIAL
               </button>

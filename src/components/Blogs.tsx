@@ -36,11 +36,11 @@ const Blogs = () => {
           Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
         </div>
 
-        <div className="grid custom-scrollbar grid-cols-3 gap-[90%] overflow-auto md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        <div className="grid custom-scrollbar grid-cols-3  gap-[105%] overflow-auto md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {blogs.map((blog, index) => (
             <div 
               key={index}
-              className={`bg-gradient-to-br w-80 lg:w-80 h-85 from-purple-600 to-purple-800 rounded-3xl p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br w-80 lg:w-80 h-85 from-purple-600 to-purple-800 rounded-3xl  grid grid-flow-row justify-center mx-6   items-center gap-0   p-5 lg:p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
               <div className="text-6xl mb-6 text-center">{blog.image}</div>
               <div className="text-sm font-poppins text-white/80 mb-4">{blog.category}</div>

@@ -36,7 +36,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="  py-10 -ml-2 -mr-2 lg:-ml-0 lg:-mr-0 lg:rounded-3xl relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
+    <section id="services" className="  py-0 -ml-2 -mr-2 lg:-ml-0 lg:-mr-0 lg:rounded-3xl relative bg-gradient-to-b from-purple-800/70  to-purple-900/20">
       <div className="container mx-auto lg:px-12 lg:p-5  px-0">
         <div className="text-center mb-16 p-10 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
@@ -47,11 +47,11 @@ const Services = () => {
           We offer solutions that blend creativity, technology, and strategy to help your brand grow, connect, and thrive in today's digital age.          </p>
         </div>
 
-        <div className="grid -mt-10 custom-scrollbar  mr-1 gap-[100%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
+        <div className="grid -mt-10  custom-scrollbar  mr-1 gap-[100%] overflow-auto grid-cols-6 p-2 md:grid-cols-2 lg:p-0  lg:grid-cols-3 lg:gap-8">
           {services.map((service, index) => (
             <div 
               key={index}
-              className={`bg-gradient-to-br w-80 h-85 from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br w-80 h-85 from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 mx-6 lg:mx-0 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
               <div className="w-16 h-16 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
                 <service.icon size={32} className="text-white" />

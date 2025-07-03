@@ -349,3 +349,8 @@ html, body {
   z-index: 1;
 }
 
+.flex-between {
+  display: flex;
+  justify-content: space-between; /* Items go to edges, space fills between */
+  align-items: center;            /* (optional) vertically center */
+}

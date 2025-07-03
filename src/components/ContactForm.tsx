@@ -157,7 +157,7 @@ const ContactForm = () => {
 
                   <div
                    
-                    className=" font-bold text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-14 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
+                    className=" font-bold lg:block flex justify-center text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-14 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
                   >
                     <AnimatedButton text={"Submit"}/>
                   </div>

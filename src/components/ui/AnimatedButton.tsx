@@ -8,7 +8,7 @@ const AnimatedButton = ({text  }) => {
   return (
     <StyledWrapper>
       <button className="custom-orange-gradient ">
-        <div className='font-bold'>
+        <div className=' font-bold'>
         {text}
         </div>
        
@@ -75,7 +75,6 @@ const StyledWrapper = styled.div`
   button {
     position: relative;
     padding: 12px 35px;
-    background:  ;
     font-size: 20px;
     font-weight: 500;
     color: white;
@@ -84,6 +83,20 @@ const StyledWrapper = styled.div`
     box-shadow: 0 0 0 #fec1958c;
     transition: all 0.3s ease-in-out;
     cursor: pointer;
+  }
+
+  @media (max-width: 640px) {
+    button {
+      padding: 8px 20px;
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    button {
+      padding: 6px 12px;
+      font-size: 14px;
+    }
   }
 
   .star-1 {

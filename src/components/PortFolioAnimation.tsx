@@ -1,6 +1,7 @@
 import React from 'react';
 import { Play } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import AnimatedButton from './ui/AnimatedButton';
 
 const PortFolioAnimation = () => {
     const navigate = useNavigate();
@@ -134,9 +135,9 @@ const PortFolioAnimation = () => {
                         <p className="text-base sm:text-lg lg:text-xl text-gray-300 mb-6 lg:mb-8 leading-relaxed font-poppins">
                         From bold branding and eye-catching designs to impactful campaigns and compelling digital content, each project reflects our passion for innovation and results-driven strategy.                        </p>
 
-                        <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105">
-                        Explore More
-                        </button>
+                        <div className=" font-trajan-pro px-6 sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg ">
+                        <AnimatedButton text={"Explore More"}/>
+                        </div>
                     </div>
                 </div>
             </div>

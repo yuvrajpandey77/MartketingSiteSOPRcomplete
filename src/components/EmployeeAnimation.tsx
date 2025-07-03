@@ -1,6 +1,7 @@
 import React from 'react';
 import { Play } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import AnimatedButton from './ui/AnimatedButton';
 
 const EmployeeAnimation = () => {
     const navigate = useNavigate();
@@ -20,9 +21,9 @@ const EmployeeAnimation = () => {
 
                         </p>
 
-                        <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
-                        Join Our Team
-                        </button>
+                        <div className=" font-trajan-pro px-6 sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
+                        <AnimatedButton text={"Join Our Team"} />
+                        </div>
                     </div>
                     {/*so bro this is the image section*/} 
                     <div className="relative h-[400px] sm:h-[500px] lg:h-[600px] overflow-hidden animate-slideInLeft px-4 sm:px-6 lg:px-0">

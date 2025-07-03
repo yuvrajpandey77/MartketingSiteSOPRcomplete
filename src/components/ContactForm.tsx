@@ -3,6 +3,7 @@ import Header from './Header';
 import Footer from './Footer';
 import Togglebar from './togglebar';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
+import AnimatedButton from './ui/AnimatedButton';
 
 const ContactForm = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
@@ -154,12 +155,12 @@ const ContactForm = () => {
                     ></textarea>
                   </div>
 
-                  <button
-                    type="submit"
-                    className="btn-orange-gradient font-bold text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-6 sm:px-8 rounded-full transition-all duration-300 hover:scale-105"
+                  <div
+                   
+                    className=" font-bold text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-14 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
                   >
-                    SUBMIT
-                  </button>
+                    <AnimatedButton text={"Submit"}/>
+                  </div>
                 </form>
               </div>
             </div>

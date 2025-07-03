@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from 'react-router-dom';
 import '../index.css'
+import AnimatedButton from "./ui/AnimatedButton";
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -58,10 +59,10 @@ const Hero = () => {
 
             <p className="text-base sm:text-lg lg:text-xl ml-0 sm:ml-1 font-poppins text-gray-300 mb-6 lg:mb-8 max-w-lg animate-fadeInUp animate-delay-200 relative">
             At Social Pranaam, we help brands grow by connecting with the right audience — authentically, creatively, and consistently.</p>
-
-            <button className="btn-orange-gradient font-trajan-pro px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300 relative" onClick={() => navigate('/contactus')}>
-            Let's Build Together
-            </button>
+           
+            <div className="   font-trajan-pro px-0 lg:px-1 sm:px-8 py-0 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300 relative" onClick={() => navigate('/contactus')}>
+            <AnimatedButton text={"Let's Build Together"} />
+            </div>
           </div>
 
           {/* Right content - Image */}

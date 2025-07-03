@@ -78,7 +78,7 @@ const Index = () => {
           <Header />
         </div>
         <main className="pt-12 lg:pt-0 sm:px-3 md:px-4 lg:px-8 relative">
-          <div className="animate-fadeInUp mb-0 sm:mb-8 lg:mb-0">
+          <div className="animate-fadeInUp  rounded-3xl mb-0 sm:mb-8 lg:mb-0">
             <Hero />
           </div>
           <div className="animate-fadeInUp mb-0 -mt-8 sm:mb-8 lg:-mt-20 lg:mt-0 lg:mb-0 lg:mb-4 animate-delay-200">
@@ -114,6 +114,7 @@ const Index = () => {
           <div className="animate-fadeInUp pb-4 sm:pb-6 md:pb-8 lg:pb-10 animate-delay-800">
             <FAQ />
           </div>
+      
           {/* <div className="animate-fadeInUp animate-delay-900">
             <ContactForm />
           </div> */}
@@ -121,6 +122,7 @@ const Index = () => {
 
         </main>
       </div>
+     
       <div className='pl-0 sm:pl-10 md:pl-12 lg:pl-20'>
         <Footer />
       </div>

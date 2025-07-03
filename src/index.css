@@ -341,3 +341,11 @@ html, body {
   scrollbar-color: #a78bfa #3b0764;
   scrollbar-width: thin;
 }
+.hero-bg {
+  background-image: url('/Photos-uploads/');
+  background-size: contain;
+  background-position:bottom;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+

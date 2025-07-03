@@ -38,7 +38,7 @@ const Togglebar = () => {
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight mt-0 lg:-mt-0">
             <div className="bg-purple-900/90  backdrop-blur rounded-3xl p-6 sm:p-8">
-              <div className=" px-3 sm:px-8 lg:px-0 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
+              <div className=" px-0 sm:px-8 lg:px-0 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
                 <AnimatedButton text={"#Lets Get Social"}/>
               </div>
               

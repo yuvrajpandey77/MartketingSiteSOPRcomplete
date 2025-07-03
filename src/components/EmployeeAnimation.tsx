@@ -21,7 +21,7 @@ const EmployeeAnimation = () => {
 
                         </p>
 
-                        <div className=" font-trajan-pro px-6 sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
+                        <div className=" font-trajan-pro px-0 sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300" onClick={() => navigate('/contactus')}>
                         <AnimatedButton text={"Join Our Team"} />
                         </div>
                     </div>

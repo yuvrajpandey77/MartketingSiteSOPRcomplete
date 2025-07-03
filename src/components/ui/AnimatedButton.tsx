@@ -94,7 +94,7 @@ const StyledWrapper = styled.div`
 
   @media (max-width: 400px) {
     button {
-      padding: 6px 12px;
+      padding: 8px 12px;
       font-size: 14px;
     }
   }

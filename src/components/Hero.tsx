@@ -53,8 +53,8 @@ const Hero = () => {
               </svg>
             </div>  */}
             <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight  relative">
-              <span className="block text-transparent text-outline  bg-clip-text silver-gradient-text">Building Bonds</span>
-              <span className="block  lg:mt-2 text-shadow-orange text-orange-gradient whitespace-nowrap">Digitally!</span>
+              <span className="block text-transparent   bg-clip-text silver-gradient-text font-black">Building Bonds</span>
+              <span className="block  lg:mt-2  text-orange-gradient  whitespace-nowrap font-black ">Digitally!</span>
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl ml-0 sm:ml-1 font-poppins text-gray-300 mb-6 lg:mb-8 max-w-lg animate-fadeInUp animate-delay-200 relative">

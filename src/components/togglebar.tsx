@@ -8,33 +8,6 @@ const Togglebar = () => {
     <section id="about" className="p-4 sm:p-8 md:p-12 lg:p-20 bg-gradient-to-b from-purple-600/20 to-purple-900 backdrop-blur-lg ">
       <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center ">
-          {/* Left content */}
-          <div className="animate-slideInLeft lg:pt-4 sm:pt-8 -pt-[110%]  p-0">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight text-white">
-              
-            </h2>
-            <p className="hidden lg:block sm:text-lg lg:text-xl text-white/90 mb-0 sm:mb-6 leading-relaxed font-poppins">
-              We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
-            </p>
-            <p className="text-sm sm:text-base lg:text-lg font-poppins text-white/80 mb-3 lg:mb-8">
-              Connect with us today to explore how we can elevate your brand! SAY HELLO TODAY!
-            </p>
-            <div className="space-y-3 sm:space-y-4 text-white/90">
-              <div className="flex items-center space-x-3">
-                <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">1207/1208 Mazaya BB2</span>
-              </div>
-              <div className="flex items-center space-x-3">
-                <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">hello@socialpranaam.ae</span>
-              </div>
-              <div className="flex items-center space-x-3">
-                <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">+971 4 442 6518</span>
-              </div>
-            </div>
-          </div>
-
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight mt-0 lg:-mt-0">
             <div className="bg-purple-700  backdrop-blur rounded-3xl p-6 sm:p-8">
@@ -65,6 +38,39 @@ const Togglebar = () => {
               </nav>
             </div>
           </div>
+
+
+
+
+
+          {/* Left content */}
+          <div className="animate-slideInLeft lg:pt-4 sm:pt-8 -pt-[110%]  p-0">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight text-white">
+              
+            </h2>
+            <p className="hidden lg:block sm:text-lg lg:text-xl text-white/90 mb-0 sm:mb-6 leading-relaxed font-poppins">
+              We're your all-in-one social media marketing team —Creatives, Copywriters, Videographers, and Marketing experts. Together, our unique skills come together to create something beautiful.
+            </p>
+            <p className="text-sm sm:text-base lg:text-lg font-poppins text-white/80 mb-3 lg:mb-8">
+              Connect with us today to explore how we can elevate your brand! SAY HELLO TODAY!
+            </p>
+            <div className="space-y-3 sm:space-y-4 text-white/90">
+              <div className="flex items-center space-x-3">
+                <div className="w-2 h-2 bg-white rounded-full"></div>
+                <span className="text-sm sm:text-base">1207/1208 Mazaya BB2</span>
+              </div>
+              <div className="flex items-center space-x-3">
+                <div className="w-2 h-2 bg-white rounded-full"></div>
+                <span className="text-sm sm:text-base">hello@socialpranaam.ae</span>
+              </div>
+              <div className="flex items-center space-x-3">
+                <div className="w-2 h-2 bg-white rounded-full"></div>
+                <span className="text-sm sm:text-base">+971 4 442 6518</span>
+              </div>
+            </div>
+          </div>
+
+          
         </div>
       </div>
     </section>

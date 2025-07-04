@@ -67,15 +67,14 @@ const AboutUs = () => {
                     </div>
                 )}
             </div>
-            <div>
+            
                 <div className='animate-fadeInDown  p-8 sm:p-6 md:p-8 lg:p-28 lg:m-9 rounded-3xl animate-delay-400'>
                     <CrewImages />
                 </div>
-               
-                <div className='animate-fadeInDown p-8 sm:p-6  md:p-8 lg:p-20 xl:p-20  xl:m-6 rounded-3xl animate-delay-400'>
+                <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-20 lg:mb-10 rounded-3xl animate-delay-400'>
                     <AboutUs2 />
                 </div>
-            </div>
+           
             {/* Footer at the bottom, always sticks to page bottom */}
             <div className='pl-0 lg:-mt-20 sm:pl-10 md:pl-12 lg:pl-20'>
                 <Footer />

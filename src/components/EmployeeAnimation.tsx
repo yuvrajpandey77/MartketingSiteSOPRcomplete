@@ -33,51 +33,51 @@ const EmployeeAnimation = () => {
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                             </div>
@@ -86,51 +86,51 @@ const EmployeeAnimation = () => {
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-3xl h-auto"
+                                        className="w-[100%] rounded-[4rem] h-auto"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                     <img
                                         src="/Photos-uploads/testingimage.webp"
                                         alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-3xl"
+                                        className="w-[100%] h-auto rounded-[4rem]"
                                     />
                                 </div>
                             </div>

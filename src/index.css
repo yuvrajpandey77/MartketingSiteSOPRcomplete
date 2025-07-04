@@ -292,8 +292,9 @@ html, body {
   text-shadow: 1px 1px 1px white;
 }
 
+
 .text-shadow-orange {
-  text-shadow: 1px 1px 4px #FF7A00;
+  text-shadow: 1px 1px 1px #FF7A00;
 }
 
 
@@ -353,4 +354,31 @@ html, body {
   display: flex;
   justify-content: space-between; /* Items go to edges, space fills between */
   align-items: center;            /* (optional) vertically center */
+}
+
+
+.profile-balloon {
+  position: relative;
+  width: 170px;
+  height: 170px;
+  background: #FF7A00;
+  border-top-left-radius: 110px;
+  border-top-right-radius: 110px;
+  border-bottom-left-radius: 132px;
+  border-bottom-right-radius: 1px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.profile-balloon img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 110px;
+  border-bottom-left-radius: 132px;
+  border-bottom-right-radius: 100px;
+  position: absolute;
+  bottom: 0;
 }

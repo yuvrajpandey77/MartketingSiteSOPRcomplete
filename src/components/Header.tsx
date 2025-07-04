@@ -20,7 +20,7 @@ const Header = () => {
               className="h-10 sm:h-10 lg:h-12 w-auto cursor-pointer"
             />
           </div>
-          <div className='flex  sm:mr-8 md:mr-12 lg:mr-20 mt-2 sm:mt-3 lg:mt-'>
+          <div className='flex  sm:mr-8 md:mr-12 lg:mr-20 mt-2 sm:mt-3 '>
           <div onClick={async() =>{
               navigate('/contactus')
             }} className="hidden sm:hidden md:hidden lg:block  font-trajan-pro px-3 sm:px-4 md:px-5 sm:text-base  py-2 rounded-full font-bold transition-all duration-300 hover:scale-105 cursor-pointer">

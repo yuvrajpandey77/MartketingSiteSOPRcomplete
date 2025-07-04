@@ -12,7 +12,7 @@
 }
 
 .auto-marquee-root .marquee {
-	--marquee--colour: #FF7A00;
+	--marquee--colour: #FF3C00B5;
 	--marquee--repeat-count: 6;
 	--marquee--base-duration: 1s;
 	--marquee--repeat-size: calc(100% / var(--marquee--repeat-count));

@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import ContactForm from "./components/ContactForm";
 import ScrollToTop from "./components/ScrollToTop";
+import AboutUs from "./components/AboutUs";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
           <Route path="/contactus" element={<ContactForm/>} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
+          <Route path="/aboutus" element={<AboutUs/>} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

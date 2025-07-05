@@ -1,15 +1,16 @@
 import React, { useState } from 'react';
-import Header from './Header';
-import Footer from './Footer';
-import Togglebar from './togglebar';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
+import Togglebar from '../components/togglebar';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
-import AnimatedButton from './ui/AnimatedButton';
-import PortFolioAnimation from './PortFolioAnimation';
-import CrewAboutus from './ui/CrewAboutus';
-import EmployeeAnimation from './EmployeeAnimation';
-import EmployeeAnimation2 from './CrewImages';
-import AboutUs2 from './AboutUs2';
-import CrewImages from './CrewImages';
+import AnimatedButton from '../components/ui/AnimatedButton';
+import PortFolioAnimation from '../components/PortFolioAnimation';
+import CrewAboutus from '../components/ui/CrewAboutus';
+import EmployeeAnimation from '../components/EmployeeAnimation';
+import EmployeeAnimation2 from '../components/CrewImages';
+import AboutUs2 from '../components/PhotoTitleComponent';
+import CrewImages from '../components/CrewImages';
+import PhotoTitleComponent from '../components/PhotoTitleComponent';
 
 const AboutUs = () => {
     const [showTogglebar, setShowTogglebar] = useState(false);
@@ -67,14 +68,14 @@ const AboutUs = () => {
                     </div>
                 )}
             </div>
-            
-                <div className='animate-fadeInDown  p-8 sm:p-6 md:p-8 lg:p-28 lg:m-9 rounded-3xl animate-delay-400'>
-                    <CrewImages />
-                </div>
-                <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-20 lg:mb-10 rounded-3xl animate-delay-400'>
-                    <AboutUs2 />
-                </div>
-           
+
+            <div className='animate-fadeInDown  p-8 sm:p-6 md:p-8 lg:p-28 lg:m-9 rounded-3xl animate-delay-400'>
+                <CrewImages />
+            </div>
+            <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-20 lg:mb-10 rounded-3xl animate-delay-400'>
+                <PhotoTitleComponent title1='Our Team work' title2='Leads The Way' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='ABoutUS.jpg' ButtonTitle='Know More' />
+            </div>
+
             {/* Footer at the bottom, always sticks to page bottom */}
             <div className='pl-0 lg:-mt-20 sm:pl-10 md:pl-12 lg:pl-20'>
                 <Footer />

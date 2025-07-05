@@ -22,7 +22,7 @@ const Togglebar = () => {
                 <a href="#about" onClick={() => navigate('/aboutus')} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   ABOUT US
                 </a>
-                <a href="#services" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                <a href="#services" onClick={() => navigate('/whatwedo')} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   WHAT WE DO
                 </a>
                 <a href="#work" className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">

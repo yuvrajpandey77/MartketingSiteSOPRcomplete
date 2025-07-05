@@ -55,7 +55,7 @@ const FAQ = () => {
                         {faq.question}
                       </span>
                     </div>
-                      <Plus  className="text-orange-500 transition-transform group-data-[state=open]:h-0 w-6 h-6 flex-shrink-0"  />                  </AccordionTrigger>
+                    <Plus className="text-orange-500 transition-transform group-data-[state=open]:h-0 w-6 h-6 flex-shrink-0" />                  </AccordionTrigger>
                   <AccordionContent className="px-6 pb-6">
                     <div className="ml-16 text-gray-300 leading-relaxed">
                       {faq.answer}

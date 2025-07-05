@@ -15,6 +15,35 @@ import AutoMarquee from '@/components/AutoMarquee';
 
 const AboutUs = () => {
     const [showTogglebar, setShowTogglebar] = useState(false);
+    const [result, setResult] = useState("");
+
+    const onSubmit = async (event) => {
+        event.preventDefault();
+        setResult("Sending....");
+        const formData = new FormData(event.target);
+
+        formData.append("access_key", "4969cdc0-e988-4738-9dbe-3b2a23e1e463");
+
+        try {
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                setResult("Form Submitted Successfully");
+                event.target.reset();
+            } else {
+                console.log("Error", data);
+                setResult(data.message);
+            }
+        } catch (error) {
+            console.error("Error submitting form:", error);
+            setResult("Error submitting form. Please try again.");
+        }
+    };
 
     return (
         <section id="contact" className="min-h-screen flex flex-col bg-purple-gradient">
@@ -87,23 +116,29 @@ const AboutUs = () => {
                     {/* Right content - Contact Form */}
                     <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:-mx-12 lg:pl-0">
                         <div className=" bg-purple-900/60  backdrop-blur rounded-3xl p-6 sm:p-8 lg:p-10">
-                            <form className="space-y-4 sm:space-y-6">
+                            <form onSubmit={onSubmit} className="space-y-4 sm:space-y-6">
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
                                     <div>
                                         <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">NAME</label>
                                         <input
                                             type="text"
+                                            name="name"
                                             placeholder="Your Name"
+                                            required
                                             className="w-full px-3 font-poppins sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                                         />
                                     </div>
                                     <div>
                                         <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
-                                        <select className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins transition-colors">
-                                            <option value="">Content Creation</option>
-                                            <option value="">Social Media Management</option>
-                                            <option value="">Digital Marketing</option>
-                                            <option value="">Brand Strategy</option>
+                                        <select 
+                                            name="inquiry_type"
+                                            className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins"
+                                        >
+                                            <option className='text-black' value="">Select an option</option>
+                                            <option className='text-black' value="Content Creation">Content Creation</option>
+                                            <option className='text-black' value="Social Media Management">Social Media Management</option>
+                                            <option className='text-black' value="Digital Marketing">Digital Marketing</option>
+                                            <option className='text-black' value="Brand Strategy">Brand Strategy</option>
                                         </select>
                                     </div>
                                 </div>
@@ -113,7 +148,9 @@ const AboutUs = () => {
                                         <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">EMAIL</label>
                                         <input
                                             type="email"
+                                            name="email"
                                             placeholder="Your Email"
+                                            required
                                             className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                                         />
                                     </div>
@@ -121,6 +158,7 @@ const AboutUs = () => {
                                         <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">PHONE NUMBER</label>
                                         <input
                                             type="tel"
+                                            name="phone"
                                             placeholder="+971 XXXXXXXXX"
                                             className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                                         />
@@ -131,6 +169,7 @@ const AboutUs = () => {
                                     <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">BUSINESS NAME</label>
                                     <input
                                         type="text"
+                                        name="business_name"
                                         placeholder="Your Business"
                                         className="w-full px-3 sm:px-4 py-2 font-poppins   sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
                                     />
@@ -139,18 +178,32 @@ const AboutUs = () => {
                                 <div>
                                     <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">ADDITIONAL NOTES</label>
                                     <textarea
+                                        name="message"
                                         rows={4}
                                         placeholder="Anything you would like to add?"
+                                        required
                                         className="w-full px-3 sm:px-4 py-2 sm:py-3 font-poppins bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors resize-none"
                                     ></textarea>
                                 </div>
 
                                 <div
-
                                     className=" font-bold lg:block flex justify-center text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-14 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
                                 >
                                     <AnimatedButton text={"Submit"} />
                                 </div>
+
+                                {/* Form submission result */}
+                                {result && (
+                                    <div className={`text-center py-2 px-4 rounded-lg ${
+                                        result === "Form Submitted Successfully" 
+                                            ? "bg-green-500/20 text-green-300 border border-green-500/30" 
+                                            : result === "Sending...." 
+                                            ? "bg-blue-500/20 text-blue-300 border border-blue-500/30"
+                                            : "bg-red-500/20 text-red-300 border border-red-500/30"
+                                    }`}>
+                                        {result}
+                                    </div>
+                                )}
                             </form>
                         </div>
                     </div>

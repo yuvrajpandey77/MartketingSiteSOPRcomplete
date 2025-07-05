@@ -99,19 +99,34 @@ const AboutUs = () => {
                 )}
             </div>
 
-            <div className='animate-fadeInDown  p-8 sm:p-6 md:p-8 lg:p-28 lg:m-9 rounded-3xl animate-delay-400'>
-                <CrewImages />
-            </div>
-            <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-20 lg:mb-0 rounded-3xl animate-delay-400'>
+           
+            <div className='animate-fadeInDown   p-8 sm:p-6  md:p-8 lg:p-20 lg:m-10 lg:mb-0 rounded-3xl animate-delay-400'>
                 <PhotoTitleComponent title1='Our Team work' title2='Leads The Way' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='ABoutUS.jpg' ButtonTitle='Know More' />
             </div>
-
+            <div className='animate-fadeInDown   lg:-mt-48 p-8 sm:p-6 md:p-8 lg:p-28 lg:m-8 rounded-3xl animate-delay-400'>
+                <CrewImages />
+            </div>
+            <div className="auto-marquee-root  max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-0 lg:-mt-20  pb-2 sm:pb-3 md:pb-4 lg:pb-28">
+                <AutoMarquee />
+            </div>
 
 
             <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-28 lg:m-10 rounded-3xl animate-delay-400'>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-8 lg:p-20 gap-8 lg:gap-16 items-center">
-                   
+                    {/* Left content */}
+                    <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-7xl font-black mb-6 lg:mb-8 leading-tight">
+                            <span className="silver-gradient-text">Say hi </span><br />
+                            <span className="text-orange-gradient">Today</span>
+                        </h2>
+
+                        <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed">
+                            Want to learn more about how our social media skills can transform your business?
+                            Or maybe you're interested in finding out more about so
+                        </p>
+                       
+                    </div>
 
                     {/* Right content - Contact Form */}
                     <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:-mx-12 lg:pl-0">
@@ -207,26 +222,12 @@ const AboutUs = () => {
                             </form>
                         </div>
                     </div>
-                     {/* Left content */}
-                     <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-7xl font-black mb-6 lg:mb-8 leading-tight">
-                            <span className="silver-gradient-text">Say hi </span><br />
-                            <span className="text-orange-gradient">Today</span>
-                        </h2>
-
-                        <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed">
-                            Want to learn more about how our social media skills can transform your business?
-                            Or maybe you're interested in finding out more about so
-                        </p>
-                       
-                    </div>
+                    
                 </div>
             </div>
 
             {/* Footer at the bottom, always sticks to page bottom */}
-            <div className="auto-marquee-root  max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-0 lg:-mt-20  pb-2 sm:pb-3 md:pb-4 lg:pb-28">
-                <AutoMarquee />
-            </div>
+            
             <div className='pl-0 lg:-mt-20 sm:pl-10 md:pl-12 lg:pl-20'>
                 <Footer />
             </div>

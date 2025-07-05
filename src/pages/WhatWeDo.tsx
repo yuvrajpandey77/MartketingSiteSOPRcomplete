@@ -71,7 +71,7 @@ const WhatWeDo = () => {
                 )}
             </div>
 
-            <div className='animate-fadeInDown p-4 sm:p-6 md:p-8 pt-20 lg:p-12 xl:p-16 lg:pt-16 lg:pb-16 lg:mx-4 xl:mx-8  rounded-2xl lg:rounded-3xl animate-delay-400'>
+            <div className='animate-fadeInDown p-4 sm:p-6 md:p-8 pt-20 lg:p-12  lg:pt-28 lg:pb-16 lg:mx-4 xl:mx-8  rounded-2xl lg:rounded-3xl animate-delay-400'>
                 <PhotoTitleComponent2 title1='Content' title2='Creation' subtitle=" TikTok-tastic video of your team getting into the latest social media trend. The important thing is it gets results – builds your brand, drives action, and makes your customers feel closer to your than ever. It's time-consuming and tough " img='ContentCreation.webp' ButtonTitle='See More' />
             </div>
             <div className='animate-fadeInDown mt-4 sm:mt-6 lg:-mt-32 xl:-mt-44 p-4 sm:p-6 md:p-8 lg:p-12 xl:p-16 lg:mb-6 xl:mb-10 rounded-2xl lg:rounded-3xl animate-delay-400'>

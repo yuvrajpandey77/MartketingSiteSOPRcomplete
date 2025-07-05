@@ -21,7 +21,7 @@ const PhotoTitleComponent = ({title1,title2 , subtitle,ButtonTitle,img}:aboutusP
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video/Image Section */}
           <div className="relative animate-slideInLeft flex ">
-            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500w-[250px] h-[300px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
+            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-[325px] h-[330px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
               <img 
                 src={`/Photos-uploads/${img}`} 
                 alt="Social Media Agency in Dubai" 

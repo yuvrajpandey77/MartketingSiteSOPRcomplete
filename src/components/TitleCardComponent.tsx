@@ -16,44 +16,44 @@ interface aboutusProps {
 const TitleCardComponent = ({ title1, title2, subtitle, ButtonTitle, img }: aboutusProps) => {
     const navigate = useNavigate();
     return (
-        <section className="py-6 sm:py-8 lg:py-0 relative max-w-7xl mx-auto">
-            <div className="p-8 sm:p-8 md:p-12 lg:p-16">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <section className="py-4 sm:py-6 md:py-8 lg:py-0 relative max-w-7xl mx-auto">
+            <div className="p-4 sm:p-6 md:p-8 lg:p-12 xl:p-16">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 xl:gap-16 items-center">
                     {/* card Section */}
-                    <div className="relative animate-slideInLeft grid grid-row-3 gap-12  ">
-                        <div className='flex  items-center  gap-4 lg:gap-8'>
-                            <div className='bg-blue-800 p-4 lg:p-7 z-[999]  relative rounded-xl flex-shrink-0 -ml-2 lg:-ml-10'>
-                                <Facebook className="text-white " />
+                    <div className="relative animate-slideInLeft grid grid-rows-3 gap-8 sm:gap-8 lg:gap-12">
+                        <div className='flex items-center gap-3 sm:gap-4 lg:gap-6 xl:gap-8'>
+                            <div className='bg-blue-800 p-3 sm:p-4 lg:p-6 xl:p-7 z-[999] relative rounded-lg sm:rounded-xl flex-shrink-0 -ml-6 sm:-ml-2 lg:-ml-6 xl:-ml-10'>
+                                <Facebook className="text-white w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
                             </div>
-                            <div className='flex-1 bg-gradient-to-br rounded-3xl   absolute from-purple-600 to-purple-800 p-4 lg:p-8 '>
-                                <p className='text-white pl-4'>1.98 billion people, on average, log into Facebook daily, It is the world’s third</p>
-                            </div>
-                        </div>
-                        <div className='flex  items-center  gap-4 lg:gap-8'>
-                            <div className='bg-pink-700 p-4 lg:p-7 z-[999]  relative rounded-xl flex-shrink-0 -ml-2 lg:-ml-10'>
-                                <Instagram className="text-white " />
-                            </div>
-                            <div className='flex-1 bg-gradient-to-br rounded-3xl   absolute from-purple-600 to-purple-800 p-4 lg:p-8 '>
-                                <p className='text-white pl-4'>1.98 billion people, on average, log into Facebook daily, It is the world’s third</p>
+                            <div className='flex-1 bg-gradient-to-br rounded-2xl sm:rounded-3xl absolute from-purple-600 to-purple-800 p-3 sm:p-4 lg:p-6 xl:p-8'>
+                                <p className='text-white pl-3 sm:pl-4 text-sm sm:text-base lg:text-lg'>1.98 billion people, on average, log into Facebook daily, It is the world's third</p>
                             </div>
                         </div>
-                        <div className='flex  items-center  gap-4 lg:gap-8'>
-                            <div className='bg-red-700 p-4 lg:p-7 z-[999]  relative rounded-xl flex-shrink-0 -ml-2 lg:-ml-10'>
-                                <Youtube className="text-white " />
+                        <div className='flex items-center gap-3 sm:gap-4 lg:gap-6 xl:gap-8'>
+                            <div className='bg-pink-700 p-3 sm:p-4 lg:p-6 xl:p-7 z-[999] relative rounded-lg sm:rounded-xl flex-shrink-0 -ml-6 sm:-ml-2 lg:-ml-6 xl:-ml-10'>
+                                <Instagram className="text-white w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
                             </div>
-                            <div className='flex-1 bg-gradient-to-br rounded-3xl   absolute from-purple-600 to-purple-800 p-4 lg:p-8 '>
-                                <p className='text-white pl-4'>1.98 billion people, on average, log into Facebook daily, It is the world’s third</p>
+                            <div className='flex-1 bg-gradient-to-br rounded-2xl sm:rounded-3xl absolute from-purple-600 to-purple-800 p-3 sm:p-4 lg:p-6 xl:p-8'>
+                                <p className='text-white pl-3 sm:pl-4 text-sm sm:text-base lg:text-lg'>1.98 billion people, on average, log into Facebook daily, It is the world's third</p>
+                            </div>
+                        </div>
+                        <div className='flex items-center gap-3 sm:gap-4 lg:gap-6 xl:gap-8'>
+                            <div className='bg-red-700 p-3 sm:p-4 lg:p-6 xl:p-7 z-[999] relative rounded-lg sm:rounded-xl flex-shrink-0 -ml-6 sm:-ml-2 lg:-ml-6 xl:-ml-10'>
+                                <Youtube className="text-white w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />
+                            </div>
+                            <div className='flex-1 bg-gradient-to-br rounded-2xl sm:rounded-3xl absolute from-purple-600 to-purple-800 p-3 sm:p-4 lg:p-6 xl:p-8'>
+                                <p className='text-white pl-3 sm:pl-4 text-sm sm:text-base lg:text-lg'>1.98 billion people, on average, log into Facebook daily, It is the world's third</p>
                             </div>
                         </div>
                     </div>
                     {/* Content Section */}
                     <div className="animate-slideInRight">
-                        <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
+                        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black mb-4 sm:mb-6 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text">{title1}</span><br />
                             <span className="text-orange-gradient">{title2} </span><br />
                         </h2>
 
-                        <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">
+                        <p className="text-sm sm:text-base md:text-lg lg:text-xl font-poppins text-gray-300 mb-4 sm:mb-6 lg:mb-8 leading-relaxed animate-fadeInUp animate-delay-200">
                             {subtitle}
                         </p>
 

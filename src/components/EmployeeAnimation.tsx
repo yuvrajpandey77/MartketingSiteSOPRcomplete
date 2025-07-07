@@ -10,7 +10,7 @@ const EmployeeAnimation = () => {
             <div className="">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
                     {/* Content Section */}
-                    <div className="animate-slideInRight  lg:py-0 p-10 lg:p-0 sm:px-6 lg:pl-10">
+                    <div className="animate-slideInRight  lg:py-0 p-5 lg:p-0 sm:px-6 lg:pl-10">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 mt-5 lg:mt-0 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text text-nowrap">Meet the  </span><br />
                             <span className="text-orange-gradient">Social Pranaam Team</span>

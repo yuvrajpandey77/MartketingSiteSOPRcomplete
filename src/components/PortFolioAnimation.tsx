@@ -124,7 +124,7 @@ const PortFolioAnimation = () => {
                         </div>
                     </div>
                     {/* Content Section */}
-                    <div className="animate-slideInRight pr-10 p-10  lg:pr-10 lg:p-0 lg:px-0">
+                    <div className="animate-slideInRight pr-10 p-5  lg:pr-10 lg:p-0 lg:px-0">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text">What We've</span><br />
                             <span className="silver-gradient-text">Done at </span><br />

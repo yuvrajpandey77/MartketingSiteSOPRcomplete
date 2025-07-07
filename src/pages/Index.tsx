@@ -105,7 +105,7 @@ const Index = () => {
           {/* <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
             <Work />
           </div> */}
-          <div className="animate-fadeInUp lg:-mt-20 xl:-mt-20 p-0  sm:p-6 md:p-8 lg:p-14 xl:p-14 animate-delay-700">
+          <div className="animate-fadeInUp lg:-mt-28  p-0  sm:p-6 md:p-8 lg:p-14  animate-delay-700">
             <Blogs />
           </div>
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5 xl:pb-5">

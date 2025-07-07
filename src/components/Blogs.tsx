@@ -1,26 +1,37 @@
-
 import React from 'react';
 
 const Blogs = () => {
-  const blogs = [
+  const blogsData = [
     {
-      category: "This is just a 2 min read!",
-      title: "Building Cross-Generational Marketing Strategies to Appeal to Both Boomers and Gen Z",
-      image: "💻",
-      readTime: "2 min read"
+      img: 'BLOG8.png',
+      subtitle: 'This is just a 3 min read!',
+      title1: 'How to Use Hashtags:',
+      title2: 'Join the Conversation',
+      title3: '',
+      title4: '',
+      ButtonTitle: '',
+      titleColor: 'text-white',
     },
     {
-      category: "This is just a 3 min read!",
-      title: "How to Use Hashtags: Join the Conversation",
-      image: "📱",
-      readTime: "3 min read"
+      img: 'BLOG8.png',
+      subtitle: 'This is just a 3 min read!',
+      title1: 'How Health & Fitness Influencers are',
+      title2: 'Redefining Online Success',
+      title3: '',
+      title4: '',
+      ButtonTitle: '',
+      titleColor: 'text-white',
     },
     {
-      category: "This is just a 3 min read!",
-      title: "How Health & Fitness Influencers are Redefining Online Success",
-      image: "❤️",
-      readTime: "3 min read"
-    }
+      img: 'BLOG8.png',
+      subtitle: 'This is just a 3 min read!',
+      title1: 'Beyond the Selfie; The Evolution of',
+      title2: 'Visual Storytelling on Instagram',
+      title3: '',
+      title4: '',
+      ButtonTitle: '',
+      titleColor: 'text-white',
+    },
   ];
 
   return (
@@ -28,23 +39,28 @@ const Blogs = () => {
       <div className="container mx-auto lg:px-12 ">
         <div className="text-center p-10 mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
-            <span className="silver-gradient-text">Words That </span><br/>
+            <span className="silver-gradient-text">Words That </span><br />
             <span className="text-orange-gradient">Inspire Us</span>
 
           </h2>
           <p className="text-lg font-poppins text-gray-300 max-w-3xl mx-auto">
-          Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
+            Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
         </div>
-
-        <div className="grid custom-scrollbar grid-cols-3  gap-[105%] overflow-auto md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {blogs.map((blog, index) => (
-            <div 
-              key={index}
-              className={`bg-gradient-to-br w-80 lg:w-80 h-85 from-purple-600 to-purple-800 rounded-3xl  grid grid-flow-row justify-center mx-6   items-center gap-0   p-5 lg:p-8 hover:scale-105 transition-all duration-300 cursor-pointer animate-fadeInUp animate-delay-${(index + 1) * 100}`}
-            >
-              <div className="text-6xl mb-6 text-center">{blog.image}</div>
-              <div className="text-sm font-poppins text-white/80 mb-4">{blog.category}</div>
-              <h3 className="text-xl font-poppins font-bold text-white mb-4 leading-tight">{blog.title}</h3>
+        
+        <div className="grid  pl-8 hide-scrollbar grid-flow-col auto-cols-[90%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-8 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-2 lg:p-0">
+          {blogsData.map((blog, idx) => (
+            <div key={idx} className=" rounded-2xl  p-0 flex flex-col items-center">
+              <img
+                src={`/Photos-uploads/${blog.img}`}
+                alt={blog.title1}
+                className=" w-full h-60 lg:w-full  lg:h-60 object-cover rounded-xl mb-3"
+              />
+              <div className="w-full">
+                <p className="text-pink-200 text-sm mb-1">{blog.subtitle}</p>
+                <h2 className="text-white text-md font-poppins font-bold leading-tight">
+                  {blog.title1} <br /> {blog.title2}
+                </h2>
+              </div>
             </div>
           ))}
         </div>

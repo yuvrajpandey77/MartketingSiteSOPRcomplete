@@ -9,6 +9,7 @@ import ContactForm from "./components/ContactForm";
 import ScrollToTop from "./components/ScrollToTop";
 import AboutUs from "./pages/AboutUs";
 import WhatWeDo from "./pages/WhatWeDo";
+import Blogs from "./pages/Blogs";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="*" element={<NotFound />} />
           <Route path="/aboutus" element={<AboutUs/>} />
           <Route path="/whatwedo" element={<WhatWeDo/>} />
+          <Route path="/blogs" element={<Blogs/>} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

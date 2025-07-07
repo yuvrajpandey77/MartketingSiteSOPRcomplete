@@ -6,12 +6,12 @@ import AnimatedButton from './ui/AnimatedButton';
 const PortFolioAnimation = () => {
     const navigate = useNavigate();
     return (
-        <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20 rounded-3xl relative mx-auto overflow-hidden">
+        <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20  lg:rounded-3xl relative lg:mx-auto overflow-hidden">
             <div className="">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10  items-center">
 
                     {/*so bro this is the image section*/}
-                    <div className="relative  h-[400px] sm:h-[500px] lg:h-[600px] animate-slideInLeft  sm:px-6 lg:px-0 w-[150%] lg:w-[150%] tilt-clip pl-2 sm:pl-8 lg:pl-20" >
+                    <div className="relative  h-[400px] sm:h-[500px] lg:h-[600px] animate-slideInLeft  sm:px-6 lg:px-0 w-[150%] lg:w-[150%] tilt-clip pl-20 sm:pl-8 lg:pl-20" >
                         <div className='tilt-left'>
                         <div className="infinite-scroll-vertical">
                             <div className="flex gap-2 sm:gap-3 lg:gap-6 overflow-x-auto">

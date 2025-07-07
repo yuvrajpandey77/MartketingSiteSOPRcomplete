@@ -6,7 +6,7 @@ import AnimatedButton from './ui/AnimatedButton';
 const PortFolioAnimation = () => {
     const navigate = useNavigate();
     return (
-        <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20  lg:rounded-3xl relative lg:mx-auto overflow-hidden">
+        <section className="bg-gradient-to-b  from-purple-800/70 to-purple-900/20  rounded-3xl relative lg:mx-auto overflow-hidden">
             <div className="">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10  items-center">
 

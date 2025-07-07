@@ -10,7 +10,7 @@ const EmployeeAnimation = () => {
             <div className="">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
                     {/* Content Section */}
-                    <div className="animate-slideInRight  lg:py-0 p-5 lg:p-0 sm:px-6 lg:pl-10">
+                    <div className="animate-slideInRight   lg:py-0 p-5 lg:p-0 sm:px-6 lg:pl-10">
                         <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-black mb-6 mt-5 lg:mt-0 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text text-nowrap">Meet the  </span><br />
                             <span className="text-orange-gradient">Social Pranaam Team</span>
@@ -26,7 +26,7 @@ const EmployeeAnimation = () => {
                         </div>
                     </div>
                     {/*so bro this is the image section*/} 
-                    <div className="relative h-[400px] sm:h-[500px] lg:h-[600px] overflow-hidden animate-slideInLeft px-4 sm:px-6 lg:px-0">
+                    <div className="relative -mt-6 h-[280px] sm:h-[500px] lg:h-[600px] overflow-hidden animate-slideInLeft px-0 sm:px-6 lg:px-0 dissolve-top">
                         <div className="infinite-scroll-up">
                             <div className="flex gap-2 sm:gap-3">
                                 <div className="flex flex-col gap-4 sm:gap-6">

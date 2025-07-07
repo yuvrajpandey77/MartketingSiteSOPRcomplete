@@ -390,3 +390,13 @@ html, body {
 .hide-scrollbar::-webkit-scrollbar {
   display: none; /* Chrome, Safari, Opera */
 }
+/* image animation up dissolve*/
+.dissolve-top::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 0.5rem; /* adjust as needed */
+  z-index: 10;
+  pointer-events: none;
+  background: linear-gradient(to bottom, #1e0b31 0%, transparent 100%);
+}

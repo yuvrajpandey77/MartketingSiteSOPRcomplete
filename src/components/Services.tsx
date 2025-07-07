@@ -48,11 +48,11 @@ const Services = () => {
           </p>
         </div>
 
-        <div className="grid pl-4 hide-scrollbar -mt-20 grid-flow-col auto-cols-[100%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-1 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-12 lg:p-0">
+        <div className="grid pl-4 hide-scrollbar -mt-20 grid-flow-col auto-cols-[100%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-4 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-12 lg:p-0">
           {services.map((service, index) => (
             <div
               key={index}
-              className={`bg-gradient-to-br h-4.5/5 w-3.5/4 lg:w-80 lg:h-85 from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 mx-4 lg:mx-0 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br w-[96%] h-62 lg:h-full lg:w-80  from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 mx-4 lg:mx-0 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
               <div className="lg:w-16 lg:h-16 h-12 w-12 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
                 <service.icon size={32} className="text-white" />

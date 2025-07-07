@@ -57,8 +57,8 @@ const Services = () => {
               <div className="lg:w-16 lg:h-16 h-12 w-12 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
                 <service.icon size={32} className="text-white" />
               </div>
-              <h3 className="lg:text-2xl text-xl font-bold text-white mb-4">{service.title}</h3>
-              <p className="text-gray-300 font-poppins lg:text-md text-sm leading-relaxed">{service.description}</p>
+              <h3 className="lg:text-2xl text-xl  font-bold text-white mb-4">{service.title}</h3>
+              <p className="text-gray-300 font-poppins lg:text-md text-md leading-relaxed">{service.description}</p>
             </div>
           ))}
         </div>

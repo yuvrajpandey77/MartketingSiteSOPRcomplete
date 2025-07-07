@@ -90,7 +90,7 @@ const Index = () => {
           <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20">
             <AutoMarquee />
           </div>
-          <div className='animate-fedeInDown p-0 sm:p-6 md:p-8 lg:p-20 xl:p-20 lg:m-6 xl:m-6 rounded-3xl animate-delay-400'>
+          <div className='animate-fedeInDown -mr-2 -ml-2 pt-10 lg:pt-0 sm:p-6 md:p-8 lg:p-20 xl:p-20 lg:m-6 xl:m-6 lg:rounded-3xl animate-delay-400'>
             <EmployeeAnimation />
           </div>
           <div className="animate-fadeInUp lg:-mt-20 xl:-mt-20 p-0 sm:p-6 md:p-8 lg:p-20 xl:p-20 lg:m-6 xl:m-6 animate-delay-400">

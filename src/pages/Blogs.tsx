@@ -24,26 +24,26 @@ const Blogs = () => {
             <Header />
             <div>
                 {/* Toggle Button - Visible on all screens except mobile */}
-                <div className="sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0 right-9 lg:right-0 z-[999] lg:h-full sm:h-full w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6">
+                <div className="sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 lg:left-0 right-3 sm:right-9 lg:right-0 z-[999] lg:h-full sm:h-full w-[14%] sm:w-[7%] md:w-[6%] lg:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-2 sm:py-4 md:py-4 lg:py-6">
                     {/* Top: Button */}
                     <button
                         className="rounded-xl hover:bg-grey transition-colors flex items-center justify-center"
                         onClick={() => setShowTogglebar(true)}
                         aria-label="Open menu"
                     >
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" className="size-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" className="size-8 sm:size-10">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h16.5" />
                         </svg>
                     </button>
                     {/* Bottom: Social Icons */}
                     <div className="hidden sm:flex flex-col items-center gap-1 sm:gap-0 mb-2">
-                        <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
+                        <a href="#" className="w-7 sm:w-10 md:w-10 lg:w-12 h-7 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
                             <Facebook size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
                         </a>
-                        <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
+                        <a href="#" className="w-7 sm:w-10 md:w-10 lg:w-12 h-7 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors mb-1 sm:mb-2">
                             <Linkedin size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
                         </a>
-                        <a href="#" className="w-8 sm:w-10 md:w-10 lg:w-12 h-8 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
+                        <a href="#" className="w-7 sm:w-10 md:w-10 lg:w-12 h-7 sm:h-10 md:h-10 lg:h-12 bg-white rounded-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
                             <Instagram size={16} className="sm:w-4 sm:h-4 md:w-4 md:h-4 lg:w-5 lg:h-5 text-orange-600" />
                         </a>
                     </div>
@@ -72,17 +72,17 @@ const Blogs = () => {
                     </div>
                 )}
             </div>
-            <div className='m-40 p-6'>
-                <div className='mb-5 text-6xl font-black'>
+            <div className='mx-2 my-28 sm:mx-6 sm:my-12 lg:m-40 p-8 sm:p-6'>
+                <div className='mb-5 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black'>
                     <h1>This is </h1>
                     <h1 className='text-orange-gradient'>worth a read</h1>
                 </div>
-            <div className='animate-fadeInDown p-4 sm:p-6 md:p-8  lg:p-0  lg:pt-0 lg:pb-0  custom-orange-gradient  rounded-2xl lg:rounded-3xl animate-delay-400'>
-                <BlogsTitleComponent titleColor='white'  title1='Building Cross-' title2='  Generational ' title3='Marketing Strategies to ' title4='Appeal to Both Boomers and Gen Z' subtitle=" Businesses these days face the challenge of connecting with diverse consumer segments, particularly when aiming to bridge the gap between... " img='blogssection.jpg' ButtonTitle='Read More' />
-            </div>
-            <div>
-                <BlogsOverview/>
-            </div>
+                <div className='animate-fadeInDown p-2 sm:p-4 md:p-8 lg:p-0 lg:pt-0 lg:pb-0 custom-orange-gradient rounded-2xl lg:rounded-3xl animate-delay-400'>
+                    <BlogsTitleComponent titleColor='white'  title1='Building Cross-' title2='  Generational ' title3='Marketing Strategies to ' title4='Appeal to Both Boomers and Gen Z' subtitle=" Businesses these days face the challenge of connecting with diverse consumer segments, particularly when aiming to bridge the gap between... " img='blogssection.jpg' ButtonTitle='Read More' />
+                </div>
+                <div >
+                    <BlogsOverview/>
+                </div>
             </div>
 
             {/* Footer at the bottom, always sticks to page bottom */}

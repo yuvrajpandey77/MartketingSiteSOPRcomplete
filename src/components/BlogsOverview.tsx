@@ -36,10 +36,10 @@ const blogsData = [
 
 const BlogsOverview = () => {
   return (
-    <div className=" min-h-screen py-10 px-0">
+    <div className=" min-h-screen py-10 px-">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {blogsData.map((blog, idx) => (
-          <div key={idx} className=" rounded-2xl p-4 flex flex-col items-center">
+          <div key={idx} className=" rounded-2xl p-0 flex flex-col items-center">
             <img
               src={`/Photos-uploads/${blog.img}`}
               alt={blog.title1}

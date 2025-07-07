@@ -11,7 +11,7 @@ const Services = () => {
     {
       icon: Users,
       title: "Social Media Management",
-      description: "Complete social media management including strategy, posting, and community engagement across all platforms."
+      description: "Complete social media management including strategy, posting,  across all platforms."
     },
     {
       icon: TrendingUp,
@@ -48,17 +48,17 @@ const Services = () => {
           </p>
         </div>
 
-        <div className="grid pl-0 hide-scrollbar -mt-20 grid-flow-col auto-cols-[100%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-0 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-12 lg:p-0">
+        <div className="grid pl-4 hide-scrollbar -mt-20 grid-flow-col auto-cols-[100%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-1 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-12 lg:p-0">
           {services.map((service, index) => (
             <div
               key={index}
-              className={`bg-gradient-to-br w-80 h-85 from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 mx-6 lg:mx-0 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
+              className={`bg-gradient-to-br h-4.5/5 w-3.5/4 lg:w-80 lg:h-85 from-purple-900/20 to-purple-800/10 backdrop-blur-sm border border-purple-500/20 rounded-3xl p-5 mx-4 lg:mx-0 lg:p-8 hover:scale-105 transition-all duration-300 hover:bg-gradient-to-br hover:from-purple-800/30 hover:to-purple-700/20 animate-fadeInUp animate-delay-${(index + 1) * 100}`}
             >
-              <div className="w-16 h-16 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
+              <div className="lg:w-16 lg:h-16 h-12 w-12 custom-orange-gradient rounded-2xl flex items-center justify-center mb-6">
                 <service.icon size={32} className="text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">{service.title}</h3>
-              <p className="text-gray-300 font-poppins leading-relaxed">{service.description}</p>
+              <h3 className="lg:text-2xl text-xl font-bold text-white mb-4">{service.title}</h3>
+              <p className="text-gray-300 font-poppins lg:text-md text-sm leading-relaxed">{service.description}</p>
             </div>
           ))}
         </div>

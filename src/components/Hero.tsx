@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useNavigate } from 'react-router-dom';
 import '../index.css'
 import AnimatedButton from "./ui/AnimatedButton";
-import { PlayCircle, Volume2, VolumeX } from 'lucide-react';
+import { Play, PlayCircle, Volume2, VolumeX } from 'lucide-react';
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -37,7 +37,7 @@ const Hero = () => {
                   </filter>
                 </defs>
                 {/* Abstract cinema-inspired wave vector */}
-                {/* <path
+            {/* <path
                   opacity="0.2"
                   d="M20,100 Q100,10 200,100 T380,120 Q500,190 600,100"
                   stroke="white"
@@ -46,7 +46,7 @@ const Hero = () => {
                   filter="url(#cloudGlow)"
                 />
                 {/* Optional: Add more lines for a filmstrip effect */}
-                {/* <path
+            {/* <path
                   opacity="0.15"
                   d="M60,120 Q140,40 240,120 T420,120 Q540,170 560,120"
                   stroke="white"
@@ -62,20 +62,20 @@ const Hero = () => {
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl ml-0 sm:ml-1 font-poppins text-gray-300 mb-6 lg:mb-8 max-w-lg animate-fadeInUp animate-delay-200 relative">
-            At Social Pranaam, we help brands grow by connecting with the right audience — authentically, creatively, and consistently.</p>
-           
+              At Social Pranaam, we help brands grow by connecting with the right audience — authentically, creatively, and consistently.</p>
+
             <span className=" font-trajan-pro px-0 lg:px-1 sm:px-8 py-0 sm:py-4 rounded-full font-bold text-base sm:text-lg transition-all duration-300 hover:scale-105 animate-fadeInUp animate-delay-300 relative" onClick={() => navigate('/contactus')}>
-            <AnimatedButton text={"Let's Build Together"} />
+              <AnimatedButton text={"Let's Build Together"} />
             </span>
           </div>
 
           {/* Right content - Video with custom play, mute/unmute, and loop */}
-          <div className="flex animate-slideInRight ">
-            <div className="relative m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
+          <div className="flex  animate-slideInRight ">
+            <div className="relative  m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
-                
+
                 loop
                 muted={isMuted}
                 playsInline
@@ -93,15 +93,15 @@ const Hero = () => {
               </video>
               {/* Play button overlay */}
               {!isPlaying && (
-                <button
-                  className="absolute inset-0 flex items-center justify-center w-full h-full focus:outline-none rounded-3xl bg-black/30"
-                  onClick={() => {
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <button onClick={() => {
                     videoRef.current?.play();
                   }}
-                  aria-label="Play video"
-                >
-                  <PlayCircle size={80} className="text-white drop-shadow-lg hover:scale-110 transition-transform duration-200" />
-                </button>
+                    aria-label="Play video"
+                    className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white/40 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
+                    <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-orange-500 ml-1" />
+                  </button>
+                </div>
               )}
               {/* Mute/Unmute button overlay */}
               {isPlaying && (

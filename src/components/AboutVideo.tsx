@@ -20,8 +20,8 @@ const AboutVideo = () => {
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 flex items-center justify-center">
-                <button className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
-                  <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-white ml-1" />
+                <button className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white/40 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
+                  <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-orange-500 ml-1" />
                 </button>
               </div>
             </div>

@@ -35,7 +35,7 @@ const Blogs = () => {
   ];
 
   return (
-    <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 lg:-ml-0 py-10 relative ">
+    <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 lg:-ml-0 py-10 max-w-7xl  relative ">
       <div className="container mx-auto lg:px-12 ">
         <div className="text-center p-10 mb-16 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">

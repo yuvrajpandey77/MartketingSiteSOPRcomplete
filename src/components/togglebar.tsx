@@ -36,7 +36,7 @@ const Togglebar = () => {
                 }} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   BLOGS
                 </a>
-                <a  onClick={() => {
+                <a href="#contactus" onClick={() => {
                   navigate('/contactus')
                 }} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   Contact us

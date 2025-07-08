@@ -11,7 +11,7 @@ const Togglebar = () => {
           {/* Right content - Navigation Menu */}
           <div className="animate-slideInRight mt-0 lg:-mt-0">
             <div className="bg-purple-700  backdrop-blur rounded-3xl p-6 sm:p-8">
-              <div  className=" px-0 sm:px-8 lg:px-0 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" onClick={() => navigate('/contactus')}>
+              <div  className=" px-0 sm:px-8 lg:px-0 py-2 sm:py-3 rounded-full font-bold mb-6 sm:mb-8 transition-all font-trajan-pro duration-300 hover:scale-105" >
                 <AnimatedButton  text={"#Get In Touch"}/>
               </div>
               
@@ -35,6 +35,11 @@ const Togglebar = () => {
                   navigate('/blogs')
                 }} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
                   BLOGS
+                </a>
+                <a href="contactus" onClick={() => {
+                  navigate('/contactus')
+                }} className="block text-xl sm:text-3xl md:text-4xl font-black text-white hover:text-white/80 transition-colors duration-300">
+                  Contact us
                 </a>
                 
               </nav>

@@ -28,6 +28,7 @@ const App = () => (
           <Route path="/aboutus" element={<AboutUs/>} />
           <Route path="/whatwedo" element={<WhatWeDo/>} />
           <Route path="/blogs" element={<Blogs/>} />
+          
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

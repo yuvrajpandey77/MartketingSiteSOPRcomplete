@@ -101,7 +101,7 @@ const AboutUs = () => {
 
            
             <div className='animate-fadeInDown   p-8 sm:p-6  md:p-8 lg:p-20 lg:m-10 lg:mb-0 rounded-3xl animate-delay-400'>
-                <PhotoTitleComponent title1='Our Team work' title2='Leads The Way' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='ABoutUS.jpg' ButtonTitle='Know More' />
+                <PhotoTitleComponent title1='Our Team work' title2='Leads The Way' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='ABoutUS.webp' ButtonTitle='Know More' />
             </div>
             <div className='animate-fadeInDown   lg:-mt-48 p-8 sm:p-6 md:p-8 lg:p-28 lg:m-8 rounded-3xl animate-delay-400'>
                 <CrewImages />

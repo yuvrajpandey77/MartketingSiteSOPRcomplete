@@ -78,7 +78,7 @@ const Blogs = () => {
                     <h1 className='text-orange-gradient'>worth a read</h1>
                 </div>
                 <div className='animate-fadeInDown p-2 sm:p-4 md:p-8 lg:p-0 lg:pt-0 lg:pb-0 custom-orange-gradient rounded-2xl lg:rounded-3xl animate-delay-400'>
-                    <BlogsTitleComponent titleColor='white'  title1='Building Cross-' title2='  Generational ' title3='Marketing Strategies to ' title4='Appeal to Both Boomers and Gen Z' subtitle=" Businesses these days face the challenge of connecting with diverse consumer segments, particularly when aiming to bridge the gap between... " img='blogssection.jpg' ButtonTitle='Read More' />
+                    <BlogsTitleComponent titleColor='white'  title1='Building Cross-' title2='  Generational ' title3='Marketing Strategies to ' title4='Appeal to Both Boomers and Gen Z' subtitle=" Businesses these days face the challenge of connecting with diverse consumer segments, particularly when aiming to bridge the gap between... " img='blogssection.webp' ButtonTitle='Read More' />
                 </div>
                 <div >
                     <BlogsOverview/>

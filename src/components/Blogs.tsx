@@ -3,7 +3,7 @@ import React from 'react';
 const Blogs = () => {
   const blogsData = [
     {
-      img: 'BLOG8.png',
+      img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
       title1: 'How to Use Hashtags:',
       title2: 'Join the Conversation',
@@ -13,7 +13,7 @@ const Blogs = () => {
       titleColor: 'text-white',
     },
     {
-      img: 'BLOG8.png',
+      img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
       title1: 'How Health & Fitness Influencers are',
       title2: 'Redefining Online Success',
@@ -23,7 +23,7 @@ const Blogs = () => {
       titleColor: 'text-white',
     },
     {
-      img: 'BLOG8.png',
+      img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
       title1: 'Beyond the Selfie; The Evolution of',
       title2: 'Visual Storytelling on Instagram',

@@ -37,14 +37,14 @@ const PhotoTitleComponent2 = ({title1,title2 , subtitle,ButtonTitle,img}:aboutus
             </div>
           </div>
             {/* Video/Image Section */}
-          <div className="relative animate-slideInLeft flex ">
+          <div className="relative animate-slideInLeft lg:pl-6 flex ">
             <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500w-[250px] h-[300px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
               <img 
                 src={`/Photos-uploads/${img}`} 
                 alt="Social Media Agency in Dubai" 
                 // width={400}
                 // height={400}
-                className="w-full h-full object-cover"
+                className="w-full h-full  object-cover"
               />
               <div className="absolute inset-0 flex items-center justify-center">
                 

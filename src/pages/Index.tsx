@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import Stats from '../components/Stats';
@@ -19,7 +19,6 @@ import MetaBalls from '../components/MetaBalls';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
-
   return (
     <div className="overflow-x-hidden">
       <div >

@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import '../index.css'
 import AnimatedButton from "./ui/AnimatedButton";
 import { Play, PlayCircle, Volume2, VolumeX } from 'lucide-react';
-
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
   const navigate = useNavigate();
@@ -22,40 +21,10 @@ const Hero = () => {
 
       <div className="container mx-auto px-4 sm:px-6   relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center relative">
-          {/* Left content with animated SVG cloud */}
+          {/* Left content*/}
+
           <div className="text-left animate-slideInLeft relative">
-            {/* Animated SVG Cloud as background */}
-            {/* <div className="absolute inset-0 -z-10  pointer-events-none animate-cloud-float">
-              <svg className="w-full h-full" viewBox="0 0 600 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <filter id="cloudGlow">
-                    <feGaussianBlur stdDeviation="10" result="coloredBlur" />
-                    <feMerge>
-                      <feMergeNode in="coloredBlur" />
-                      <feMergeNode in="SourceGraphic" />
-                    </feMerge>
-                  </filter>
-                </defs>
-                {/* Abstract cinema-inspired wave vector */}
-            {/* <path
-                  opacity="0.2"
-                  d="M20,100 Q100,10 200,100 T380,120 Q500,190 600,100"
-                  stroke="white"
-                  strokeWidth="8"
-                  fill="none"
-                  filter="url(#cloudGlow)"
-                />
-                {/* Optional: Add more lines for a filmstrip effect */}
-            {/* <path
-                  opacity="0.15"
-                  d="M60,120 Q140,40 240,120 T420,120 Q540,170 560,120"
-                  stroke="white"
-                  strokeWidth="4"
-                  fill="none"
-                  filter="url(#cloudGlow)"
-                />
-              </svg>
-            </div>  */}
+          
             <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight  relative">
               <span className="block text-transparent   bg-clip-text silver-gradient-text font-black">Building Bonds</span>
               <span className="block  lg:mt-2  text-orange-gradient  whitespace-nowrap font-black ">Digitally!</span>
@@ -127,25 +96,6 @@ const Hero = () => {
           </div>
         </div>
       </div>
-      <style>{`
-        @keyframes cloud-float {
-          0%, 100% { 
-            transform: translate(-80px, 0) rotate(0deg) scale(1.5); 
-          }
-          25% { 
-            transform: translate(-100px, -90px) rotate(5deg) scale(1.5); 
-          }
-          50% { 
-            transform: translate(-90px, 0px) rotate(0deg) scale(1.5); 
-          }
-          75% { 
-            transform: translate(-100px, -80px) rotate(90deg) scale(1.5); 
-          }
-        }
-        .animate-cloud-float {
-          animation: cloud-float 15s ease-in-out infinite;
-        }
-      `}</style>
     </section>
   );
 };

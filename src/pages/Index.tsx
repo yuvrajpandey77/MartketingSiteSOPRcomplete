@@ -15,7 +15,6 @@ import Togglebar from '@/components/togglebar';
 import EmployeeAnimation from '@/components/EmployeeAnimation';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import PortFolioAnimation from '@/components/PortFolioAnimation';
-import MetaBalls from '../components/MetaBalls';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
@@ -80,20 +79,7 @@ const Index = () => {
         <main className="pt-12 lg:pt-0 xl:pt-0 sm:px-3 md:px-4 lg:px-8 xl:px-8 relative">
 
           <div className="animate-fadeInUp flex content-center  mt-10 sm:mt-10 lg:mt-24   rounded-3xl mb-16 sm:mb-20 lg:mb-28 ">
-            <div className="fixed inset-0 z-1 pointer-events-none -ml-80">
-              <MetaBalls
-                color="#2D0054"
-                cursorBallColor="#552D91"
-                cursorBallSize={6}
-                ballCount={40}
-                animationSize={23}
-                enableMouseInteraction={true}
-                enableTransparency={true}
-                hoverSmoothness={0.041}
-                clumpFactor={2.0}
-                speed={0.2}
-              />
-            </div>
+            
             <Hero />
           </div>
           <div className="animate-fadeInUp mb-0 -mt-8 sm:mb-8 lg:-mt-20 xl:-mt-20 lg:mt-0 xl:mt-0 lg:mb-0 xl:mb-0 lg:mb-4 xl:mb-4 animate-delay-200">

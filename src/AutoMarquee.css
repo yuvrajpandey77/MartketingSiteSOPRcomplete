@@ -12,7 +12,7 @@
 }
 
 .auto-marquee-root .marquee {
-	--marquee--colour: #FF3C00B5;
+	--marquee--colour: white;
 	--marquee--repeat-count: 6;
 	--marquee--base-duration: 1s;
 	--marquee--repeat-size: calc(100% / var(--marquee--repeat-count));
@@ -24,13 +24,13 @@
 	margin-left: -22%;
 	transform: rotate(-5deg);
 	background: var(--marquee--colour);
-	color: white;
+	color: #FF7A00;
 }
 
 .auto-marquee-root .marquee:nth-child(even) {
 	--marquee--direction: -2;
 	transform: rotate(4deg);
-	background:#FF3C00;
+	background:#FF7A00;
 	color:white;
 }
 

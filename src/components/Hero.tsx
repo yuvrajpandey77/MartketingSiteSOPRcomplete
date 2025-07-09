@@ -44,7 +44,7 @@ const Hero = () => {
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
-
+                poster="/Photos-uploads/poster.webp"
                 loop
                 muted={isMuted}
                 playsInline

@@ -21,7 +21,7 @@ const TitleCardComponent = ({ title1, title2, subtitle, ButtonTitle, img }: abou
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 xl:gap-12 items-center">
                     
                     {/* Content Section */}
-                    <div className="animate-slideInRight ">
+                    <div className="animate-slideInRight pl-4 lg:pl-0 ">
                         <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black mb-4 sm:mb-6 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text">{title1}</span><br />
                             <span className="text-orange-gradient">{title2} </span><br />
@@ -36,7 +36,7 @@ const TitleCardComponent = ({ title1, title2, subtitle, ButtonTitle, img }: abou
                         </div>
                     </div>
                     {/* card Section */}
-                    <div className="relative animate-slideInLeft grid grid-rows-3 pl-10 gap-6 sm:gap-8  lg:gap-16">
+                    <div className="relative animate-slideInLeft grid grid-rows-3 pl-9 p-8 lg:p-0 lg:pl-10 gap-12 sm:gap-12  lg:gap-16">
                         <div className='flex items-center gap-3  sm:gap-4 lg:gap-6  xl:gap-8'>
                             <div className='bg-gradient-to-br from-[#1877F2] to-[#4267B2] ... p-3 sm:p-4 lg:p-6 xl:p-7 z-[999] relative rounded-xl sm:rounded-xl flex-shrink-0 -ml-6 sm:-ml-2 lg:-ml-6 xl:-ml-10'>
                                 <Facebook className="text-white w-4 h-4 sm:w-5 sm:h-5 lg:w-6 lg:h-6" />

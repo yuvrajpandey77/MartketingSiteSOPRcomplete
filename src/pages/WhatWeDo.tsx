@@ -98,7 +98,7 @@ const WhatWeDo = () => {
                 </div>
             </div>
             <div className='animate-fadeInDown mt-8 sm:mt-10 lg:-mt-20  lg:mb-24   rounded-2xl lg:rounded-3xl animate-delay-400'>
-                <div className="px-2 sm:px-4 md:px-8 lg:px-0">
+                <div className="px-2 sm:px-4 md:px-8  lg:px-0">
                     <PhotoTitleComponent title1='App' title2='Development' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='AppDevelopment.webp' ButtonTitle='See More' />
                 </div>
             </div>

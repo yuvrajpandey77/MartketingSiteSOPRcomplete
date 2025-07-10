@@ -46,7 +46,7 @@ const AboutUs = () => {
     };
 
     return (
-        <section id="contact" className="min-h-screen flex flex-col bg-purple-gradient">
+        <section id="contact" className="min-h-screen flex flex-col bg-purple-gradient overflow-x-hidden">
             <Header />
             <div>
                 {/* Toggle Button - Visible on all screens except mobile */}
@@ -100,28 +100,28 @@ const AboutUs = () => {
             </div>
 
            
-            <div className='animate-fadeInDown   p-8 sm:p-6  md:p-8 lg:p-20 lg:m-10 lg:mb-0 rounded-3xl animate-delay-400'>
+            <div className='animate-fadeInDown p-2 sm:p-6 md:p-8 lg:p-20 mt-16 lg:mt-4 lg:m-10 lg:mb-0 rounded-3xl animate-delay-400'>
                 <PhotoTitleComponent title1='Our Team work' title2='Leads The Way' subtitle="Rooted in Lucknow's rich culture of respect, connection, and storytelling, Social Pranaam is a team of creative minds passionate about helping brands grow." img='ABoutUS.webp' ButtonTitle='Know More' />
             </div>
-            <div className='animate-fadeInDown   lg:-mt-48 p-8 sm:p-6 md:p-8 lg:p-28 lg:m-8 rounded-3xl animate-delay-400'>
+            <div className='animate-fadeInDown lg:-mt-48 p-0 sm:p-6 md:p-8 lg:p-28 lg:m-8 lg:mb-0 mb-16 rounded-3xl animate-delay-400 overflow-x-hidden'>
                 <CrewImages />
             </div>
-            <div className="auto-marquee-root  max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-0 lg:-mt-20  pb-2 sm:pb-3 md:pb-4 lg:pb-28">
+            <div className="auto-marquee-root max-w-none px-0 sm:-mx-4 md:-mx-6 lg:-mx-0 lg:-mt-20 pb-0 sm:pb-3 md:pb-4 lg:pb-28 overflow-x-hidden">
                 <AutoMarquee />
             </div>
 
 
-            <div className='animate-fadeInDown lg:-mt-44  p-8 sm:p-6  md:p-8 lg:p-28 lg:m-10 rounded-3xl animate-delay-400'>
+            <div className='animate-fadeInDown -mt-10 lg:-mt-44 p-10 sm:p-10 md:p-10 lg:p-28 lg:m-10 rounded-3xl animate-delay-400'>
 
-                <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-8 lg:p-20 gap-8 lg:gap-16 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-6 sm:py-8 md:py-10 lg:p-20 gap-6 sm:gap-8 md:gap-10 lg:gap-16 items-center">
                     {/* Left content */}
-                    <div className="animate-slideInLeft pt-20  lg:pt-0 lg:pl-0">
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl  lg:text-7xl font-black mb-6 lg:mb-8 leading-tight">
+                    <div className="animate-slideInLeft pt-10 sm:pt-16 md:pt-20 lg:pt-0 lg:pl-0">
+                        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-7xl font-black mb-4 sm:mb-6 md:mb-8 lg:mb-8 leading-tight">
                             <span className="silver-gradient-text">Say hi </span><br />
                             <span className="text-orange-gradient">Today</span>
                         </h2>
 
-                        <p className="text-base sm:text-lg lg:text-xl font-poppins text-gray-300 mb-6 lg:mb-8 leading-relaxed">
+                        <p className="text-sm sm:text-base md:text-lg lg:text-xl font-poppins text-gray-300 mb-4 sm:mb-6 md:mb-8 lg:mb-8 leading-relaxed">
                             Want to learn more about how our social media skills can transform your business?
                             Or maybe you're interested in finding out more about so
                         </p>
@@ -129,25 +129,25 @@ const AboutUs = () => {
                     </div>
 
                     {/* Right content - Contact Form */}
-                    <div className="animate-slideInRight lg:p-10 lg:pt-10  lg:-mx-12 lg:pl-0">
-                        <div className=" bg-purple-900/60  backdrop-blur rounded-3xl p-6 sm:p-8 lg:p-10">
-                            <form onSubmit={onSubmit} className="space-y-4 sm:space-y-6">
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                    <div className="animate-slideInRight  lg:p-10 lg:pt-10 lg:-mx-12 lg:pl-0">
+                        <div className="bg-purple-900/60 backdrop-blur rounded-3xl p-4 sm:p-6 md:p-8 lg:p-10">
+                            <form onSubmit={onSubmit} className="space-y-3 sm:space-y-4 md:space-y-6">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:gap-6">
                                     <div>
-                                        <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">NAME</label>
+                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">NAME</label>
                                         <input
                                             type="text"
                                             name="name"
                                             placeholder="Your Name"
                                             required
-                                            className="w-full px-3 font-poppins sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                                            className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors font-poppins"
                                         />
                                     </div>
                                     <div>
-                                        <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
+                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
                                         <select 
                                             name="inquiry_type"
-                                            className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins"
+                                            className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins"
                                         >
                                             <option className='text-black' value="">Select an option</option>
                                             <option className='text-black' value="Content Creation">Content Creation</option>
@@ -158,51 +158,51 @@ const AboutUs = () => {
                                     </div>
                                 </div>
 
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:gap-6">
                                     <div>
-                                        <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">EMAIL</label>
+                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">EMAIL</label>
                                         <input
                                             type="email"
                                             name="email"
                                             placeholder="Your Email"
                                             required
-                                            className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                                            className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors font-poppins"
                                         />
                                     </div>
                                     <div>
-                                        <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">PHONE NUMBER</label>
+                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">PHONE NUMBER</label>
                                         <input
                                             type="tel"
                                             name="phone"
                                             placeholder="+971 XXXXXXXXX"
-                                            className="w-full px-3 sm:px-4 py-2 font-poppins sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                                            className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors font-poppins"
                                         />
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">BUSINESS NAME</label>
+                                    <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">BUSINESS NAME</label>
                                     <input
                                         type="text"
                                         name="business_name"
                                         placeholder="Your Business"
-                                        className="w-full px-3 sm:px-4 py-2 font-poppins   sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors"
+                                        className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors font-poppins"
                                     />
                                 </div>
 
                                 <div>
-                                    <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">ADDITIONAL NOTES</label>
+                                    <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">ADDITIONAL NOTES</label>
                                     <textarea
                                         name="message"
                                         rows={4}
                                         placeholder="Anything you would like to add?"
                                         required
-                                        className="w-full px-3 sm:px-4 py-2 sm:py-3 font-poppins bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors resize-none"
+                                        className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors resize-none font-poppins"
                                     ></textarea>
                                 </div>
 
                                 <div
-                                    className=" font-bold lg:block flex justify-center text-base sm:text-lg font-trajan-pro py-3 sm:py-4 px-14 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
+                                    className="font-bold lg:block flex justify-center text-base sm:text-lg font-trajan-pro py-2 sm:py-3 px-8 sm:px-8 lg:px-0 rounded-full transition-all duration-300 hover:scale-105"
                                 >
                                     <AnimatedButton text={"Submit"} />
                                 </div>
@@ -228,7 +228,7 @@ const AboutUs = () => {
 
             {/* Footer at the bottom, always sticks to page bottom */}
             
-            <div className='pl-0 lg:-mt-20 sm:pl-10 md:pl-12 lg:pl-20'>
+            <div className='pl-0 sm:pl-6 md:pl-10 lg:-mt-20 md:pl-12 lg:pl-20'>
                 <Footer />
             </div>
         </section>

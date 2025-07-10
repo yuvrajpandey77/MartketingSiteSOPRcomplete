@@ -4,10 +4,19 @@ import Footer from './Footer';
 import Togglebar from './togglebar';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import AnimatedButton from './ui/AnimatedButton';
+import { Listbox } from '@headlessui/react'
+
+const options = [
+  "Content Creation",
+  "Social Media Management",
+  "Digital Marketing",
+  "Brand Strategy"
+];
 
 const ContactForm = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
   const [result, setResult] = useState("");
+  const [selectedInquiry, setSelectedInquiry] = useState("");
 
   const onSubmit = async (event) => {
     event.preventDefault();
@@ -36,6 +45,7 @@ const ContactForm = () => {
       setResult("Error submitting form. Please try again.");
     }
   };
+
 
   return (
     <section id="contact" className="min-h-screen flex flex-col bg-purple-gradient">
@@ -140,16 +150,30 @@ const ContactForm = () => {
                     </div>
                     <div>
                       <label className="block text-white new-text-trajan-pro font-bold mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
-                      <select 
-                        name="inquiry_type"
-                        className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins "
-                      >
-                        <option className='text-black' value="">Select an option</option>
-                        <option className='text-black' value="Content Creation">Content Creation</option>
-                        <option className='text-black' value="Social Media Management">Social Media Management</option>
-                        <option className='text-black' value="Digital Marketing">Digital Marketing</option>
-                        <option className='text-black' value="Brand Strategy">Brand Strategy</option>
-                      </select>
+                      {/* Headless UI Listbox for custom select */}
+                      <input type="hidden" name="inquiry_type" value={selectedInquiry} />
+                      <Listbox value={selectedInquiry} onChange={setSelectedInquiry}>
+                        <div className="relative">
+                          <Listbox.Button className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white font-poppins text-left">
+                            {selectedInquiry || "Select an option "}
+                          </Listbox.Button>
+                          <Listbox.Options className="absolute mt-1 w-full bg-[#2D0054] rounded-lg shadow-lg z-10">
+                            {options.map((option) => (
+                              <Listbox.Option
+                                key={option}
+                                value={option}
+                                className={({ active }) =>
+                                  `cursor-pointer select-none px-4 py-2 ${
+                                    active ? 'custom-orange-gradient text-white' : 'text-white'
+                                  }`
+                                }
+                              >
+                                {option}
+                              </Listbox.Option>
+                            ))}
+                          </Listbox.Options>
+                        </div>
+                      </Listbox>
                     </div>
                   </div>
 

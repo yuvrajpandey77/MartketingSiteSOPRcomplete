@@ -15,11 +15,11 @@ import Togglebar from '@/components/togglebar';
 import EmployeeAnimation from '@/components/EmployeeAnimation';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import PortFolioAnimation from '@/components/PortFolioAnimation';
-
+import CountUp from '@/components/CountUp';
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
   return (
-    <div className="overflow-x-hidden">
+    <div className="overflow-x-hidden ">
       <div >
         {/* Toggle Button - Visible on all screens except mobile */}
         <div className=" sm:flex fixed top-3 sm:top-4 md:top-2 lg:top-4 xl:top-4 lg:left-0 xl:left-0  right-9 lg:right-0 xl:right-0 z-[999] lg:h-full xl:h-full   w-[10%] sm:w-[7%] md:w-[6%] lg:w-[7%] xl:w-[7%] bg-[#1e0b31] flex-col justify-between items-center py-3 sm:py-4 md:py-4 lg:py-6 xl:py-6">

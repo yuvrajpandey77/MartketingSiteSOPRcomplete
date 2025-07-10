@@ -12,10 +12,19 @@ import AboutUs2 from '../components/PhotoTitleComponent';
 import CrewImages from '../components/CrewImages';
 import PhotoTitleComponent from '../components/PhotoTitleComponent';
 import AutoMarquee from '@/components/AutoMarquee';
+import { Listbox } from '@headlessui/react'
+
+const options = [
+  "Content Creation",
+  "Social Media Management",
+  "Digital Marketing",
+  "Brand Strategy"
+];
 
 const AboutUs = () => {
     const [showTogglebar, setShowTogglebar] = useState(false);
     const [result, setResult] = useState("");
+    const [selectedInquiry, setSelectedInquiry] = useState("");
 
     const onSubmit = async (event) => {
         event.preventDefault();
@@ -113,17 +122,16 @@ const AboutUs = () => {
 
             <div className='animate-fadeInDown -mt-10 lg:-mt-44 p-10 sm:p-10 md:p-10 lg:p-28 lg:m-10 rounded-3xl animate-delay-400'>
 
-                <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-6 sm:py-8 md:py-10 lg:p-20 gap-6 sm:gap-8 md:gap-10 lg:gap-16 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 lg:py-2 py-6 sm:py-8 md:py-10 lg:p-7 gap-6 sm:gap-8 md:gap-10 lg:gap-16 items-center">
                     {/* Left content */}
                     <div className="animate-slideInLeft pt-10 sm:pt-16 md:pt-20 lg:pt-0 lg:pl-0">
                         <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-7xl font-black mb-4 sm:mb-6 md:mb-8 lg:mb-8 leading-tight">
-                            <span className="silver-gradient-text">Say hi </span><br />
-                            <span className="text-orange-gradient">Today</span>
+                            <span className="silver-gradient-text">Join </span><br />
+                            <span className="text-orange-gradient">Our team</span>
                         </h2>
 
                         <p className="text-sm sm:text-base md:text-lg lg:text-xl font-poppins text-gray-300 mb-4 sm:mb-6 md:mb-8 lg:mb-8 leading-relaxed">
-                            Want to learn more about how our social media skills can transform your business?
-                            Or maybe you're interested in finding out more about so
+                            Want to work in a crazy , open environment where creativity is prioritized and inovation is praised , submit your resume to know more.
                         </p>
                        
                     </div>
@@ -144,17 +152,31 @@ const AboutUs = () => {
                                         />
                                     </div>
                                     <div>
-                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">INQUIRING ABOUT</label>
-                                        <select 
-                                            name="inquiry_type"
-                                            className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:border-white focus:outline-none font-poppins"
-                                        >
-                                            <option className='text-black' value="">Select an option</option>
-                                            <option className='text-black' value="Content Creation">Content Creation</option>
-                                            <option className='text-black' value="Social Media Management">Social Media Management</option>
-                                            <option className='text-black' value="Digital Marketing">Digital Marketing</option>
-                                            <option className='text-black' value="Brand Strategy">Brand Strategy</option>
-                                        </select>
+                                        <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">Roles available</label>
+                                        {/* Headless UI Listbox for custom select */}
+                                        <input type="hidden" name="inquiry_type" value={selectedInquiry} />
+                                        <Listbox value={selectedInquiry} onChange={setSelectedInquiry}>
+                                            <div className="relative">
+                                                <Listbox.Button className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white font-poppins text-left">
+                                                    {selectedInquiry || "Select an option"}
+                                                </Listbox.Button>
+                                                <Listbox.Options className="absolute mt-1 w-full bg-[#2D0054] rounded-lg shadow-lg z-10">
+                                                    {options.map((option) => (
+                                                        <Listbox.Option
+                                                            key={option}
+                                                            value={option}
+                                                            className={({ active }) =>
+                                                                `cursor-pointer select-none px-4 py-2 ${
+                                                                    active ? 'custom-orange-gradient text-white' : 'text-white'
+                                                                }`
+                                                            }
+                                                        >
+                                                            {option}
+                                                        </Listbox.Option>
+                                                    ))}
+                                                </Listbox.Options>
+                                            </div>
+                                        </Listbox>
                                     </div>
                                 </div>
 
@@ -181,11 +203,11 @@ const AboutUs = () => {
                                 </div>
 
                                 <div>
-                                    <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">BUSINESS NAME</label>
+                                    <label className="block text-white new-text-trajan-pro font-bold mb-1 sm:mb-2 text-md uppercase tracking-wide">Profession</label>
                                     <input
                                         type="text"
                                         name="business_name"
-                                        placeholder="Your Business"
+                                        placeholder="Your Experience"
                                         className="w-full px-2 sm:px-3 md:px-4 py-2 sm:py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/60 focus:border-white focus:outline-none transition-colors font-poppins"
                                     />
                                 </div>

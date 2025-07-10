@@ -40,30 +40,6 @@ const StyledWrapper = styled.div`
     transition: transform var(--transtion);
   }
 
-  .button::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-
-    width: 100%;
-    height: 100%;
-    background-color: hsla(260 97% 61% / 0.75);
-    background-image: radial-gradient(
-        at 51% 89%,
-        hsla(266, 45%, 74%, 1) 0px,
-        transparent 50%
-      ),
-      radial-gradient(at 100% 100%, hsla(266, 36%, 60%, 1) 0px, transparent 50%),
-      radial-gradient(at 22% 91%, hsla(266, 36%, 60%, 1) 0px, transparent 50%);
-    background-position: top;
-    opacity: var(--active, 0);
-    border-radius: var(--border_radius);
-    transition: opacity var(--transtion);
-    z-index: 2;
-  }
-
   .button::before {
     content: "";
     position: absolute;

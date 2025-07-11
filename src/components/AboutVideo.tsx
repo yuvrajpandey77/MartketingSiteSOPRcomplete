@@ -1,29 +1,79 @@
-import React from 'react';
-import { Play } from 'lucide-react';
+import React, { useRef, useState, useEffect } from 'react';
+import { Play, Volume2, VolumeX } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import AnimatedButton from './ui/AnimatedButton';
 
 const AboutVideo = () => {
   const navigate = useNavigate();
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isMuted, setIsMuted] = useState(true);
+  const [mounted, setMounted] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
   return (
     <section className="py-6 sm:py-8 lg:py-10 relative max-w-7xl mx-auto">
       <div className="p-8 sm:p-8 md:p-12 lg:p-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
-          {/* Video/Image Section */}
+          {/* Video Section */}
           <div className="relative animate-slideInLeft flex ">
-            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500w-[250px] h-[300px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
-              <img 
-                src="/Photos-uploads/videoSectionImage.webp" 
-                alt="Social Media Agency in Dubai" 
-                // width={400}
-                // height={400}
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <button className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-orange-500 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
-                  <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-white ml-1" />
+            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-[250px] h-[300px] sm:w-[330px] sm:h-[325px] lg:w-[525px] lg:h-[530px]">
+              <video
+                ref={videoRef}
+                className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
+                poster="/Photos-uploads/videoSectionImage.webp"
+                loop
+                muted={isMuted}
+                playsInline
+                onClick={() => {
+                  if (isPlaying) {
+                    videoRef.current?.pause();
+                  }
+                }}
+                onPlay={() => setIsPlaying(true)}
+                onPause={() => setIsPlaying(false)}
+                onEnded={() => setIsPlaying(false)}
+              >
+                <source src="/Photos-uploads/VideoAnimation.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              {/* Play button overlay */}
+              {!isPlaying && (
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <button onClick={() => {
+                    videoRef.current?.play();
+                  }}
+                    aria-label="Play video"
+                    className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-orange-500 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
+                    <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-white ml-1" />
+                  </button>
+                </div>
+              )}
+              {/* Mute/Unmute button overlay */}
+              {isPlaying && (
+                <button
+                  className="absolute bottom-4 right-4 bt-whiterounded-full p-2 focus:outline-none"
+                  onClick={() => {
+                    setIsMuted((prev) => {
+                      const newMuted = !prev;
+                      if (videoRef.current) videoRef.current.muted = newMuted;
+                      return newMuted;
+                    });
+                  }}
+                  aria-label={isMuted ? 'Unmute video' : 'Mute video'}
+                >
+                  {isMuted ? (
+                    <VolumeX size={32} className="text-white" />
+                  ) : (
+                    <Volume2 size={32} className="text-white" />
+                  )}
                 </button>
-              </div>
+              )}
             </div>
           </div>
 

@@ -23,9 +23,9 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center relative">
           {/* Left content*/}
 
-          <div className="text-left animate-slideInLeft relative">
+          <div className="text-left animate-slideInLeft  relative">
           
-            <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight  relative">
+            <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight   relative">
               <span className="block text-transparent   bg-clip-text silver-gradient-text font-black">Building Bonds</span>
               <span className="block  lg:mt-2  text-orange-gradient  whitespace-nowrap font-black ">Digitally!</span>
             </h1>

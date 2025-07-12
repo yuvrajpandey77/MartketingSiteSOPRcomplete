@@ -69,7 +69,7 @@ const FAQ = () => {
                 </div>
                 {openIndex === index && (
                   <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
-                    <div className="text-gray-300 leading-relaxed">
+                    <div className="text-gray-300 leading-relaxed font-poppins">
                       {faq.answer}
                     </div>
                   </div>
@@ -139,7 +139,7 @@ const FAQ = () => {
                       {/* Left answer cell */}
                       {openIndex === leftIdx ? (
                         <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
-                          <div className="text-gray-300 leading-relaxed">
+                          <div className="text-gray-300 leading-relaxed font-poppins">
                             {faqs[leftIdx].answer}
                           </div>
                         </div>
@@ -149,7 +149,7 @@ const FAQ = () => {
                       {/* Right answer cell */}
                       {openIndex === rightIdx ? (
                         <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
-                          <div className="text-gray-300 leading-relaxed">
+                          <div className="text-gray-300 leading-relaxed font-poppins">
                             {faqs[rightIdx].answer}
                           </div>
                         </div>

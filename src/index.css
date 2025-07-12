@@ -249,6 +249,10 @@ html, body {
   font-family: 'Trajan Pro', serif !important;
 }
 
+.font-poppins {
+  font-family: 'Poppins' ,sans-serif !important;
+
+}
 .bg-purple-gradient {
   background: linear-gradient(90deg, #2D0054 0%, #552D91 100%);
 }

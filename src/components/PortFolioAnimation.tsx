@@ -135,7 +135,7 @@ const PortFolioAnimation = () => {
                         <p className="text-base sm:text-lg lg:text-xl text-gray-300 mb-6 lg:mb-8 leading-relaxed font-poppins">
                         From bold branding and eye-catching designs to impactful campaigns and compelling digital content, each project reflects our passion for innovation and results-driven strategy.                        </p>
 
-                        <div className=" font-trajan-pro px-0  sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg ">
+                    <div className=" font-trajan-pro px-0  sm:px-8 lg:px-0 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg " onClick={()=> {navigate('aboutus')}}>
                         <AnimatedButton text={"Explore More"}/>
                         </div>
                     </div>

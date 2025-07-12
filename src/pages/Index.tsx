@@ -15,7 +15,7 @@ import Togglebar from '@/components/togglebar';
 import EmployeeAnimation from '@/components/EmployeeAnimation';
 import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import PortFolioAnimation from '@/components/PortFolioAnimation';
-import CountUp from '@/components/CountUp';
+
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
   return (

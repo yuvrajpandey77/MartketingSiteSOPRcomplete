@@ -1,5 +1,6 @@
 import React from 'react';
 import BlogsTitleComponent from './BlogsTitleComponent';
+import { useNavigate } from 'react-router-dom';
 
 const blogsData = [
   {
@@ -35,6 +36,7 @@ const blogsData = [
 ];
 
 const BlogsOverview = () => {
+  const navigate = useNavigate()
   return (
     <div className=" min-h-screen py-10 px-">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -42,6 +44,7 @@ const BlogsOverview = () => {
           <div key={idx} className=" rounded-2xl p-0 flex flex-col items-center">
             <img
               src={`/Photos-uploads/${blog.img}`}
+              
               alt={blog.title1}
               className="w-full h-60 object-cover rounded-xl mb-3"
             />

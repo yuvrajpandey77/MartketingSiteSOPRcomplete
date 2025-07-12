@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const Blogs = () => {
   const blogsData = [
@@ -33,7 +34,7 @@ const Blogs = () => {
       titleColor: 'text-white',
     },
   ];
-
+   const navigate =useNavigate()
   return (
     <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 lg:-ml-0 py-10 max-w-7xl  relative ">
       <div className="container mx-auto lg:px-12 ">
@@ -53,6 +54,7 @@ const Blogs = () => {
               <img
                 src={`/Photos-uploads/${blog.img}`}
                 alt={blog.title1}
+                onClick={() => navigate('/blogs')}
                 className=" w-full h-60 lg:w-full  lg:h-60 object-cover rounded-xl mb-3"
               />
               <div className="w-full">

@@ -6,8 +6,8 @@ const Blogs = () => {
     {
       img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
-      title1: 'How to Use Hashtags:',
-      title2: 'Join the Conversation',
+      title1: ' The Art of Social Media with a Desi Twist',
+      title2: '- How Culture Builds Connection Online',
       title3: '',
       title4: '',
       ButtonTitle: '',
@@ -16,8 +16,8 @@ const Blogs = () => {
     {
       img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
-      title1: 'How Health & Fitness Influencers are',
-      title2: 'Redefining Online Success',
+      title1: 'From Streets to Screens - How Local',
+      title2: 'Brands Are Winning with Social Media',
       title3: '',
       title4: '',
       ButtonTitle: '',
@@ -26,8 +26,8 @@ const Blogs = () => {
     {
       img: 'BLOG8.webp',
       subtitle: 'This is just a 3 min read!',
-      title1: 'Beyond the Selfie; The Evolution of',
-      title2: 'Visual Storytelling on Instagram',
+      title1: 'Not Just a Startup, But a Story',
+      title2: '  — The Birth of Social Pranaam',
       title3: '',
       title4: '',
       ButtonTitle: '',

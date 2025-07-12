@@ -1,5 +1,4 @@
-import React from 'react';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import React, { useState } from 'react';
 import { Minus, Plus } from 'lucide-react';
 
 const FAQ = () => {
@@ -30,6 +29,8 @@ const FAQ = () => {
     }
   ];
 
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
   return (
     <section className="py-10 relative rounded-3xl ">
       <div className="container mx-auto px-6">
@@ -41,12 +42,16 @@ const FAQ = () => {
           </h2>
         </div>
         {/* FAQ Grid */}
-        <div className="grid  lg:grid-cols-2 gap-6  max-w-6xl rounded-3xl mx-auto">
-          {faqs.map((faq, index) => (
-            <div key={index} className="card-gradient rounded-2xl overflow-hidden">
-              <Accordion type="single" collapsible className="w-full">
-                <AccordionItem value={`item-${index}`} className="border-none">
-                  <AccordionTrigger className="flex items-center justify-between p-6 hover:no-underline group">
+        <div className="max-w-6xl mx-auto">
+          {/* Mobile: Single column, each card followed by its answer if open */}
+          <div className="block lg:hidden">
+            {faqs.map((faq, index) => (
+              <React.Fragment key={index}>
+                <div
+                  className={`card-gradient rounded-2xl overflow-hidden border-none mb-4 cursor-pointer transition-shadow overflow-hidden`}
+                  onClick={() => setOpenIndex(openIndex === index ? null : index)}
+                >
+                  <div className="flex items-center justify-between p-6 hover:no-underline group">
                     <div className="flex items-center gap-4">
                       <div className="w-12 h-12 custom-orange-gradient rounded-full flex items-center justify-center text-white font-bold text-lg whitespace-nowrap flex-shrink-0 min-w-[3rem]">
                         {index + 1}
@@ -55,19 +60,108 @@ const FAQ = () => {
                         {faq.question}
                       </span>
                     </div>
-                    {/* Show Plus when closed, Minus when open */}
-                    <Plus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0 group-data-[state=open]:hidden" />
-                    <Minus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0 hidden group-data-[state=open]:block" />
-                  </AccordionTrigger>
-                  <AccordionContent className="px-6 pb-6">
-                    <div className="ml-16 text-gray-300 leading-relaxed">
+                    {openIndex === index ? (
+                      <Minus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                    ) : (
+                      <Plus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                    )}
+                  </div>
+                </div>
+                {openIndex === index && (
+                  <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
+                    <div className="text-gray-300 leading-relaxed">
                       {faq.answer}
                     </div>
-                  </AccordionContent>
-                </AccordionItem>
-              </Accordion>
-            </div>
-          ))}
+                  </div>
+                )}
+              </React.Fragment>
+            ))}
+          </div>
+          {/* Desktop: Two columns, paired logic */}
+          <div className="hidden lg:block">
+            {Array.from({ length: Math.ceil(faqs.length / 2) }).map((_, rowIdx) => {
+              const leftIdx = rowIdx * 2;
+              const rightIdx = leftIdx + 1;
+              return (
+                <React.Fragment key={rowIdx}>
+                  {/* Row of two FAQ cards */}
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    {/* Left card */}
+                    {faqs[leftIdx] && (
+                      <div
+                        className={`card-gradient rounded-2xl overflow-hidden border-none mb-4 cursor-pointer transition-shadow overflow-hidden`}
+                        onClick={() => setOpenIndex(openIndex === leftIdx ? null : leftIdx)}
+                      >
+                        <div className="flex items-center justify-between p-6 hover:no-underline group">
+                          <div className="flex items-center gap-4">
+                            <div className="w-12 h-12 custom-orange-gradient rounded-full flex items-center justify-center text-white font-bold text-lg whitespace-nowrap flex-shrink-0 min-w-[3rem]">
+                              {leftIdx + 1}
+                            </div>
+                            <span className="text-white font-semibold text-left text-lg">
+                              {faqs[leftIdx].question}
+                            </span>
+                          </div>
+                          {openIndex === leftIdx ? (
+                            <Minus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                          ) : (
+                            <Plus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                          )}
+                        </div>
+                      </div>
+                    )}
+                    {/* Right card */}
+                    {faqs[rightIdx] && (
+                      <div
+                        className={`card-gradient rounded-2xl overflow-hidden border-none mb-4 cursor-pointer transition-shadow overflow-hidden`}
+                        onClick={() => setOpenIndex(openIndex === rightIdx ? null : rightIdx)}
+                      >
+                        <div className="flex items-center justify-between p-6 hover:no-underline group">
+                          <div className="flex items-center gap-4">
+                            <div className="w-12 h-12 custom-orange-gradient rounded-full flex items-center justify-center text-white font-bold text-lg whitespace-nowrap flex-shrink-0 min-w-[3rem]">
+                              {rightIdx + 1}
+                            </div>
+                            <span className="text-white font-semibold text-left text-lg">
+                              {faqs[rightIdx].question}
+                            </span>
+                          </div>
+                          {openIndex === rightIdx ? (
+                            <Minus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                          ) : (
+                            <Plus className="text-orange-500 transition-transform w-6 h-6 flex-shrink-0" />
+                          )}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                  {/* Row for the answer, if either card is open */}
+                  {(openIndex === leftIdx || openIndex === rightIdx) && (
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                      {/* Left answer cell */}
+                      {openIndex === leftIdx ? (
+                        <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
+                          <div className="text-gray-300 leading-relaxed">
+                            {faqs[leftIdx].answer}
+                          </div>
+                        </div>
+                      ) : (
+                        <div />
+                      )}
+                      {/* Right answer cell */}
+                      {openIndex === rightIdx ? (
+                        <div className="rounded-2xl p-8 w-full shadow-lg bg-transparent flex items-center mb-4">
+                          <div className="text-gray-300 leading-relaxed">
+                            {faqs[rightIdx].answer}
+                          </div>
+                        </div>
+                      ) : (
+                        <div />
+                      )}
+                    </div>
+                  )}
+                </React.Fragment>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

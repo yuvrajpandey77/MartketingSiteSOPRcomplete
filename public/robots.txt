@@ -1,3 +1,4 @@
+# Allow all major bots
 User-agent: Googlebot
 Allow: /
 
@@ -10,5 +11,13 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
+# Allow all others
 User-agent: *
 Allow: /
+
+# Point to your sitemap
+Sitemap: https://socialpranaam.com/sitemap.xml
+
+# Prevent indexing of build files if they're ever exposed
+Disallow: /static/js/*.map
+Disallow: /static/css/*.map

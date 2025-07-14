@@ -33,5 +33,5 @@ jobs:
         key: ${{ secrets.HOSTINGER_SSH_KEY }}
         port: 65002                   # ✅ Use the correct SSH port 
         source: "build/*"
-       target: "/home/u695303998/domains/socialpranaam.com/public_html"
+        target: "/home/u695303998/domains/socialpranaam.com/public_html"
   

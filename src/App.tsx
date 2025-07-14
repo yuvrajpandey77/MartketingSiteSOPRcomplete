@@ -10,6 +10,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import AboutUs from "./pages/AboutUs";
 import WhatWeDo from "./pages/WhatWeDo";
 import Blogs from "./pages/Blogs";
+import { HashRouter as Router } from 'react-router-dom';
 
 const queryClient = new QueryClient();
 

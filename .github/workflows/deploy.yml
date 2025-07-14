@@ -35,4 +35,6 @@ jobs:
         key: ${{ secrets.HOSTINGER_SSH_KEY }}
         port: 65002                   # ✅ Use the correct SSH port here
         source: "build/*"
-        target: "/home/u695303998/public_html"  # ✅ Or any custom path you want
+        target: "/home/u695303998/public_html"  
+
+

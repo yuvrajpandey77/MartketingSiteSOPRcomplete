@@ -19,7 +19,7 @@ const Hero = () => {
   return (
     <section id="home" className=" hero-bg  rounded-3xl p-4 lg:p-0  flex items-center max-w-7xl mx-auto justify-center relative overflow-hidden   ">
 
-      <div className="container mx-auto px-4 sm:px-6   relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center relative">
           {/* Left content*/}
 
@@ -44,7 +44,7 @@ const Hero = () => {
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
-                poster="/Photos-uploads/poster.webp"
+                poster="/Photos-uploads/videoSectionImage.webp"
                 loop
                 muted={isMuted}
                 playsInline
@@ -57,7 +57,7 @@ const Hero = () => {
                 onPause={() => setIsPlaying(false)}
                 onEnded={() => setIsPlaying(false)}
               >
-                <source src="/Photos-uploads/Marketingvideo.mp4" type="video/mp4" />
+                <source src="/Video-uploads/VideoAnimation.webm" type="video/webm" />
                 Your browser does not support the video tag.
               </video>
               {/* Play button overlay */}

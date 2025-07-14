@@ -39,7 +39,7 @@ const AboutVideo = () => {
                 onPause={() => setIsPlaying(false)}
                 onEnded={() => setIsPlaying(false)}
               >
-                <source src="/Photos-uploads/VideoAnimation.mp4" type="video/mp4" />
+                <source src="/Video-uploads/VideoAnimation.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
               {/* Play button overlay */}

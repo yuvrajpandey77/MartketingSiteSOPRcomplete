@@ -53,7 +53,8 @@ const Footer = () => {
                   <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
                     <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
                   </div>
-                  <span className="text-base sm:text-lg">1207/1208 Mazaya BB2</span>
+                  <span className="text-base sm:text-lg">3rd Floor, Levana Cyber Height, Gomti Nagar - Lucknow
+                  </span>
                 </div>
               </div>
               
@@ -62,7 +63,8 @@ const Footer = () => {
                   <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
                     <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
                   </div>
-                  <span className="text-base sm:text-lg">hello@socialpranaam.ae</span>
+                  <span className="text-base sm:text-lg">hello@socialpranaam.com
+                  </span>
                 </div>
               </div>
               
@@ -71,7 +73,7 @@ const Footer = () => {
                   <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
                     <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
                   </div>
-                  <span className="text-base sm:text-lg">+971 4 442 6518</span>
+                  <span className="text-base sm:text-lg">Contact. +91 7275206385</span>
                 </div>
               </div>
             </div>

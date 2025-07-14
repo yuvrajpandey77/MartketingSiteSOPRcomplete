@@ -1,10 +1,8 @@
 name: Deploy React App to Hostinger via SCP
-
 on:
   push:
     branches:
       - main
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -33,8 +31,6 @@ jobs:
         host: ${{ secrets.HOSTINGER_HOST }}
         username: ${{ secrets.HOSTINGER_USER }}
         key: ${{ secrets.HOSTINGER_SSH_KEY }}
-        port: 65002                   # ✅ Use the correct SSH port here
+        port: 65002                   # ✅ Use the correct SSH port 
         source: "build/*"
         target: "/home/u695303998/public_html"  
-
-

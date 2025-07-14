@@ -1,19 +1,19 @@
-name: Deploy React App to Hostinger
+name: Deploy React App to Hostinger via SCP
 
 on:
   push:
     branches:
-      - main  # Change if you're using a different branch
+      - main
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
 
     steps:
     - name: Checkout code
       uses: actions/checkout@v3
 
-    - name: Set up Node.js
+    - name: Setup Node.js
       uses: actions/setup-node@v3
       with:
         node-version: '18'
@@ -21,15 +21,18 @@ jobs:
     - name: Install dependencies
       run: npm install
 
-    - name: Build React app
-      run: npm run build
+    - name: Build the project
+      run: CI=false npm run build
 
-    - name: Deploy to Hostinger via SCP
+    - name: Verify build folder contents
+      run: ls -la build/
+
+    - name: Deploy build/ to Hostinger
       uses: appleboy/scp-action@master
       with:
         host: ${{ secrets.HOSTINGER_HOST }}
         username: ${{ secrets.HOSTINGER_USER }}
         key: ${{ secrets.HOSTINGER_SSH_KEY }}
-        port: 22
+        port: 65002                   # ✅ Use the correct SSH port here
         source: "build/*"
-        target: ${{ secrets.REMOTE_PATH }}
+        target: "/home/u695303998/public_html"  # ✅ Or any custom path you want

@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useState, useRef, useCallback } from "react";
 import { useNavigate } from 'react-router-dom';
 import '../index.css'
 import AnimatedButton from "./ui/AnimatedButton";
@@ -9,18 +9,22 @@ const Hero = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
   const videoRef = React.useRef<HTMLVideoElement>(null);
-  const videoConinerRef = useRef<HTMLDivElement>(null);
+  const [containerNode, setContainerNode] = useState<HTMLDivElement | null>(null);
+
+  // Use a callback ref to always get the latest node
+  const videoContainerRef = useCallback((node: HTMLDivElement | null) => {
+    setContainerNode(node);
+  }, []);
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
   useEffect(() => {
-    const container = videoConinerRef.current;
-    if (!container) return;
-
-    const handleVisibility = (entries) => {
+    if (!containerNode) return;
+    const handleVisibility = (entries: IntersectionObserverEntry[]) => {
       entries.forEach(entry => {
+        console.log('IntersectionObserver fired', entry.isIntersecting, entry);
         if (!entry.isIntersecting) {
           if (videoRef.current) {
             videoRef.current.pause();
@@ -31,12 +35,10 @@ const Hero = () => {
         }
       });
     };
-
     const observer = new window.IntersectionObserver(handleVisibility, { threshold: 0 });
-    observer.observe(container);
-
+    observer.observe(containerNode);
     return () => observer.disconnect();
-  }, []);
+  }, [containerNode]);
 
 
   if (!mounted) return null;
@@ -65,7 +67,7 @@ const Hero = () => {
 
           {/* Right content - Video with custom play, mute/unmute, and loop */}
           <div className="flex  animate-slideInRight ">
-            <div className="relative  m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]" ref={videoConinerRef}>
+            <div className="relative  m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]" ref={videoContainerRef}>
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"

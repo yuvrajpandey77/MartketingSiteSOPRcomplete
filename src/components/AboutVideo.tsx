@@ -1,4 +1,4 @@
-import React, { useRef, useState, useEffect } from 'react';
+import React, { useRef, useState, useEffect, useCallback } from 'react';
 import { Play, Volume2, VolumeX } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import AnimatedButton from './ui/AnimatedButton';
@@ -8,19 +8,23 @@ const AboutVideo = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
   const [mounted, setMounted] = useState(false);
+  const [containerNode, setContainerNode] = useState<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  const videoContainerRef = useRef<HTMLDivElement>(null);
+
+  // Use a callback ref to always get the latest node
+  const videoContainerRef = useCallback((node: HTMLDivElement | null) => {
+    setContainerNode(node);
+  }, []);
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
   useEffect(() => {
-    const container = videoContainerRef.current;
-    if (!container) return;
-
-    const handleVisibility = (entries) => {
+    if (!containerNode) return;
+    const handleVisibility = (entries: IntersectionObserverEntry[]) => {
       entries.forEach(entry => {
+        console.log('IntersectionObserver fired', entry.isIntersecting, entry);
         if (!entry.isIntersecting) {
           if (videoRef.current) {
             videoRef.current.pause();
@@ -31,12 +35,10 @@ const AboutVideo = () => {
         }
       });
     };
-
     const observer = new window.IntersectionObserver(handleVisibility, { threshold: 0 });
-    observer.observe(container);
-
+    observer.observe(containerNode);
     return () => observer.disconnect();
-  }, []);
+  }, [containerNode]);
 
   if (!mounted) return null;
 

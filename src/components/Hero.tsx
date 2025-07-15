@@ -16,11 +16,12 @@ const Hero = () => {
   }, []);
 
   useEffect(() => {
-    if (!videoConinerRef.current) return;
-    const observer = new window.IntersectionObserver(
-      ([entry]) => {
+    const container = videoConinerRef.current;
+    if (!container) return;
+
+    const handleVisibility = (entries) => {
+      entries.forEach(entry => {
         if (!entry.isIntersecting) {
-          // so we will pause and mute when not visible
           if (videoRef.current) {
             videoRef.current.pause();
             videoRef.current.muted = true;
@@ -28,13 +29,14 @@ const Hero = () => {
             setIsPlaying(false);
           }
         }
-      },
-      {threshold: 0.1}
-    );
-    observer.observe(videoConinerRef.current);
-    return () => observer.disconnect();
+      });
+    };
 
-  }, [videoRef, videoConinerRef])
+    const observer = new window.IntersectionObserver(handleVisibility, { threshold: 0 });
+    observer.observe(container);
+
+    return () => observer.disconnect();
+  }, []);
 
 
   if (!mounted) return null;

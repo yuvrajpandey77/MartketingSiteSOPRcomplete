@@ -16,9 +16,11 @@ const AboutVideo = () => {
   }, []);
 
   useEffect(() => {
-    if (!videoContainerRef.current) return;
-    const observer = new window.IntersectionObserver(
-      ([entry]) => {
+    const container = videoContainerRef.current;
+    if (!container) return;
+
+    const handleVisibility = (entries) => {
+      entries.forEach(entry => {
         if (!entry.isIntersecting) {
           if (videoRef.current) {
             videoRef.current.pause();
@@ -27,18 +29,20 @@ const AboutVideo = () => {
             setIsPlaying(false);
           }
         }
-      },
-      { threshold: 0.1 }
-    );
-    observer.observe(videoContainerRef.current);
+      });
+    };
+
+    const observer = new window.IntersectionObserver(handleVisibility, { threshold: 0 });
+    observer.observe(container);
+
     return () => observer.disconnect();
-  }, [videoRef, videoContainerRef]);
+  }, []);
 
   if (!mounted) return null;
 
   return (
     <section className="py-6 sm:py-8 lg:py-10 relative max-w-7xl mx-auto">
-      <div className="p-8 sm:p-8 md:p-12 lg:p-16">
+      <div className="p-8 sm:p-8 md:p-12 lg:p-16" >
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video Section */}
           <div className="relative animate-slideInLeft flex ">

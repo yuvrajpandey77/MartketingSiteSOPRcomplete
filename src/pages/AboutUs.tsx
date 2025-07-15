@@ -31,7 +31,7 @@ const AboutUs = () => {
         setResult("Sending....");
         const formData = new FormData(event.target);
 
-        formData.append("access_key", "4969cdc0-e988-4738-9dbe-3b2a23e1e463");
+        formData.append("access_key", "64d43134-a5e1-4038-90e4-5dad1a925901");
 
         try {
             const response = await fetch("https://api.web3forms.com/submit", {

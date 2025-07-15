@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 import { useNavigate } from 'react-router-dom';
 import '../index.css'
 import AnimatedButton from "./ui/AnimatedButton";
@@ -9,10 +9,33 @@ const Hero = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
   const videoRef = React.useRef<HTMLVideoElement>(null);
+  const videoConinerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useEffect(() => {
+    if (!videoConinerRef.current) return;
+    const observer = new window.IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) {
+          // so we will pause and mute when not visible
+          if (videoRef.current) {
+            videoRef.current.pause();
+            videoRef.current.muted = true;
+            setIsMuted(true);
+            setIsPlaying(false);
+          }
+        }
+      },
+      {threshold: 0.1}
+    );
+    observer.observe(videoConinerRef.current);
+    return () => observer.disconnect();
+
+  }, [videoRef, videoConinerRef])
+
 
   if (!mounted) return null;
 
@@ -24,7 +47,7 @@ const Hero = () => {
           {/* Left content*/}
 
           <div className="text-left animate-slideInLeft  relative">
-          
+
             <h1 className="text-4xl sm:text-4xl md:text-4xl lg:text-6xl font-black mb-6 lg:mb-8 leading-tight   relative">
               <span className="block text-transparent   bg-clip-text silver-gradient-text font-black">Building Bonds</span>
               <span className="block  lg:mt-2  text-orange-gradient  whitespace-nowrap font-black ">Digitally!</span>
@@ -40,7 +63,7 @@ const Hero = () => {
 
           {/* Right content - Video with custom play, mute/unmute, and loop */}
           <div className="flex  animate-slideInRight ">
-            <div className="relative  m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
+            <div className="relative  m-auto lg:left-3 flex w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]" ref={videoConinerRef}>
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"

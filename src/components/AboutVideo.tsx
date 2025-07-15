@@ -9,10 +9,30 @@ const AboutVideo = () => {
   const [isMuted, setIsMuted] = useState(true);
   const [mounted, setMounted] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
+  const videoContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useEffect(() => {
+    if (!videoContainerRef.current) return;
+    const observer = new window.IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) {
+          if (videoRef.current) {
+            videoRef.current.pause();
+            videoRef.current.muted = true;
+            setIsMuted(true);
+            setIsPlaying(false);
+          }
+        }
+      },
+      { threshold: 0.1 }
+    );
+    observer.observe(videoContainerRef.current);
+    return () => observer.disconnect();
+  }, [videoRef, videoContainerRef]);
 
   if (!mounted) return null;
 
@@ -22,7 +42,10 @@ const AboutVideo = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Video Section */}
           <div className="relative animate-slideInLeft flex ">
-            <div className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]">
+            <div
+              className="rounded-3xl overflow-hidden relative hover:scale-105 transition-transform duration-500 w-[310px] h-[315px]  sm:w-[400px] sm:h-[400px] lg:w-[525px] lg:h-[530px]"
+              ref={videoContainerRef}
+            >
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"

@@ -30,108 +30,36 @@ const EmployeeAnimation = () => {
                         <div className="infinite-scroll-up">
                             <div className="flex gap-2 sm:gap-3">
                                 <div className="flex flex-col gap-4 sm:gap-6">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj1.webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
+                                    <img src="/Photos-uploads/pj7.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj10.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj3 (1).webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
+                                    <img src="/Photos-uploads/pj8.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj1.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj6.webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
+                                    <img src="/Photos-uploads/pj9.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj3 (1).webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
                                 </div>
                             </div>
                             <div className="flex gap-2 sm:gap-3 mt-4 sm:mt-6">
                                 <div className="flex flex-col gap-4 sm:gap-6">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj6.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj10.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj7.webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[10%] sm:-mt-[15%] lg:-mt-[20%]">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj9.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj1.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj8.webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
                                 </div>
                                 <div className="flex flex-col gap-4 sm:gap-6 -mt-[20%] sm:-mt-[30%] lg:-mt-[40%]">
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] rounded-[4rem] h-auto"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
-                                    <img
-                                        src="/Photos-uploads/testingimage.webp"
-                                        alt="Social Media Agency in Dubai"
-                                        className="w-[100%] h-auto rounded-[4rem]"
-                                    />
+                                    <img src="/Photos-uploads/pj8.webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj3 (1).webp" alt="Social Media Agency in Dubai" className="w-[100%] h-auto rounded-[4rem]" />
+                                    <img src="/Photos-uploads/pj8.webp" alt="Social Media Agency in Dubai" className="w-[100%] rounded-[4rem] h-auto" />
                                 </div>
                             </div>
                         </div>

@@ -77,18 +77,16 @@ const Index = () => {
           <Header />
         </div>
         <main className="pt-12 lg:pt-0 xl:pt-0 sm:px-3 md:px-4 lg:px-8 xl:px-8 relative">
-
           <div className="animate-fadeInUp flex content-center  mt-10 sm:mt-10 lg:mt-24   rounded-3xl mb-16 sm:mb-20 lg:mb-28 ">
-            
             <Hero />
           </div>
-          <div className="animate-fadeInUp mb-0 -mt-8 sm:mb-8 lg:-mt-20 xl:-mt-20 lg:mt-0 xl:mt-0 lg:mb-0 xl:mb-0 lg:mb-4 xl:mb-4 animate-delay-200">
+          <div className="animate-fadeInUp mb-0 -mt-8 sm:mb-8 lg:-mt-20 xl:-mt-20 lg:mt-0 xl:mt-0 lg:mb-0 xl:mb-0 lg:mb-4 xl:mb-4 animate-delay-400">
             <Stats />
           </div>
-          <div className="animate-fadeInUpp mb-8 -mt-2 sm:mb-8 lg:-mt-0 xl:-mt-0 animate-delay-300">
+          <div className="animate-fadeInUp mb-8 -mt-2 sm:mb-0 lg:-mt-0 xl:-mt-0 animate-delay-300">
             <AboutVideo />
           </div>
-          <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20">
+          <div className="auto-marquee-root w-screen -mt-10 max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20">
             <AutoMarquee />
           </div>
           <div className='animate-fedeInDown p-8 pt-10 mb-6 lg:pt-0 sm:p-6 md:p-8 lg:p-20 xl:p-20 lg:m-6 lg:rounded-3xl animate-delay-400'>
@@ -106,10 +104,10 @@ const Index = () => {
           {/* <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
             <Work />
           </div> */}
-          <div className="animate-fadeInUp lg:-mt-28 -mt-10 p-0 flex justify-center lg:pt-5  sm:p-6 md:p-8 lg:p-14  animate-delay-700">
+          <div className="animate-fadeInUp lg:-mt-28 -mt-10  p-0 flex justify-center lg:pt-5  sm:p-6 md:p-8 lg:p-16 lg:m-2  animate-delay-700">
             <Blogs />
           </div>
-          <div className="auto-marquee-root w-screen max-w-none -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5 xl:pb-5">
+          <div className="auto-marquee-root w-screen max-w-none lg:-mt-28 -mt-16 -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5 xl:pb-5">
             <AutoMarquee />
           </div>
           <div className="animate-fadeInUp pb-4 sm:pb-6 md:pb-8 lg:pb-10 xl:pb-10 animate-delay-800">

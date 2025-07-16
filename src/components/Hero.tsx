@@ -4,7 +4,7 @@ import '../index.css'
 import AnimatedButton from "./ui/AnimatedButton";
 import { Play, PlayCircle, Volume2, VolumeX } from 'lucide-react';
 const Hero = () => {
-  const [mounted, setMounted] = useState(false);
+  // const [mounted, setMounted] = useState(false);
   const navigate = useNavigate();
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
@@ -16,9 +16,9 @@ const Hero = () => {
     setContainerNode(node);
   }, []);
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  // useEffect(() => {
+  //   setMounted(true);
+  // }, []);
 
   useEffect(() => {
     if (!containerNode) return;
@@ -41,7 +41,7 @@ const Hero = () => {
   }, [containerNode]);
 
 
-  if (!mounted) return null;
+  // if (!mounted) return null;
 
   return (
     <section id="home" className=" hero-bg  rounded-3xl p-4 lg:p-0  flex items-center max-w-7xl mx-auto justify-center relative overflow-hidden   ">

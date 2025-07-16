@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 const Blogs = () => {
   const blogsData = [
     {
-      img: 'BLOG8.webp',
+      img: 'blogs1.jpg',
       subtitle: 'This is just a 3 min read!',
       title1: ' The Art of Social Media with a Desi Twist',
       title2: '- How Culture Builds Connection Online',
@@ -14,7 +14,7 @@ const Blogs = () => {
       titleColor: 'text-white',
     },
     {
-      img: 'BLOG8.webp',
+      img: 'blogs2.jpg',
       subtitle: 'This is just a 3 min read!',
       title1: 'From Streets to Screens - How Local',
       title2: 'Brands Are Winning with Social Media',
@@ -24,7 +24,7 @@ const Blogs = () => {
       titleColor: 'text-white',
     },
     {
-      img: 'BLOG8.webp',
+      img: 'blogs3.jpg',
       subtitle: 'This is just a 3 min read!',
       title1: 'Not Just a Startup, But a Story',
       title2: '  — The Birth of Social Pranaam',
@@ -36,8 +36,8 @@ const Blogs = () => {
   ];
    const navigate =useNavigate()
   return (
-    <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 lg:-ml-0 py-10 max-w-7xl  relative ">
-      <div className="container mx-auto lg:px-12 ">
+    <section id="blogs" className="  -ml-10 -mr-10 lg:-mr-0 max-w-7xl lg:-ml-0 py-10  ">
+      <div className="container mx-auto lg:px-auto  ">
         <div className="text-center p-10 mb-6 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
             <span className="silver-gradient-text">Words That </span><br />
@@ -48,14 +48,14 @@ const Blogs = () => {
             Our clients are at the heart of everything we do. Their stories, feedback, and appreciation fuel our passion for creating meaningful work. </p>
         </div>
         
-        <div className="grid  pl-8 hide-scrollbar grid-flow-col auto-cols-[90%] sm:auto-cols-[60%] md:auto-cols-[40%] gap-8 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-8 p-2 lg:p-0">
+        <div className="grid  pl-11 lg:pl-0 hide-scrollbar grid-flow-col auto-cols-[90%]  gap-7 overflow-x-auto lg:grid-cols-3 lg:grid-flow-row lg:auto-cols-auto lg:gap-7 p-2 lg:p-0">
           {blogsData.map((blog, idx) => (
             <div key={idx} className=" rounded-2xl  p-0 flex flex-col items-center">
               <img
                 src={`/Photos-uploads/${blog.img}`}
                 alt={blog.title1}
                 onClick={() => navigate('/blogs')}
-                className=" w-full h-60 lg:w-full  lg:h-60 object-cover rounded-xl mb-3"
+                className=" w-full h-[60%]  object-cover rounded-xl mb-3"
               />
               <div className="w-full">
                 <p className="text-pink-200 text-sm mb-1">{blog.subtitle}</p>

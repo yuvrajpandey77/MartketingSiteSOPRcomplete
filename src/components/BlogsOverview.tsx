@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 
 const blogsData = [
   {
-    img: 'BLOG8.webp',
+    img: 'blogs1.jpg',
     subtitle: 'This is just a 3 min read!',
     title1: 'How to Use Hashtags:',
     title2: 'Join the Conversation',
@@ -14,7 +14,7 @@ const blogsData = [
     titleColor: 'text-white',
   },
   {
-    img: 'BLOG8.webp',
+    img: 'blogs2.jpg',
     subtitle: 'This is just a 3 min read!',
     title1: 'How Health & Fitness Influencers are',
     title2: 'Redefining Online Success',
@@ -24,7 +24,7 @@ const blogsData = [
     titleColor: 'text-white',
   },
   {
-    img: 'BLOG8.webp',
+    img: 'blogs3.jpg',
     subtitle: 'This is just a 3 min read!',
     title1: 'Beyond the Selfie; The Evolution of',
     title2: 'Visual Storytelling on Instagram',
@@ -38,7 +38,7 @@ const blogsData = [
 const BlogsOverview = () => {
   const navigate = useNavigate()
   return (
-    <div className=" min-h-screen py-10 px-">
+    <div className=" min-h-screen py-10 px-0">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {blogsData.map((blog, idx) => (
           <div key={idx} className=" rounded-2xl p-0 flex flex-col items-center">

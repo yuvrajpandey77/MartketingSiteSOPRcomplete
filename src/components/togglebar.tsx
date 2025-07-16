@@ -64,15 +64,15 @@ const Togglebar = () => {
             <div className="space-y-3 sm:space-y-4 text-white/90">
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">1207/1208 Mazaya BB2</span>
+                <span className="text-sm sm:text-base">3rd Floor, Levana Cyber Height, Gomti Nagar - Lucknow</span>
               </div>
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">hello@socialpranaam.ae</span>
+                <span className="text-sm sm:text-base">hello@socialpranaam.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-white rounded-full"></div>
-                <span className="text-sm sm:text-base">+971 4 442 6518</span>
+                <span className="text-sm sm:text-base">+91 7275206385</span>
               </div>
             </div>
           </div>

@@ -73,7 +73,7 @@ const Footer = () => {
                   <div className="w-5 sm:w-6 h-5 sm:h-6 bg-white rounded-full flex items-center justify-center">
                     <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 bg-orange-600 rounded-full"></div>
                   </div>
-                  <span className="text-base sm:text-lg">Contact. +91 7275206385</span>
+                  <span className="text-base sm:text-lg">+91 7275206385</span>
                 </div>
               </div>
             </div>

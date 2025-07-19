@@ -75,6 +75,7 @@ const Hero = () => {
                 loop
                 muted={isMuted}
                 playsInline
+                autoPlay
                 onClick={() => {
                   if (isPlaying) {
                     videoRef.current?.pause();
@@ -94,8 +95,8 @@ const Hero = () => {
                     videoRef.current?.play();
                   }}
                     aria-label="Play video"
-                    className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-orange-500 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:scale-110">
-                    <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-white ml-1" />
+                    className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-gray-200 transition-all duration-300 hover:scale-110">
+                    <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-orange-500 ml-1" />
                   </button>
                 </div>
               )}

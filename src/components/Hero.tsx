@@ -21,6 +21,13 @@ const Hero = () => {
   // }, []);
 
   useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.muted = true;
+      videoRef.current.play().catch(() => {});
+    }
+  }, []);
+
+  useEffect(() => {
     if (!containerNode) return;
     const handleVisibility = (entries: IntersectionObserverEntry[]) => {
       entries.forEach(entry => {

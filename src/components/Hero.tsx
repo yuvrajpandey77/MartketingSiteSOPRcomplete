@@ -78,16 +78,10 @@ const Hero = () => {
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
-                poster="/Photos-uploads/videoSectionImage.webp"
                 loop
                 muted={isMuted}
                 playsInline
                 autoPlay
-                onClick={() => {
-                  if (isPlaying) {
-                    videoRef.current?.pause();
-                  }
-                }}
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
                 onEnded={() => setIsPlaying(false)}
@@ -96,17 +90,6 @@ const Hero = () => {
                 Your browser does not support the video tag.
               </video>
               {/* Play button overlay */}
-              {!isPlaying && (
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <button onClick={() => {
-                    videoRef.current?.play();
-                  }}
-                    aria-label="Play video"
-                    className="w-16 sm:w-18 lg:w-20 h-16 sm:h-18 lg:h-20 bg-white backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-gray-200 transition-all duration-300 hover:scale-110">
-                    <Play size={24} className="sm:w-7 sm:h-7 lg:w-8 lg:h-8 text-orange-500 ml-1" />
-                  </button>
-                </div>
-              )}
               {/* Mute/Unmute button overlay */}
               {isPlaying && (
                 <button

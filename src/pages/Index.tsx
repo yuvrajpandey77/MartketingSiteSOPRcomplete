@@ -19,13 +19,13 @@ import EnvelopeAnimation from '@/components/EnvelopAnimation';
 
 const Index = () => {
   const [showTogglebar, setShowTogglebar] = useState(false);
-  const [showEnvelope, setShowEnvelope] = useState(true);
-  const [envelopeExit, setEnvelopeExit] = useState(false);
+  // const [showEnvelope, setShowEnvelope] = useState(true);
+  // const [envelopeExit, setEnvelopeExit] = useState(false);
 
-  const handleEnvelopeClose = () => {
-    setEnvelopeExit(true);
-    setTimeout(() => setShowEnvelope(false), 500); // match animation duration
-  };
+  // const handleEnvelopeClose = () => {
+  //   setEnvelopeExit(true);
+  //   setTimeout(() => setShowEnvelope(false), 500); // match animation duration
+  // };
 
   return (
     <div className="overflow-x-hidden ">
@@ -80,7 +80,7 @@ const Index = () => {
       )}
 
       {/* Envelope Overlay */}
-      {showEnvelope && (
+      {/* {showEnvelope && (
         <div
           className={`fixed inset-0 z-[9999] flex items-center pt-44  justify-center bg-black/60 transition-all duration-500 ${envelopeExit ? 'opacity-0 scale-890' : 'opacity-100 scale-100'}`}
           onClick={handleEnvelopeClose}
@@ -98,10 +98,10 @@ const Index = () => {
             <EnvelopeAnimation />
           </div>
         </div>
-      )}
+      )} */}
 
       {/* Main site content */}
-      <div className={showEnvelope ? 'pointer-events-none blur-sm select-none' : ''}>
+      <div className={/* showEnvelope ? 'pointer-events-none blur-sm select-none' : '' */''}>
         <div className="min-h-screen  pl-2 sm:pl-10 md:pl-12 lg:pl-12 xl:pl-12 pr-2 sm:pr-4 md:pr-6 lg:pr-12 xl:pr-12 bg-gradient-to-b from-purple-600/20 to-purple-900">
           {/* Toggle Bar Button and Overlay */}
           <div className='pb-8 sm:pb-10 sm:mt-10 lg:-mt-0 xl:-mt-0 md:pb-12 lg:pb-16 xl:pb-16'>

@@ -27,26 +27,7 @@ const Hero = () => {
     }
   }, []);
 
-  useEffect(() => {
-    if (!containerNode) return;
-    const handleVisibility = (entries: IntersectionObserverEntry[]) => {
-      entries.forEach(entry => {
-        console.log('IntersectionObserver fired', entry.isIntersecting, entry);
-        if (!entry.isIntersecting) {
-          if (videoRef.current) {
-            videoRef.current.pause();
-            videoRef.current.muted = true;
-            setIsMuted(true);
-            setIsPlaying(false);
-          }
-        }
-      });
-    };
-    const observer = new window.IntersectionObserver(handleVisibility, { threshold: 0 });
-    observer.observe(containerNode);
-    return () => observer.disconnect();
-  }, [containerNode]);
-
+  // Removed IntersectionObserver logic that paused video when out of viewport
 
   // if (!mounted) return null;
 

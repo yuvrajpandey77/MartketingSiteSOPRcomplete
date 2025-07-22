@@ -108,7 +108,6 @@ const Index = () => {
             <Header />
           </div>
           <main className="pt-12 lg:pt-0 xl:pt-0 sm:px-3 md:px-4 lg:px-8 xl:px-8 relative">
-           
             <div className="animate-fadeInUp flex content-center  mt-10 sm:mt-10 lg:mt-24   rounded-3xl mb-16 sm:mb-20 lg:mb-28 ">
               <Hero />
             </div>
@@ -137,7 +136,7 @@ const Index = () => {
             {/* <div className="animate-fadeInUp lg:-mt-20 p-8 sm:p-6 md:p-8 lg:p-20 lg:m-6 animate-delay-600">
             <Work />
           </div> */}
-            <div className="animate-fadeInUp lg:-mt-20 -mt-10  p-0 flex justify-center lg:pt-5   sm:p-6 md:p-8 lg:p-16   animate-delay-700">
+            <div className="animate-fadeInUp lg:-mt-20 -mt-10  p-0 flex justify-center lg:pt-5   sm:p-6 md:p-8 lg:p-16    animate-delay-700">
               <Blogs />
             </div>
             <div className="auto-marquee-root w-screen max-w-none lg:-mt-28 -mt-16 -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-20 xl:-mx-20 pb-2 sm:pb-3 md:pb-4 lg:pb-5 xl:pb-5">

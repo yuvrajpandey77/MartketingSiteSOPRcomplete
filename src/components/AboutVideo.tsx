@@ -62,7 +62,7 @@ const AboutVideo = () => {
               <video
                 ref={videoRef}
                 className="w-full h-full object-cover rounded-3xl shadow-3xl transition-transform duration-500"
-                poster="/Photos-uploads/posterVideo.webp"
+                // poster="/Photos-uploads/posterVideo.webp"
                 loop
                 muted={isMuted}
                 playsInline

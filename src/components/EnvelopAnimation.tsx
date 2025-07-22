@@ -91,7 +91,7 @@ const EnvelopeAnimation: React.FC = () => {
           <div 
             className={`absolute top-5 left-4 w-[90%] h-[80%] transition-all duration-700 ease-out rounded-2xl overflow-hidden ${
               animationStep === 'cardEmerging' ? 'translate-y-0 opacity-100' : 
-              animationStep === 'cardFlipping' || animationStep === 'complete' ? 'translate-y-0 opacity-100' : 
+              animationStep === 'cardFlipping' || animationStep === 'complete' ? 'translate-y-0 opacity-100' :
               'translate-y-full opacity-0'
             }`}
             style={{ 

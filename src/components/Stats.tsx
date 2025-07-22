@@ -5,20 +5,20 @@ import { useInView } from "framer-motion";
 const Stats = () => {
   const stats = [
     {
-      number: "10+",
-      label: "Years in Dubai"
+      number: "7+",
+      label: "Years Of Experience"
     },
     {
-      number: "1.5M+",
+      number: "1M+",
       label: "Impressions"
     },
     {
       number: "100+",
-      label: "Clients"
+      label: "Projects"
     },
     {
       number: "95%",
-      label: "Retention rate"
+      label: "Retention Rate"
     }
   ];
 

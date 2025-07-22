@@ -36,7 +36,7 @@ const Blogs = () => {
   ];
   const navigate = useNavigate()
   return (
-    <section id="blogs" className="-ml-10 -mr-10 lg:-mr-0 max-w-full lg:max-w-[1164px] xl:max-w-[1164px] 2xl:max-w-[1164px] lg:-ml-0 py-10 p-2 md:p-2 lg:p-2">
+    <section id="blogs" className="lg:-mr-0  lg:max-w-[1164px] xl:max-w-[1164px] 2xl:max-w-[1164px] lg:-ml-0 py-10 p-2 md:p-2 lg:p-2">
       <div className="w-full mx-auto ">
         <div className="text-center p-10 mb-6 animate-fadeInUp">
           <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">
